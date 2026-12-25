@@ -1,0 +1,29 @@
+{
+  "transformations": [
+    "R/U notation in result headers",
+    "Page-breakable appendix with repeated dataset identities",
+    "Numbered references from unchanged metadata, standard author initials"
+  ],
+  "new_estimates_computed": false,
+  "upstream": "provenance/asset_sources.json",
+  "display_source_sha256": {
+    "research_extension\\results\\best_scenario_exploratory_inference_20261215\\initial_pool\\block288_rounds5000.json": "49500bb90e59936567b8e7cfc0e973efd3caafdf4229d7881e950eeb5301e5bb",
+    "research_extension\\results\\headroom_ledger_v3_20261215\\ledger.json": "56c77b33da2084b238a7c807d9abdc22df7267e6af1d8549ecb187aca6cd5ce4",
+    "research_extension\\results\\geant_headroom_verification_20261215\\summary.json": "80e6f4abe40060de439ecc565b37f286d76ddf50b69d4fd4cd346c3beb303ee5",
+    "research_extension\\results\\brain_fixed_headroom_20261215\\A_all_1Gbps.npz": "ff37df9027ef58dcda8a17e931f3b266732184f8815a0a6df7e8039f2b7c3144",
+    "research_extension\\results\\brain_fixed_headroom_20261215\\B_access_1Gbps_backbone_10Gbps.npz": "7f86993822f1df60e79fcc108dc8e82b0b98ea59d9b1224ccc00bb0c003b4ced"
+  },
+  "output_sha256": {
+    "generated/main_results.tex": "7513a58474b151a64fb18a52c0986d75c283e19ed5c860d1a322646c119bc55c",
+    "generated/appendix_all_arms.tex": "50b3b02e3e478d1abd211432633b78f658851601363542a287e3c366bc0cdefa",
+    "generated/appendix_all_arms_longtable.tex": "dd537e6be203796db35b12b599381fd4d0dda7c8cda4945cb8605e8f9fc733db",
+    "generated/references.tex": "8a9f560d4a671c89e837745f3ab0eadf83936f7fd1ce185502a7d1402b508f1b",
+    "generated/ensemble_results.tex": "ab0bccf4ed7cc288ea8f7e6f5691ead9f00db28be475af40bfe17b142d1e8100",
+    "generated/headroom.tex": "e41a2e3241e21dc8852f501cf10c84b9e011118117336395e11349e479bfef54",
+    "generated/ensemble_results.csv": "65b1c951b22b5a3dd11ddf1329c0b917dcd1ac3b5113d4cbe12443b6004c1e4e",
+    "generated/headroom.csv": "14eed19617e3e54bcc7905199b0e32f4432a1b0657bb573122fd92c9f299df43",
+    "figures/best_scenario.pdf": "831392e31c1b0a2594b3d584047d2f9bc387ba4766aeabfd1fea839ac1c96f5f",
+    "figures/best_scenario.png": "cb5f8e00538d58496961a0b59868d7df47a63ab8f4f7428a5755017ae22442c5",
+    "figures/best_scenario.svg": "9c15a3c5b42e704fe11de805f00ea641ece1dd27de2feb8fd85fd883030f502e"
+  }
+}

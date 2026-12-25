@@ -1,0 +1,37 @@
+{
+  "dataset": "Facebook_pod_a",
+  "history": 12,
+  "topology_nodes": 4,
+  "topology_edges": 12,
+  "paths": 36,
+  "raw_train_snapshots": 7500,
+  "partition_boundaries": {
+    "train": [
+      0,
+      6375
+    ],
+    "tune": [
+      6375,
+      6937
+    ],
+    "calibration": [
+      6937,
+      7500
+    ]
+  },
+  "scaling": "log1p(demand / training-prefix commodity mean); demands/capacities scaled together",
+  "capacity_numeric_unit": 10000.0,
+  "test_loaded": false,
+  "hashes": {
+    "figret-main\\Data\\Facebook_pod_a\\Facebook_pod_a.json": "bc4472b8e3e5aab4f85a4f3239f7f9f8c7d310286cb1ebe4d3abcd39fe5a2510",
+    "figret-main\\Data\\Facebook_pod_a\\tunnels.txt": "ab57d4b11c95cbe2a54ccf2a6abc5e3b5995a9c67385cda1b1ce2d4a36b2fa61",
+    "figret-main\\Data\\Facebook_pod_a\\train\\1.hist": "a18304ad4ec45cd8fd024aeafa24fb7e2c88baba22b2796e4a6ccaa20fc7aed9",
+    "figret-main\\Data\\Facebook_pod_a\\train\\2.hist": "f9b6c9ce7904a62d04db7d4fd792de2f46a7a9f6bda2c017e7e2aaadc51a36d8",
+    "figret-main\\Data\\Facebook_pod_a\\train\\3.hist": "ba70628efc0395a801028cfff4df3254214712eddbaea7c39863d8f38c967b7b",
+    "figret-main\\Data\\Facebook_pod_a\\train\\4.hist": "335a7b6fb83b388c6b3db7db1bb58ccf16d1ca3e1bad2b6ba28f4aa7176a4e37",
+    "figret-main\\Data\\Facebook_pod_a\\train\\1.opt": "aefc752eafa67731918377b6dddcf014026144f1aa31dff066a665d79217e68c",
+    "figret-main\\Data\\Facebook_pod_a\\train\\2.opt": "bedb0aaa6bc2e4c2726b5533ecef407a81a2a152cfe3325863adc6bd08ff229b",
+    "figret-main\\Data\\Facebook_pod_a\\train\\3.opt": "c8b37432d793bc2ea3c79da4e9a25f60565ee3105a7803296c71c31bc4bf4c54",
+    "figret-main\\Data\\Facebook_pod_a\\train\\4.opt": "831bdd7f323fb2194c2e5a7f90a91a3573add8411f0547be6ac7d3575b7a7091"
+  }
+}

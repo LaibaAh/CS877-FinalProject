@@ -1,0 +1,45 @@
+% Complete course manuscript draft in the Wiley PDF-design template.
+% Wiley PDF-design template, with IJNM author order and separate appendix source.
+% Compile with XeLaTeX twice or Tectonic. This is not a journal submission.
+\documentclass[AMA]{USG}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{amsmath}
+\usepackage{array}
+\graphicspath{{figures/}}
+\articletype{RESEARCH ARTICLE -- COURSE DRAFT}
+\journal{International Journal of Network Management}
+\copyyear{2026}
+\received{}\revised{}\accepted{}\articledoi{}\volume{}\startpage{1}
+\makeatletter
+\def\@dummy@received{}\def\@dummy@revised{}\def\@dummy@accepted{}
+\def\rhlogo{}
+\patchcmd{\@maketitle}{\includegraphics[width=26.5mm]{Wiley_logo.eps}}{}{}{\errmessage{Wiley logo adapter failed}}
+\patchcmd{\@maketitle}{\includegraphics[width=56mm]{allergy.eps}}{}{}{\errmessage{Journal logo adapter failed}}
+\patchcmd{\@@articletype}{\includegraphics[width=0.70in]{images/openaccess}}{}{}{\errmessage{Open-access icon adapter failed}}
+\def\oddfoot@titlepage@info{}\def\evenfoot@titlepage@info{}
+\def\oddhead@titlepage@info{}\def\evenhead@titlepage@info{}
+\makeatother
+\begin{document}
+\raggedbottom
+\title{Mean-preserving tail control in learned traffic engineering: a reproducibility and feasibility study}
+\author[1]{Laiba Ahmed}
+\authormark{AHMED}
+\titlemark{Mean-preserving tail control}
+\address[1]{\orgdiv{School of Electrical Engineering and Computer Science, }\orgname{National University of Sciences and Technology, }\orgaddress{\country{Pakistan}}}
+\keywords{Traffic engineering; network management; risk-sensitive optimization; learned routing; congestion control}
+\abstract[ABSTRACT]{We examine whether adding conditional value-at-risk (CVaR) training to a FIGRET-style learned traffic-engineering policy can reduce upper-tail congestion while preserving mean performance and practical capacity headroom. A matched exploratory benchmark evaluates 165 neural fits across five workloads and three initialization seeds, with continued mean training and a FIGRET-style pair penalty as controls. We report normalized and absolute congestion, CVaR at 0.9, the absolute 99th percentile, and measured training cost. CVaR weighting lowers normalized tail congestion in some settings but can worsen mean or absolute congestion; no fixed configuration establishes the joint objective. A single exploratory Abilene mixture improves mean and both CVaR point estimates against endpoint-specific controls, but its normalized-tail uncertainty includes zero and its capacity proxy worsens. Trace-specific path and physical-cut bounds show limited remaining capacity headroom on several inspected cases. The results identify implementation, transfer, and physical-feasibility limits; they do not establish a new state-of-the-art method or deployment benefit.}
+\maketitle
+\noindent\textbf{Reproducibility repository:} \url{https://github.com/LaibaAh/CS877-FinalProject}\par
+\input{introduction_literature}
+\input{methods}
+\input{results}
+\input{discussion}
+\section{Conclusion}
+Across five development workloads, three initialization seeds, and the documented exploratory analyses, the tested FIGRET-style CVaR extensions did not establish a joint improvement in mean congestion, tail congestion, and capacity headroom. The best Abilene mixture provides evidence that complementary policies can improve selected point estimates, but conditional uncertainty and a worse capacity proxy preclude a practical-success claim. Loss comparability, decision information, complete controls, and physical headroom should be assessed together when evaluating risk-aware traffic engineering. These findings are bounded to the tested traces, path sets, policies, and modeled capacity cases. Independent confirmation on untouched workloads and a frozen evaluation protocol is needed before any deployment or broad generalization claim.
+\input{generated/references}
+\par\medskip\noindent{\small\textbf{AI assistance:} OpenAI Codex assisted with code execution, evidence organization and manuscript drafting.\par}
+\clearpage
+\appendix
+\input{appendix_strategies}
+\end{document}

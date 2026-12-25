@@ -1,0 +1,26 @@
+{
+  "family": "gated_absolute",
+  "weight": 100.0,
+  "seed": 22,
+  "selected_epoch": 0,
+  "fallback_to_teacher": true,
+  "runtime_seconds": 6.4206537999998545,
+  "train_mean": 1.6110193172774927,
+  "train_absolute_mean": 3.2054910682084405,
+  "tune": {
+    "mean": 1.6222111153876204,
+    "cvar90": 1.9647149815564167,
+    "p99": 2.1131270658458248,
+    "absolute_mean": 3.2223178798502143,
+    "absolute_cvar90": 4.622463356364857,
+    "capacity_requirement_q99": 5.336365542411804
+  },
+  "calibration": {
+    "mean": 1.6130255248738403,
+    "cvar90": 1.9428854283999624,
+    "p99": 2.0573833360801155,
+    "absolute_mean": 3.2148697850059467,
+    "absolute_cvar90": 4.573613917113649,
+    "capacity_requirement_q99": 5.164942741394043
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "Abilene",
+  "history": 12,
+  "topology_nodes": 12,
+  "topology_edges": 30,
+  "paths": 392,
+  "raw_development_snapshots": 38476,
+  "partition_boundaries": {
+    "train": [
+      0,
+      28857
+    ],
+    "tune": [
+      28857,
+      33667
+    ],
+    "calibration": [
+      33667,
+      38476
+    ]
+  },
+  "target_counts": {
+    "train": 28809,
+    "tune": 4798,
+    "calibration": 4797
+  },
+  "units": "Mbps; capacities and demand scaled together",
+  "capacity_numeric_unit": 9920.0,
+  "scaling": "log1p(training-prefix commodity mean normalized input)",
+  "oracle": "offline per-snapshot optimum over the same up-to-three loopless candidate paths",
+  "test_loaded": false,
+  "holdout_members_unread": 9620,
+  "hashes": {
+    "research_extension\\data\\prepared\\Abilene\\development.npz": "6649af82bf9b2ac528976d87940f10574b8a6fefcac8a5ac93611e3fa8f90f2a",
+    "research_extension\\data\\derived\\Abilene\\optima_development.npz": "d2cd064d1ea37ae5a125a46a6c89a051a238fbda4748acb5f6e0c1c66081afa5"
+  }
+}

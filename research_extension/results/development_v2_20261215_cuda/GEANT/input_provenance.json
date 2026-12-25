@@ -1,0 +1,39 @@
+{
+  "dataset": "GEANT",
+  "history": 12,
+  "topology_nodes": 22,
+  "topology_edges": 72,
+  "paths": 1386,
+  "raw_train_snapshots": 8080,
+  "partition_boundaries": {
+    "train": [
+      0,
+      6868
+    ],
+    "tune": [
+      6868,
+      7474
+    ],
+    "calibration": [
+      7474,
+      8080
+    ]
+  },
+  "scaling": "log1p(demand / training-prefix commodity mean); demands/capacities scaled together",
+  "capacity_numeric_unit": 2400000000.0,
+  "test_loaded": false,
+  "hashes": {
+    "figret-main\\Data\\GEANT\\GEANT.json": "dff4be2aad72a8aa0d153396906c535cdb4114850e88447c8448e65ebb878279",
+    "figret-main\\Data\\GEANT\\tunnels.txt": "84d49bee98badf88f81c50210ab75728562f21c19a79dc14e7faa731efabad05",
+    "figret-main\\Data\\GEANT\\train\\1.hist": "4e703d862773d03b7c9f53989cee22074fb187c7d08797e5990aa008fe30a8a9",
+    "figret-main\\Data\\GEANT\\train\\2.hist": "a67dd19c1de17306a49c18b35a487b330be317f4e39caa5c50642865dfe69e14",
+    "figret-main\\Data\\GEANT\\train\\3.hist": "cc6cafd277eeceeda1748baa7b18b553c53189375fa63af2f54f16a6c0ee9e17",
+    "figret-main\\Data\\GEANT\\train\\4.hist": "1bcb1875112850dde9c8058541c50848198f5195d50fe193d6998b6caf3117ad",
+    "figret-main\\Data\\GEANT\\train\\5.hist": "161167ccfbafb68cd8a34911b73c36bb0eddd651e3fe48ad3738320fed216173",
+    "figret-main\\Data\\GEANT\\train\\1.opt": "f72e36f395054970b58803de5cfa0057ef079f2caf28d3850a243782c0485d9d",
+    "figret-main\\Data\\GEANT\\train\\2.opt": "7abc0722e9fb0eba8cf33db502d8438e7a9a2601c1ef5c0d9d2fb494a86f1e55",
+    "figret-main\\Data\\GEANT\\train\\3.opt": "1aef2394286ed62c81bebb9808a8da42675272217bcb438316e3bf5abc665aa4",
+    "figret-main\\Data\\GEANT\\train\\4.opt": "03b379a9959b0800b62c5c2335dc3adc7e483e50fd99dc8e16ca2a2e82afa86e",
+    "figret-main\\Data\\GEANT\\train\\5.opt": "448cdac36584287e4b5cd9a5ce7566b61727cf3e7cda78f1a659d546fcb6fc89"
+  }
+}

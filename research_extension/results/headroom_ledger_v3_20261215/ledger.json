@@ -1,0 +1,1437 @@
+{
+  "created_utc": "2026-12-15T19:09:11.695258+00:00",
+  "purpose": "Necessary-condition development ledger",
+  "practical_gate_fraction": 0.05,
+  "gate_origin": "Prospective study engineering choice, not user-specified economic cost model",
+  "comparator_pool": "All complete classical controls plus each of the three frozen mean-trained FIGRET continuation realizations; strongest realization is a necessary-condition bound, not seed-averaged inference",
+  "test_loaded": false,
+  "goal_achieved": false,
+  "records": [
+    {
+      "dataset": "Facebook_pod_a",
+      "partition": "tune",
+      "n": 550,
+      "best_complete_capacity_comparator": "cope_full_training",
+      "best_comparator_capacity_q99": 7.438990116119385,
+      "stored_oracle_capacity_q99": 5.951282501220703,
+      "optimistic_max_further_capacity_reduction_fraction": 0.19998784669373337,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.2290986776351929,
+          "normalized_cvar90": 1.5198177619413897,
+          "absolute_cvar90": 7.142879182642156,
+          "capacity_q99": 8.084481239318848,
+          "sha256": "755023bc00d7add74187a349378cd04159798557e8e5f8d0a61e43b8254e0697",
+          "minimum_saved_edge_utilization": 0.31566667556762695,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.3637945652008057,
+          "normalized_cvar90": 1.8823104598305442,
+          "absolute_cvar90": 8.502876377105713,
+          "capacity_q99": 10.178494453430176,
+          "sha256": "f0c1328d6351f0283e1d0015b9622d1c50eefe4cb4855ec20a5e7394614c603e",
+          "minimum_saved_edge_utilization": -6.733059392010276e-15,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.1542260646820068,
+          "normalized_cvar90": 1.4811983390287922,
+          "absolute_cvar90": 6.926483587785201,
+          "capacity_q99": 8.386062622070312,
+          "sha256": "4cc4ac640b7cd08546f5394153c7bd26ab9f2b0721e277e3558b02ed19245cf7",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.2260621786117554,
+          "normalized_cvar90": 1.679457001252608,
+          "absolute_cvar90": 7.528066010908647,
+          "capacity_q99": 9.313977241516113,
+          "sha256": "d6a97afd5d27f851181bd87179e2c5949b0ac7fc8c884f282e3b2cc767fb19f8",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.2552584409713745,
+          "normalized_cvar90": 1.6903345129706642,
+          "absolute_cvar90": 7.518878971446644,
+          "capacity_q99": 9.144227981567383,
+          "sha256": "c7334a633b00a49b7a1ebeac9c2a12353b7d0f914db98b91fb8ed379df49cf87",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.2552584409713745,
+          "normalized_cvar90": 1.6903345129706642,
+          "absolute_cvar90": 7.518878971446644,
+          "capacity_q99": 9.144227981567383,
+          "sha256": "c7334a633b00a49b7a1ebeac9c2a12353b7d0f914db98b91fb8ed379df49cf87",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 1.3975785970687866,
+          "normalized_cvar90": 1.5541087388992307,
+          "absolute_cvar90": 7.508746684681285,
+          "capacity_q99": 8.089272499084473,
+          "sha256": "e21012006c8a79388801bb4a767ed5adef9b8344a6930361e7681230ce4b75ac",
+          "minimum_saved_edge_utilization": 1.2834333181381226,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.3975785970687866,
+          "normalized_cvar90": 1.5541087388992307,
+          "absolute_cvar90": 7.508746684681285,
+          "capacity_q99": 8.089272499084473,
+          "sha256": "e21012006c8a79388801bb4a767ed5adef9b8344a6930361e7681230ce4b75ac",
+          "minimum_saved_edge_utilization": 1.2834333181381226,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.383867859840393,
+          "normalized_cvar90": 1.4867050821130927,
+          "absolute_cvar90": 7.545476410605691,
+          "capacity_q99": 8.077856063842773,
+          "sha256": "ba98ec4b6a6a0f84023ae5e0261d7cbda08453d05bf77e8742b74295b1eb0805",
+          "minimum_saved_edge_utilization": 1.0418750047683716,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.2060837745666504,
+          "normalized_cvar90": 1.3573300946842541,
+          "absolute_cvar90": 6.828481119329279,
+          "capacity_q99": 7.438990116119385,
+          "sha256": "d9a5505aad24d31073998c8c6f20b1ffcce744fbb5cb4ce6abd20402d019a815",
+          "minimum_saved_edge_utilization": 0.5623690485954285,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.1215794860547732,
+          "normalized_cvar90": 1.4256143106873211,
+          "absolute_cvar90": 6.731823522394355,
+          "capacity_q99": 8.479997968673706,
+          "sha256": "e734704f296bb0f69a2b07de5360dafaec3c10cdb83f16a2887cc562e6270677",
+          "minimum_saved_edge_utilization": 0.34433990716934204
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.1214362188189633,
+          "normalized_cvar90": 1.4233598325505064,
+          "absolute_cvar90": 6.7300632390108985,
+          "capacity_q99": 8.408183641433716,
+          "sha256": "46321c12995b401f8062967bd8070ea9532ce96dce908f1b4e87ff5c1e797008",
+          "minimum_saved_edge_utilization": 0.3233257532119751
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.12141034023855,
+          "normalized_cvar90": 1.427780701619803,
+          "absolute_cvar90": 6.745060834017668,
+          "capacity_q99": 8.470434942245483,
+          "sha256": "2a2046d0dd45e8993a6308f0d8eafbdd16dfa7afc6cbb5fa5af2275ec2d7f117",
+          "minimum_saved_edge_utilization": 0.31573617458343506
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6387,
+      "source_index_max": 6936
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "partition": "calibration",
+      "n": 551,
+      "best_complete_capacity_comparator": "figret_continued_mean_s22",
+      "best_comparator_capacity_q99": 7.501269578933716,
+      "stored_oracle_capacity_q99": 6.046016693115234,
+      "optimistic_max_further_capacity_reduction_fraction": 0.1940008781853887,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.2208517789840698,
+          "normalized_cvar90": 1.5098353697903144,
+          "absolute_cvar90": 6.982641808566944,
+          "capacity_q99": 8.216192245483398,
+          "sha256": "6ec21330bad899ae5182aa5bcbc18064562b67950ee260645e5cab91e5b52bf2",
+          "minimum_saved_edge_utilization": 0.1056826040148735,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.357851505279541,
+          "normalized_cvar90": 1.8856621640996363,
+          "absolute_cvar90": 8.308476353730136,
+          "capacity_q99": 10.208309173583984,
+          "sha256": "3f4078f0a37881e5272881215e038edbf1231cdb1a9b365a1bc8417486a27e8d",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.1409785747528076,
+          "normalized_cvar90": 1.422449258191616,
+          "absolute_cvar90": 6.588334719628475,
+          "capacity_q99": 7.607343673706055,
+          "sha256": "5f5781bf1e5cdc286a6ed0bbb7a56af0d54eb41e7b85408208e30462e984666c",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.2042863368988037,
+          "normalized_cvar90": 1.5769320365088821,
+          "absolute_cvar90": 7.037292787686883,
+          "capacity_q99": 8.258611679077148,
+          "sha256": "5d521d809d0e56dcc38472188b63f122d60afff85e3d07344853c80ab66a2c57",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.248515009880066,
+          "normalized_cvar90": 1.6613729489044355,
+          "absolute_cvar90": 7.27413025785055,
+          "capacity_q99": 8.617094039916992,
+          "sha256": "6812a71a75d562cecdd073e01efb3eab5922b3ed619f38750f24800d08ea9c52",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.248515009880066,
+          "normalized_cvar90": 1.6613729489044355,
+          "absolute_cvar90": 7.27413025785055,
+          "capacity_q99": 8.617094039916992,
+          "sha256": "6812a71a75d562cecdd073e01efb3eab5922b3ed619f38750f24800d08ea9c52",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 1.4015313386917114,
+          "normalized_cvar90": 1.5572229429078839,
+          "absolute_cvar90": 7.416606598454249,
+          "capacity_q99": 7.825033187866211,
+          "sha256": "6104eed6f5cae3200b3d3b7ba75bed69137b53bf41bea2c6d2a9bed5f2e6e91e",
+          "minimum_saved_edge_utilization": 1.1833666563034058,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.4015313386917114,
+          "normalized_cvar90": 1.5572229429078839,
+          "absolute_cvar90": 7.416606598454249,
+          "capacity_q99": 7.825033187866211,
+          "sha256": "6104eed6f5cae3200b3d3b7ba75bed69137b53bf41bea2c6d2a9bed5f2e6e91e",
+          "minimum_saved_edge_utilization": 1.1833666563034058,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.3864632844924927,
+          "normalized_cvar90": 1.4897718474999098,
+          "absolute_cvar90": 7.44300248791648,
+          "capacity_q99": 8.164287567138672,
+          "sha256": "639e3532d932ceed540405eead0179e79953138c7038b53d6149b4d9acddeb48",
+          "minimum_saved_edge_utilization": 0.907325029373169,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.199540615081787,
+          "normalized_cvar90": 1.3298370907397539,
+          "absolute_cvar90": 6.632247039497224,
+          "capacity_q99": 7.717438697814941,
+          "sha256": "6d8b055ce5db454520b5fcbb08a9cad1963500c967596c76cfe0edcc70647f26",
+          "minimum_saved_edge_utilization": 0.5638307929039001,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.1112232972851979,
+          "normalized_cvar90": 1.375698171178584,
+          "absolute_cvar90": 6.455116195817175,
+          "capacity_q99": 7.588345766067505,
+          "sha256": "4377aff1090d027e1e66d9ffa6b9361a00158a900581a833f25024b5be0fe824",
+          "minimum_saved_edge_utilization": 0.34200403094291687
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.1109721156538348,
+          "normalized_cvar90": 1.374234751999834,
+          "absolute_cvar90": 6.451893135770046,
+          "capacity_q99": 7.501269578933716,
+          "sha256": "ac5755f420690de8e638bd838be685245c8e911f69cc911877ac4a6af176226f",
+          "minimum_saved_edge_utilization": 0.3282451629638672
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.1103170044050168,
+          "normalized_cvar90": 1.3762012200646234,
+          "absolute_cvar90": 6.470272761723956,
+          "capacity_q99": 7.571969747543335,
+          "sha256": "a29de9a75342a4bfce46e084f6c7b89e3d44954903f21751a666003976ff4735",
+          "minimum_saved_edge_utilization": 0.31403082609176636
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6949,
+      "source_index_max": 7499
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "partition": "tune",
+      "n": 550,
+      "best_complete_capacity_comparator": "figret_continued_mean_s23",
+      "best_comparator_capacity_q99": 4.48805510997772,
+      "stored_oracle_capacity_q99": 3.8641974925994873,
+      "optimistic_max_further_capacity_reduction_fraction": 0.13900400108530087,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.5218737125396729,
+          "normalized_cvar90": 1.8375905882228505,
+          "absolute_cvar90": 5.537545915083452,
+          "capacity_q99": 6.033487796783447,
+          "sha256": "74dca21a7500545aefdc5a3e66386abb0b73d4be18f938e90687a07a3455da8b",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.4904215335845947,
+          "normalized_cvar90": 2.1060300328514794,
+          "absolute_cvar90": 6.229767513275147,
+          "capacity_q99": 7.074899673461914,
+          "sha256": "ebf6d02788c449031761e77ae64bea8acd8826bc70a784878795d5008e054c58",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.1436994075775146,
+          "normalized_cvar90": 1.4367056651548906,
+          "absolute_cvar90": 4.376280021667481,
+          "capacity_q99": 5.003556728363037,
+          "sha256": "64682b19bc2df2c71432ff44aa956969d0cbb8fb351784c3b299bae83644ff0d",
+          "minimum_saved_edge_utilization": -4.05544569009441e-14,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.202770471572876,
+          "normalized_cvar90": 1.5119864030317829,
+          "absolute_cvar90": 4.504792369495739,
+          "capacity_q99": 4.937761306762695,
+          "sha256": "03a253568197ca74f179d1bddd2aad6f1e44f8e1f6e475bab5dea013c24e2e20",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.3312329053878784,
+          "normalized_cvar90": 1.6760897701436823,
+          "absolute_cvar90": 5.043786343661222,
+          "capacity_q99": 5.364920616149902,
+          "sha256": "189bea4dcc3140e3023314afb57135044e9b102ab8d95b2e3533c63824dfd576",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.3312329053878784,
+          "normalized_cvar90": 1.6760897701436823,
+          "absolute_cvar90": 5.043786343661222,
+          "capacity_q99": 5.364920616149902,
+          "sha256": "189bea4dcc3140e3023314afb57135044e9b102ab8d95b2e3533c63824dfd576",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 2.129272699356079,
+          "normalized_cvar90": 2.411507593501698,
+          "absolute_cvar90": 7.2704892765391955,
+          "capacity_q99": 7.529225826263428,
+          "sha256": "71a782205a5d9d911c501199112028405d222c59757d6b40b00aecb2e92de595",
+          "minimum_saved_edge_utilization": 0.0024933333043009043,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 2.129272699356079,
+          "normalized_cvar90": 2.411507593501698,
+          "absolute_cvar90": 7.2704892765391955,
+          "capacity_q99": 7.529225826263428,
+          "sha256": "71a782205a5d9d911c501199112028405d222c59757d6b40b00aecb2e92de595",
+          "minimum_saved_edge_utilization": 0.0024933333043009043,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.8934557437896729,
+          "normalized_cvar90": 2.072445266897028,
+          "absolute_cvar90": 6.68048901124434,
+          "capacity_q99": 6.89737606048584,
+          "sha256": "b5c00ef6ce71fe10be86625e3f4a43d282966a02675ecf46d3415ca6eee01d78",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.503111720085144,
+          "normalized_cvar90": 1.7890478849411011,
+          "absolute_cvar90": 5.6011812990362,
+          "capacity_q99": 6.0058794021606445,
+          "sha256": "0afe7c8f1303c06bd9ab5cc7ba70e69caebd263a38fb22351207c9e3907fd583",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.0881922620242774,
+          "normalized_cvar90": 1.2839961368170834,
+          "absolute_cvar90": 3.997477557442405,
+          "capacity_q99": 4.502115359306333,
+          "sha256": "24fd286c517d682dd843586b458ad1f0a2db0ca2a5081542d533dc7367ed2e8c",
+          "minimum_saved_edge_utilization": 0.003741348395124078
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0880522989941674,
+          "normalized_cvar90": 1.2879320533457592,
+          "absolute_cvar90": 4.003474465283481,
+          "capacity_q99": 4.511606526374815,
+          "sha256": "3e4a934a4a1e8b5042d45075db2bc83bb8a1a03dcfd43f9f49bed3c4dad58191",
+          "minimum_saved_edge_utilization": 0.004032011143863201
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.0881628419190263,
+          "normalized_cvar90": 1.2842677012671835,
+          "absolute_cvar90": 3.9916261022741146,
+          "capacity_q99": 4.48805510997772,
+          "sha256": "20d4a6de7891e918066d6e12cf26e13d6934575d3f0ffe210c52f12e6b4ed8b5",
+          "minimum_saved_edge_utilization": 0.0037436853162944317
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6387,
+      "source_index_max": 6936
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "partition": "calibration",
+      "n": 551,
+      "best_complete_capacity_comparator": "figret_continued_mean_s23",
+      "best_comparator_capacity_q99": 4.3854146003723145,
+      "stored_oracle_capacity_q99": 3.8545117378234863,
+      "optimistic_max_further_capacity_reduction_fraction": 0.12106104232510995,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.5001879930496216,
+          "normalized_cvar90": 1.7881084224057067,
+          "absolute_cvar90": 5.641714024240871,
+          "capacity_q99": 6.109494209289551,
+          "sha256": "163da1deea711010f7ffc7f275fc880f7a28dd7eebc34aab484f9b4b2533a54f",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.4783695936203003,
+          "normalized_cvar90": 2.0181109256190526,
+          "absolute_cvar90": 6.123117117180798,
+          "capacity_q99": 7.036571979522705,
+          "sha256": "9d57a2da73c944dc8ccae3d251745cb4c2e36cc6e0db3e763e763878b284592b",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.1360406875610352,
+          "normalized_cvar90": 1.3900924466699092,
+          "absolute_cvar90": 4.29809988258971,
+          "capacity_q99": 4.683337211608887,
+          "sha256": "2a6a0b76df9c7a8222f9b32ea1a9d24814bd8a7358fd41a77fc8ceff98d20a07",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.1993623971939087,
+          "normalized_cvar90": 1.4987917563010908,
+          "absolute_cvar90": 4.543851299424353,
+          "capacity_q99": 4.920607566833496,
+          "sha256": "223a5f476a6c57ed8f63c23fd202ccd63ac74c64a19339e18c659d8b4726e7ac",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.3404902219772339,
+          "normalized_cvar90": 1.680288037890315,
+          "absolute_cvar90": 5.165236421159305,
+          "capacity_q99": 5.670538902282715,
+          "sha256": "e34d24871355fda9719b9ed55fb916ddc82f70703aeb596c4f0e44122f5a4f8a",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.3404902219772339,
+          "normalized_cvar90": 1.680288037890315,
+          "absolute_cvar90": 5.165236421159305,
+          "capacity_q99": 5.670538902282715,
+          "sha256": "e34d24871355fda9719b9ed55fb916ddc82f70703aeb596c4f0e44122f5a4f8a",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 2.1370816230773926,
+          "normalized_cvar90": 2.4289463808229312,
+          "absolute_cvar90": 7.510063867170884,
+          "capacity_q99": 7.837347030639648,
+          "sha256": "9a7b6ba5708482a731d03efc82c386e2056392572ae8c80e8ed63cbbe41d75ef",
+          "minimum_saved_edge_utilization": 0.0016400000313296914,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 2.1370816230773926,
+          "normalized_cvar90": 2.4289463808229312,
+          "absolute_cvar90": 7.510063867170884,
+          "capacity_q99": 7.837347030639648,
+          "sha256": "9a7b6ba5708482a731d03efc82c386e2056392572ae8c80e8ed63cbbe41d75ef",
+          "minimum_saved_edge_utilization": 0.0016400000313296914,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.9029089212417603,
+          "normalized_cvar90": 2.0823216771473683,
+          "absolute_cvar90": 6.88100510543574,
+          "capacity_q99": 7.226476192474365,
+          "sha256": "6634f0b25326e8d82eb724372f27b498177b8ed27cfd15d6c07a6c8e7cd6175e",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.503623604774475,
+          "normalized_cvar90": 1.8046913032306733,
+          "absolute_cvar90": 5.77849148492415,
+          "capacity_q99": 6.3692474365234375,
+          "sha256": "145991fb12b648a900ed57be63e72c4ff661c094ed7643edb303060da3499fa9",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.0842430774433283,
+          "normalized_cvar90": 1.2607016575167975,
+          "absolute_cvar90": 4.041872423054302,
+          "capacity_q99": 4.399378061294556,
+          "sha256": "4b3adf4cc009109cbd876e99b030d112a08098457c6f3f9febfbf69c82f42969",
+          "minimum_saved_edge_utilization": 0.002460711169987917
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0848393926165116,
+          "normalized_cvar90": 1.26519265211162,
+          "absolute_cvar90": 4.05566759074881,
+          "capacity_q99": 4.397362947463989,
+          "sha256": "0c272ff148bdd9fe02c299f6ef6977761ee94e231020b601d50f93b4d65cff6d",
+          "minimum_saved_edge_utilization": 0.002642607782036066
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.083685369469303,
+          "normalized_cvar90": 1.2585891981753095,
+          "absolute_cvar90": 4.032895770998919,
+          "capacity_q99": 4.3854146003723145,
+          "sha256": "120b171c821a061c150839f8f46e5a9057ffd6735167fda7a5e97e23fbd696e3",
+          "minimum_saved_edge_utilization": 0.0024622296914458275
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6949,
+      "source_index_max": 7499
+    },
+    {
+      "dataset": "pFabric",
+      "partition": "tune",
+      "n": 550,
+      "best_complete_capacity_comparator": "figret_continued_mean_s21",
+      "best_comparator_capacity_q99": 5.228285732269286,
+      "stored_oracle_capacity_q99": 3.1790947914123535,
+      "optimistic_max_further_capacity_reduction_fraction": 0.391943180956849,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 2.0635335445404053,
+          "normalized_cvar90": 2.7537843747572466,
+          "absolute_cvar90": 6.003744428808039,
+          "capacity_q99": 6.671362400054932,
+          "sha256": "013f337650fa1468b5c6362332d734dd203e36c5fa08e14bbb974f07eb39973a",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 2.959752321243286,
+          "normalized_cvar90": 4.4901342912153765,
+          "absolute_cvar90": 9.58782391981645,
+          "capacity_q99": 10.711844444274902,
+          "sha256": "640a75190ae64c9ab9265d8b19828ece409ddeb69595d582cc13d73abf8aeac1",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.9425066709518433,
+          "normalized_cvar90": 2.6771467555652966,
+          "absolute_cvar90": 6.123197113383901,
+          "capacity_q99": 7.358862400054932,
+          "sha256": "a54c50ecdc01ce7b36d01a05c3f4873e1b7379a53a1bdf4243ece9842e66f895",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 2.0543458461761475,
+          "normalized_cvar90": 2.8223715218630705,
+          "absolute_cvar90": 6.529910096255216,
+          "capacity_q99": 7.934690952301025,
+          "sha256": "e3867f152dcd88bd3203319e908f75e575e0483c6b37371d097399fcc4204972",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.9681607484817505,
+          "normalized_cvar90": 2.6514880527149547,
+          "absolute_cvar90": 5.893859767913819,
+          "capacity_q99": 6.8053507804870605,
+          "sha256": "08cd1a38ce91010df0ba3eb7aa8c0403c3d2a91bff17ba3a409806c3d2ffb4b0",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.9681607484817505,
+          "normalized_cvar90": 2.6514880527149547,
+          "absolute_cvar90": 5.893859767913819,
+          "capacity_q99": 6.8053507804870605,
+          "sha256": "08cd1a38ce91010df0ba3eb7aa8c0403c3d2a91bff17ba3a409806c3d2ffb4b0",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 2.3368265628814697,
+          "normalized_cvar90": 3.0306912465529012,
+          "absolute_cvar90": 6.40496570413763,
+          "capacity_q99": 7.186415195465088,
+          "sha256": "9ffe59d1401f293331b5f363bab9e657334927ea4db4b280e35af454c391cda2",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 2.3368265628814697,
+          "normalized_cvar90": 3.0306912465529012,
+          "absolute_cvar90": 6.40496570413763,
+          "capacity_q99": 7.186415195465088,
+          "sha256": "9ffe59d1401f293331b5f363bab9e657334927ea4db4b280e35af454c391cda2",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 2.1890199184417725,
+          "normalized_cvar90": 2.8012609308416194,
+          "absolute_cvar90": 6.004007981040261,
+          "capacity_q99": 6.882580280303955,
+          "sha256": "d7fddb51da1668e85b142a32f93e0325e2d6448bb0481ece9044ec7827f85665",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.710446834564209,
+          "normalized_cvar90": 2.069524528763511,
+          "absolute_cvar90": 4.763446495749734,
+          "capacity_q99": 5.3800153732299805,
+          "sha256": "4cf574405484b7fe6452cfbd23c45bbab22f4835cf190752fc5d6c33cd4de4b1",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.6204124291289148,
+          "normalized_cvar90": 1.9877817308214774,
+          "absolute_cvar90": 4.636338875510476,
+          "capacity_q99": 5.228285732269286,
+          "sha256": "1bcb1564c4ddb9b13a152ad60cfdf6d48670117324c443ad484f274d145095c7",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.622211093761496,
+          "normalized_cvar90": 1.9647149437561533,
+          "absolute_cvar90": 4.622463287006725,
+          "capacity_q99": 5.336365542411804,
+          "sha256": "857425d1999191f69b3e2992431c05521fc5f19a6f78e3e0ae03d48c05f9f7ed",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.6224178078275038,
+          "normalized_cvar90": 1.9780610327799415,
+          "absolute_cvar90": 4.629580532420765,
+          "capacity_q99": 5.262131567001342,
+          "sha256": "e414ffde9b2ea8f5c5d5bcb72ef3edc0a2593bbdcb1f1ee2f12c4c10f314417e",
+          "minimum_saved_edge_utilization": 0.0
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6387,
+      "source_index_max": 6936
+    },
+    {
+      "dataset": "pFabric",
+      "partition": "calibration",
+      "n": 551,
+      "best_complete_capacity_comparator": "figret_continued_mean_s22",
+      "best_comparator_capacity_q99": 5.164942741394043,
+      "stored_oracle_capacity_q99": 3.1852991580963135,
+      "optimistic_max_further_capacity_reduction_fraction": 0.3832847104832403,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 2.0813724994659424,
+          "normalized_cvar90": 2.8078733494407255,
+          "absolute_cvar90": 5.877934022304584,
+          "capacity_q99": 6.677421569824219,
+          "sha256": "df32fdce734f2b56943ea65f9636cef6a94959b1ace1779a595caaab0e1994b8",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 2.9374196529388428,
+          "normalized_cvar90": 4.319697026548715,
+          "absolute_cvar90": 9.383864897781622,
+          "capacity_q99": 10.96663761138916,
+          "sha256": "81155081ca163f2008ef247bf4ae0a1308592bbe4ad2d9b46eeff1464eb81ee7",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.9379844665527344,
+          "normalized_cvar90": 2.6203927288470816,
+          "absolute_cvar90": 5.823646526371286,
+          "capacity_q99": 6.558148384094238,
+          "sha256": "9792bd2fbd19ed0d8ed5b8792d62537042f581410cb29b3aa6f178158fc0d746",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 2.0822954177856445,
+          "normalized_cvar90": 2.99605557490174,
+          "absolute_cvar90": 6.401221707165782,
+          "capacity_q99": 7.13282585144043,
+          "sha256": "51d764601112c1fc3b5c9e9abc08a35ff240dd0089b9035c9de133cc7f3b5df7",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_unclipped",
+          "mean": 1.9617191553115845,
+          "normalized_cvar90": 2.6006829825157265,
+          "absolute_cvar90": 5.807786420555599,
+          "capacity_q99": 6.5208330154418945,
+          "sha256": "2b75ef2134e366a9a154489958ad04df375e226d89e972695b6799260d36f693",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.9617191553115845,
+          "normalized_cvar90": 2.6006829825157265,
+          "absolute_cvar90": 5.807786420555599,
+          "capacity_q99": 6.5208330154418945,
+          "sha256": "2b75ef2134e366a9a154489958ad04df375e226d89e972695b6799260d36f693",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 2.3115270137786865,
+          "normalized_cvar90": 2.9824580739500735,
+          "absolute_cvar90": 6.464230849825103,
+          "capacity_q99": 7.444034099578857,
+          "sha256": "a8f0fb3082561329c0284ecfde567cb7b328fd05eb32a3ba4632e15455567892",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 2.3115270137786865,
+          "normalized_cvar90": 2.9824580739500735,
+          "absolute_cvar90": 6.464230849825103,
+          "capacity_q99": 7.444034099578857,
+          "sha256": "a8f0fb3082561329c0284ecfde567cb7b328fd05eb32a3ba4632e15455567892",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 2.186337471008301,
+          "normalized_cvar90": 2.8014760402499443,
+          "absolute_cvar90": 6.0793948000442315,
+          "capacity_q99": 6.575728893280029,
+          "sha256": "725e229017734b7bd366b5521c3111d392c11f31b04e5a320221d24489408776",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.6972079277038574,
+          "normalized_cvar90": 2.0532069855290187,
+          "absolute_cvar90": 4.840672660003773,
+          "capacity_q99": 5.405989646911621,
+          "sha256": "0f154c616af11ce877e60bee760fbe23eccea7c0cc8253c27a67a4b31683a1bc",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.6160792346437187,
+          "normalized_cvar90": 1.959540603741497,
+          "absolute_cvar90": 4.579420829641408,
+          "capacity_q99": 5.294968366622925,
+          "sha256": "b789e118d452918338a7cfeddffaa93fce4b7b95dd18f600899488b229239aa3",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.6130255097844497,
+          "normalized_cvar90": 1.9428853946433675,
+          "absolute_cvar90": 4.573613865189458,
+          "capacity_q99": 5.164942741394043,
+          "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.6139734667316799,
+          "normalized_cvar90": 1.9490964446271601,
+          "absolute_cvar90": 4.570726383403079,
+          "capacity_q99": 5.202661752700806,
+          "sha256": "88dcefd6c1787f164ff0b3a18ebba58aa119fb6bf76e98531f93bae4b492b67a",
+          "minimum_saved_edge_utilization": 0.0
+        }
+      ],
+      "excluded_incomplete_methods": [],
+      "source_index_min": 6949,
+      "source_index_max": 7499
+    },
+    {
+      "dataset": "GEANT",
+      "partition": "tune",
+      "n": 594,
+      "best_complete_capacity_comparator": "figret_continued_mean_s23",
+      "best_comparator_capacity_q99": 3.2247295212745692,
+      "stored_oracle_capacity_q99": 3.2247154712677,
+      "optimistic_max_further_capacity_reduction_fraction": 4.356956692430636e-06,
+      "five_percent_study_gate_numerically_possible": false,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.1530077457427979,
+          "normalized_cvar90": 1.443405967770201,
+          "absolute_cvar90": 3.082137204982616,
+          "capacity_q99": 3.380016326904297,
+          "sha256": "58c33e771c66067096d0867883dc7272bfa75e7bc112c5ce70964c6898865afc",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.0918465852737427,
+          "normalized_cvar90": 1.326551343455459,
+          "absolute_cvar90": 3.1599176813054966,
+          "capacity_q99": 3.3165245056152344,
+          "sha256": "26e357199665bd38f103065ef0eb1afaee93b6b00481f1d229b5ff24be6e0f7b",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.0556254386901855,
+          "normalized_cvar90": 1.2955959425229417,
+          "absolute_cvar90": 3.0346775729246813,
+          "capacity_q99": 3.321120500564575,
+          "sha256": "c53bc8bcb8c4667de90563621f46b74b665c2b39c16c142b106e5a42029397cf",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.0708926916122437,
+          "normalized_cvar90": 1.314593451994437,
+          "absolute_cvar90": 3.0419803500576856,
+          "capacity_q99": 3.2919483184814453,
+          "sha256": "9f7f3015649dcd86eab22998c2128233798b5ac89dba4eb811f4cfaf282dcaa1",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.9004334211349487,
+          "normalized_cvar90": 2.747361592572145,
+          "absolute_cvar90": 5.111384295453929,
+          "capacity_q99": 5.880321502685547,
+          "sha256": "e2c63635e3c751c640f2849aacb4e5be0eb8eeb7d44243f6fe6905c5af9f9c73",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 1.6545637845993042,
+          "normalized_cvar90": 2.3400070310040357,
+          "absolute_cvar90": 4.7402399252560805,
+          "capacity_q99": 5.149723529815674,
+          "sha256": "0deff8f4f109ce845a5da4d5c099fd960dc7dc8735dca2d491b1674875bb8423",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.316377878189087,
+          "normalized_cvar90": 1.3572190120966747,
+          "absolute_cvar90": 3.9161212131230516,
+          "capacity_q99": 4.285752296447754,
+          "sha256": "8ffb9e2db66df0257cd637402d145bc95b15fcf6389fa82b74c67c389bcd612f",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.9708913564682007,
+          "normalized_cvar90": 2.0134489367706605,
+          "absolute_cvar90": 5.838364430950949,
+          "capacity_q99": 6.378234386444092,
+          "sha256": "452f5841476c7083674da4212e71178a4d23937931197a3e42aa0f124f6ee9c7",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.007006729945464,
+          "normalized_cvar90": 1.067732129588109,
+          "absolute_cvar90": 2.9616211937734174,
+          "capacity_q99": 3.2247309923172023,
+          "sha256": "bd073d769b91bb774eaa18bdca0c10d3b685b6bde85cb7a4ac2b9d3b65587233",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0136226635252774,
+          "normalized_cvar90": 1.0804545639381773,
+          "absolute_cvar90": 2.968869644383389,
+          "capacity_q99": 3.2265538406372096,
+          "sha256": "81a843611fea895cb1ec5992f62f481b526c39c9063f9b31d420a61b82bcbcfa",
+          "minimum_saved_edge_utilization": 0.0
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.0207800856557336,
+          "normalized_cvar90": 1.166932192755764,
+          "absolute_cvar90": 2.961629808149755,
+          "capacity_q99": 3.2247295212745692,
+          "sha256": "31c7cb34f8ab2e0ae7647271fe098ffdd4dc41b811c7845edb37ce5ebcd0ebaa",
+          "minimum_saved_edge_utilization": 0.0
+        }
+      ],
+      "excluded_incomplete_methods": [
+        {
+          "method": "ols_unclipped",
+          "total": 594,
+          "successful_rows": 28,
+          "missing_or_failed_rows": 566,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        },
+        {
+          "method": "cope_full_training",
+          "total": 594,
+          "successful_rows": 0,
+          "missing_or_failed_rows": 594,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        }
+      ],
+      "source_index_min": 6880,
+      "source_index_max": 7473
+    },
+    {
+      "dataset": "GEANT",
+      "partition": "calibration",
+      "n": 594,
+      "best_complete_capacity_comparator": "figret_continued_mean_s23",
+      "best_comparator_capacity_q99": 3.063701565265657,
+      "stored_oracle_capacity_q99": 3.063512086868286,
+      "optimistic_max_further_capacity_reduction_fraction": 6.184623186511473e-05,
+      "five_percent_study_gate_numerically_possible": false,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Historical supplied LP labels; only prior numeric checks here",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.1562532186508179,
+          "normalized_cvar90": 1.5030958680592803,
+          "absolute_cvar90": 3.0045713671931513,
+          "capacity_q99": 3.193681001663208,
+          "sha256": "049b3fcded1e402450832f8b358f304d10a24f3f526133cca6ab46ae724d7146",
+          "minimum_saved_edge_utilization": 0.0010855160653591156,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.0847551822662354,
+          "normalized_cvar90": 1.2611620044868805,
+          "absolute_cvar90": 3.047643405419809,
+          "capacity_q99": 3.2692556381225586,
+          "sha256": "8f3d7a169869ab5dd76b12da31dac73173b3d6c6d015a0d842bb6e11fe4fde69",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.0527349710464478,
+          "normalized_cvar90": 1.2840415692891336,
+          "absolute_cvar90": 2.9365828093454893,
+          "capacity_q99": 3.1183085441589355,
+          "sha256": "9a7e82c793f3c8ed40fd5ec05bb45a038cb7af9eae727098b703592e5b724344",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.0738263130187988,
+          "normalized_cvar90": 1.3583468399465284,
+          "absolute_cvar90": 2.94105721884705,
+          "capacity_q99": 3.10062837600708,
+          "sha256": "fa4210c3cf1622254dc55da4a7f5be0495578265a1eb55a8e2fbd18b7c13de26",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.9077324867248535,
+          "normalized_cvar90": 2.860051534793995,
+          "absolute_cvar90": 4.688202207738703,
+          "capacity_q99": 5.46226167678833,
+          "sha256": "7086b40ebea5a222642f4cefd9a71114d80e375e113ad9eeacd4ce7ab1508438",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 1.7980409860610962,
+          "normalized_cvar90": 2.7926618169855186,
+          "absolute_cvar90": 4.371740171002218,
+          "capacity_q99": 4.6711955070495605,
+          "sha256": "40603977b6124e97558209e0d4d2305adb313a6929e46bcdcbde1277b7937353",
+          "minimum_saved_edge_utilization": 0.01022704504430294,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.3193669319152832,
+          "normalized_cvar90": 1.372369723287897,
+          "absolute_cvar90": 3.7976527527125192,
+          "capacity_q99": 3.983368396759033,
+          "sha256": "2892c9444fed229b0a7d735e5d9bfe24e7cf58058d6d486da3bce01c1e3ea13e",
+          "minimum_saved_edge_utilization": 0.005303222686052322,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.9621037244796753,
+          "normalized_cvar90": 2.017710072424275,
+          "absolute_cvar90": 5.688949625098745,
+          "capacity_q99": 5.9938554763793945,
+          "sha256": "bd4fd5f2b6212f6cd5384a3a1d722837485eeecedcb822459f83b8ad6b8bd845",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.004207206310447,
+          "normalized_cvar90": 1.0396034254920246,
+          "absolute_cvar90": 2.9078356858455776,
+          "capacity_q99": 3.063781168460847,
+          "sha256": "99d0145f3b23094df988b1fcb318356cf0c013b1a8383f727384f24ee519bfec",
+          "minimum_saved_edge_utilization": 0.001589608145877719
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0206868596231247,
+          "normalized_cvar90": 1.1151540874471781,
+          "absolute_cvar90": 2.9177511549156523,
+          "capacity_q99": 3.070458335876466,
+          "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+          "minimum_saved_edge_utilization": 0.005397657863795757
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.0352362183082842,
+          "normalized_cvar90": 1.2148358903584797,
+          "absolute_cvar90": 2.9078269807577937,
+          "capacity_q99": 3.063701565265657,
+          "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+          "minimum_saved_edge_utilization": 0.005792348179966211
+        }
+      ],
+      "excluded_incomplete_methods": [
+        {
+          "method": "ols_unclipped",
+          "total": 594,
+          "successful_rows": 21,
+          "missing_or_failed_rows": 573,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        },
+        {
+          "method": "cope_full_training",
+          "total": 594,
+          "successful_rows": 0,
+          "missing_or_failed_rows": 594,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        }
+      ],
+      "source_index_min": 7486,
+      "source_index_max": 8079
+    },
+    {
+      "dataset": "Abilene",
+      "partition": "tune",
+      "n": 4798,
+      "best_complete_capacity_comparator": "ols_clipped_zero",
+      "best_comparator_capacity_q99": 0.13657927513122559,
+      "stored_oracle_capacity_q99": 0.12616488337516785,
+      "optimistic_max_further_capacity_reduction_fraction": 0.07625162562952226,
+      "five_percent_study_gate_numerically_possible": true,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Fresh independently computed development LP labels",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.1549798250198364,
+          "normalized_cvar90": 1.3933228767131853,
+          "absolute_cvar90": 0.0969836849699099,
+          "capacity_q99": 0.14595893025398254,
+          "sha256": "31418ee7283419e5853eb2965b59fe6c60ffd275d5f6df804f93475741f8de97",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.100484013557434,
+          "normalized_cvar90": 1.3093077691210564,
+          "absolute_cvar90": 0.09307946245643735,
+          "capacity_q99": 0.1414206326007843,
+          "sha256": "b1bbe8c04f9c0b1fbf25e50d64047a4afa9c8c2cb9aa8f312a224266ba48792b",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.0582623481750488,
+          "normalized_cvar90": 1.1810474163196942,
+          "absolute_cvar90": 0.08900327728024718,
+          "capacity_q99": 0.13741493225097656,
+          "sha256": "52e4b292eb08982083b6f8a81921363168ac3b70277d1a657f2266c4d07d971d",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.0862911939620972,
+          "normalized_cvar90": 1.2549660045338353,
+          "absolute_cvar90": 0.09104190225487405,
+          "capacity_q99": 0.13733406364917755,
+          "sha256": "a92f643d4d90e3d9cf20349e2245a34630521da036c399122cbdfb694b2a24ac",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.0915955305099487,
+          "normalized_cvar90": 1.2701067200001204,
+          "absolute_cvar90": 0.09132114859012924,
+          "capacity_q99": 0.13657927513122559,
+          "sha256": "d22036b040eb6fcc7aa5074b20f5649a7d1872421d1b6e9932940e808ce59211",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 4.317234992980957,
+          "normalized_cvar90": 4.88867205786377,
+          "absolute_cvar90": 0.25947539287837856,
+          "capacity_q99": 0.339751273393631,
+          "sha256": "24605ef7129b1423962e22779c97026148dbdfd731f5c48b9549231e70bcd1c5",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.6075148582458496,
+          "normalized_cvar90": 1.7713959479441292,
+          "absolute_cvar90": 0.10941956060883799,
+          "capacity_q99": 0.14811794459819794,
+          "sha256": "10d2a7d118c375639ae24d5d22d72e4e51d90a887b28b248c2e70caed3f41fd8",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.4659702777862549,
+          "normalized_cvar90": 1.5952120095603215,
+          "absolute_cvar90": 0.10425347243810307,
+          "capacity_q99": 0.136635884642601,
+          "sha256": "1ac80ce548523d0eed7f429433558a586e503017a62745f52632af6c32b7aa75",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.5764156579971313,
+          "normalized_cvar90": 1.7760039781122816,
+          "absolute_cvar90": 0.1105627308647401,
+          "capacity_q99": 0.1447525918483734,
+          "sha256": "17f03adda2e3c5d5f362fe62d8031c47c233cb91f82027e6e93e6fde42cc03d9",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.0685802122568697,
+          "normalized_cvar90": 1.1765185809543228,
+          "absolute_cvar90": 0.08971535783880649,
+          "capacity_q99": 0.13718079090118246,
+          "sha256": "cc9e9c85d7bc55a28d99ea6994d5eb18cab122d93595a4268541401d21348ec2",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0666146906139538,
+          "normalized_cvar90": 1.1723534688947066,
+          "absolute_cvar90": 0.08997110574164208,
+          "capacity_q99": 0.14050818786024946,
+          "sha256": "93e03d6a3d8dcac94447a2b1733f241be797a9a6ccb858debd9ae4219911b2b1",
+          "minimum_saved_edge_utilization": 2.229012352472637e-05
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.063247609469442,
+          "normalized_cvar90": 1.1706912406433658,
+          "absolute_cvar90": 0.08931303749784127,
+          "capacity_q99": 0.14058015286922357,
+          "sha256": "c3cbecb2bc2383b21f5333757eeea6120b0890e8b5b642d2ce468e1b93d779ad",
+          "minimum_saved_edge_utilization": 2.2290121705736965e-05
+        }
+      ],
+      "excluded_incomplete_methods": [
+        {
+          "method": "ols_unclipped",
+          "total": 4798,
+          "successful_rows": 3142,
+          "missing_or_failed_rows": 1656,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        }
+      ],
+      "source_index_min": 28869,
+      "source_index_max": 33666
+    },
+    {
+      "dataset": "Abilene",
+      "partition": "calibration",
+      "n": 4797,
+      "best_complete_capacity_comparator": "rolling_absolute_cvar",
+      "best_comparator_capacity_q99": 0.19096435606479645,
+      "stored_oracle_capacity_q99": 0.18908414244651794,
+      "optimistic_max_further_capacity_reduction_fraction": 0.009845887772064299,
+      "five_percent_study_gate_numerically_possible": false,
+      "primary_caution": "Bound conditional on stored per-snapshot optima and unchanged candidate paths; not proof of achievable causal gain or statistical inference",
+      "oracle_verification": "Fresh independently computed development LP labels",
+      "complete_methods": [
+        {
+          "method": "jupiter_peak",
+          "mean": 1.1796455383300781,
+          "normalized_cvar90": 1.5917714676659185,
+          "absolute_cvar90": 0.10104955719931068,
+          "capacity_q99": 0.1955348253250122,
+          "sha256": "4d2229f2c3e76912928bbc61004b163c6b42b8928a3dbf08baf3876b882182ea",
+          "minimum_saved_edge_utilization": 2.6002519007306546e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "persistence_te",
+          "mean": 1.1264715194702148,
+          "normalized_cvar90": 1.4646093337914088,
+          "absolute_cvar90": 0.09673104433186333,
+          "capacity_q99": 0.1955043375492096,
+          "sha256": "8be7135d91a4ae20b11b36adbe695f4e4ac25344e004b0140550a39fb7df7baa",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_mean",
+          "mean": 1.068684697151184,
+          "normalized_cvar90": 1.245804677487712,
+          "absolute_cvar90": 0.09075298800843941,
+          "capacity_q99": 0.19212818145751953,
+          "sha256": "f93b8cb82beb0bd7e5388620fa1429974dc23c1750a6643882a0f8900d00421d",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "rolling_absolute_cvar",
+          "mean": 1.1121705770492554,
+          "normalized_cvar90": 1.4505729518981436,
+          "absolute_cvar90": 0.09409631663311739,
+          "capacity_q99": 0.19096435606479645,
+          "sha256": "9dfe31ef899b5ee423e2342905eb4639943460553ff07765846c4a32762f264b",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "ols_clipped_zero",
+          "mean": 1.1189460754394531,
+          "normalized_cvar90": 1.4149452878804114,
+          "absolute_cvar90": 0.09440188118106554,
+          "capacity_q99": 0.19326484203338623,
+          "sha256": "7bb38667090bb1a147861455405d8da1dd45e173cf5c40563d7642d1feae4309",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "uniform",
+          "mean": 4.380577087402344,
+          "normalized_cvar90": 5.004707985429285,
+          "absolute_cvar90": 0.25961500406575894,
+          "capacity_q99": 0.374316543340683,
+          "sha256": "78341f02042f32cbdcc022a09ee78c15467ef9f2baf804232e6aaeae0612dac2",
+          "minimum_saved_edge_utilization": 2.6002519007306546e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "capacity_proportional",
+          "mean": 1.641015887260437,
+          "normalized_cvar90": 1.8438442287182644,
+          "absolute_cvar90": 0.11473943411135938,
+          "capacity_q99": 0.22003649175167084,
+          "sha256": "de879051295ddb9ebad05ce770f9737858dccff29fab74cfa3d9c9e4df7bff5b",
+          "minimum_saved_edge_utilization": 2.6002519007306546e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "oblivious",
+          "mean": 1.4877355098724365,
+          "normalized_cvar90": 1.6149446273163157,
+          "absolute_cvar90": 0.10659784559305695,
+          "capacity_q99": 0.2130725234746933,
+          "sha256": "aad60e8ffbccaa2c0f9d5bbbcb0ccfa96c6628f210c9f77d20b906a9c531e1fe",
+          "minimum_saved_edge_utilization": 2.6002519007306546e-05,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "cope_full_training",
+          "mean": 1.563538670539856,
+          "normalized_cvar90": 1.7113955011709745,
+          "absolute_cvar90": 0.1090893622628346,
+          "capacity_q99": 0.20794181525707245,
+          "sha256": "2882937dd75dfb78aa32ba081b68ca079690f723ef59db4b1e5e9457724bd8f1",
+          "minimum_saved_edge_utilization": 0.0,
+          "roundoff_policy": "Accept saved edge values down to -1e-10 without clipping or rewriting; MLU uses original max"
+        },
+        {
+          "method": "figret_continued_mean_s21",
+          "mean": 1.0727963236119336,
+          "normalized_cvar90": 1.2036119625482546,
+          "absolute_cvar90": 0.0912925207058241,
+          "capacity_q99": 0.21221782863140107,
+          "sha256": "76104e963994ab10b867fc9360e1990895bf9580221eedb865e1ba9929648760",
+          "minimum_saved_edge_utilization": 2.6002519007306546e-05
+        },
+        {
+          "method": "figret_continued_mean_s22",
+          "mean": 1.0708401860787653,
+          "normalized_cvar90": 1.1992070790864848,
+          "absolute_cvar90": 0.09164780762752495,
+          "capacity_q99": 0.21307507932186123,
+          "sha256": "9c354df35df2975b5a2916d534969671df94984025036ade4c58621bc204a0d0",
+          "minimum_saved_edge_utilization": 2.600252082629595e-05
+        },
+        {
+          "method": "figret_continued_mean_s23",
+          "mean": 1.065516820304367,
+          "normalized_cvar90": 1.190987659759879,
+          "absolute_cvar90": 0.091494503898722,
+          "capacity_q99": 0.21302002549171445,
+          "sha256": "98144d14ade1644f66a7dd676d1c018b80043e77b2e73f09d9f65a5c8c8e7b4a",
+          "minimum_saved_edge_utilization": 2.6002522645285353e-05
+        }
+      ],
+      "excluded_incomplete_methods": [
+        {
+          "method": "ols_unclipped",
+          "total": 4797,
+          "successful_rows": 3547,
+          "missing_or_failed_rows": 1250,
+          "rule": "Exclude whole method from this aligned comparison; no failed-row filtering"
+        }
+      ],
+      "source_index_min": 33679,
+      "source_index_max": 38475
+    }
+  ]
+}

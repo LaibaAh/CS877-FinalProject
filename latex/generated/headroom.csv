@@ -1,0 +1,8 @@
+workload,bound_percent,scope
+Meta DB,19.400087818538868,Candidate paths
+Meta WEB,12.106104232510994,Candidate paths
+pFabric,38.32847104832403,Candidate paths; IID synthetic traffic
+GEANT,0.006186144201281163,"Physical cut, observed trace"
+Abilene,0.9845887772064299,"Candidate paths, observed trace"
+BRAIN: all links 1 Gbps,-4.440892098500626e-14,"Modeled capacities, physical cut"
+BRAIN: access 1/core 10 Gbps,-4.440892098500626e-14,"Modeled capacities, physical cut"

@@ -1,0 +1,2779 @@
+{
+  "created_utc": "2026-12-25T07:56:03.193915+00:00",
+  "regenerator_sha256": "44e99f2e792a9100fe9ecc3d72c764d0deb2b4a809c69348cd4afc04e767b2ef",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "executable": "D:\\Research Assistant @ NYUAD\\Work\\Laiba\\AI Project\\research_extension\\.venv-cuda\\Scripts\\python.exe",
+  "versions": {
+    "numpy": "2.3.2",
+    "torch": "2.11.0+cu128",
+    "matplotlib": "3.10.8"
+  },
+  "sources": {
+    "research_extension/results/development_v2_20261215_cuda/artifact_sha256.json": {
+      "sha256": "3987334a8a7e1800a99c7c6101131a10fcca3ea1b1f70c34db6532281ea71855",
+      "role": "Frozen run artifact manifest",
+      "frozen_manifest_matched": false
+    },
+    "research_extension/results/development_v2_20261215_cuda/config.json": {
+      "sha256": "e36d505f2c44d7e53c33cf5562811cc8bc84e695ba94df517e663287409b6714",
+      "role": "Frozen training configuration",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/source_code/run_development.py": {
+      "sha256": "7d4db0214aa8bc1f8327e0cc093a9b1b2a26372db7b5021bc0c3043ed61056ea",
+      "role": "Runtime timer boundaries and equal extra-epoch schedule",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/source_code/routing_model.py": {
+      "sha256": "4f6abaae14d29c9912f476adb837ac52d2a0b87d0cc92c35cfc123c7e0d4146f",
+      "role": "RoutingMLP dimensions and tensor parameter interpretation",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/input_provenance.json": {
+      "sha256": "7fc4d4b8a42990bb0cc1ef5493c249dbcb0c268dc0cd8cdb6c0c0c0fee213ef4",
+      "role": "Frozen development partition/units provenance",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s21/COMPLETE.json": {
+      "sha256": "5805063cb172bd5c86ae788ae1c75f408a02d4d50ff79972c34c55183b50ee31",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s21/calibration.npz": {
+      "sha256": "c67df023121239d33c3c2a54192c32d14e51b7c0e5016b429461e57748ee883d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s21/curves.csv": {
+      "sha256": "6dd67509480926a77434b9ba56c6c12cbeff1140146fd0b2c16030c434648b7e",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s22/COMPLETE.json": {
+      "sha256": "ebf16b2019d810c779d71a410c3ea6dc49aa1702389398098f26dec1697895e0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s22/calibration.npz": {
+      "sha256": "7ac4e6d6bf6ba0ad0a13c61b62d8941f2541d1bd4c2f8c357862c625ac20178c",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s22/curves.csv": {
+      "sha256": "722082fa07d3ad314d332f8f31c6000860fbd411d80528aa0d7b2f083d694764",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s23/COMPLETE.json": {
+      "sha256": "37d0cbedc26829568b3cef8348114b5e3f81a1977983d916cc8a8c74dc90e0b8",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s23/calibration.npz": {
+      "sha256": "d7db989803bb90fad261b93799ed47703358b47a86880ac9d0a027437da1d5cd",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/mean_0_s23/curves.csv": {
+      "sha256": "fbbba50b8cb65177abcce50db7cbd10ff0171b66012b57071554ff048ab4039c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s21/COMPLETE.json": {
+      "sha256": "9b9416d610df16b666a2897174e6fe479dfeba6f538dcb2684036341d5c158f0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s21/calibration.npz": {
+      "sha256": "4377aff1090d027e1e66d9ffa6b9361a00158a900581a833f25024b5be0fe824",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s21/curves.csv": {
+      "sha256": "d341e1e45a88650066cf62335464e19088690e3905f4552f6dacfb3ccf6662c6",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s21/selected.pt": {
+      "sha256": "d915e30c30b3d554dfe3af3a53d32ca10d9962b720e82d875f076d64eabd0d99",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s22/COMPLETE.json": {
+      "sha256": "118c08755c5e76f4159408c92a2fc04a6ae0e7da1a219628b086ed92785eab1b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s22/calibration.npz": {
+      "sha256": "ac5755f420690de8e638bd838be685245c8e911f69cc911877ac4a6af176226f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s22/curves.csv": {
+      "sha256": "6565b8e7eb8657271d8527cc27b84c3db1b6171d4892eb3cbbbae34e53a22e0d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s22/selected.pt": {
+      "sha256": "ca0a98cc9b32209af737014d35576398887897d6f4a67c9c264a180791954a64",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s23/COMPLETE.json": {
+      "sha256": "f789396c156771c36a074f81f47831aa521b3ae0b9db4326c3429d82dd225290",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s23/calibration.npz": {
+      "sha256": "a29de9a75342a4bfce46e084f6c7b89e3d44954903f21751a666003976ff4735",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s23/curves.csv": {
+      "sha256": "ae5b43b39b616cdacbbabaf94f19eb251e1496e20957a5b6db6b805edf839cbd",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/continued_mean_0_s23/selected.pt": {
+      "sha256": "9aa21d4ea961c0a910695e04d2c12a9d9bb3b095ca458d6e717ec6ca99854105",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s21/COMPLETE.json": {
+      "sha256": "d9e395875bf5e51dbaa6fa79decc9307bcf7cc4f686121e2564a263e8e608fb3",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s21/calibration.npz": {
+      "sha256": "08ed7093b7be940e374078521ae7def478429c79245d931dedc769b15f0fa998",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s21/curves.csv": {
+      "sha256": "eba13f39dfd6a2a13d4ecdb0d635da024623e7057b77a71347dd0443767fd7c4",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s22/COMPLETE.json": {
+      "sha256": "2d48b867330ad31b5820d989ad2cd5fc53b32ee4acafc5139ca86c0943c5da17",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s22/calibration.npz": {
+      "sha256": "b8de2b0b9004bc5321584b118b6538746c795b71d4f7ad2cf0209042d7c7126f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s22/curves.csv": {
+      "sha256": "c5d22efa1777bd08591c14f5f9b649f25f37c1f72a4d0b249eea96fe9c7dc836",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s23/COMPLETE.json": {
+      "sha256": "bc753043adfea1887ad608c8ecb48d09a400ebfedb56eeccfd10cb7864a08988",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s23/calibration.npz": {
+      "sha256": "9249d69e864f22a1a8824d46fe4362625c9e476e973c805b3df7b2b0c5a5262c",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.03_s23/curves.csv": {
+      "sha256": "a7816d53db8ae22b5fea4e048043d81a4ffb738f59941aff42ab6c463c86eae6",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s21/COMPLETE.json": {
+      "sha256": "8f7fa2de79b6fed3390c82be5468bb72f0f29bc6df30614dd64370226efc4523",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s21/calibration.npz": {
+      "sha256": "d4d4807d248f01894859ac77aa67450de5fdef2639859a00c2610445307ab673",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s21/curves.csv": {
+      "sha256": "5dcef93c9a9e1b06e7525b127f8e06fe48dbd2ad9c4b617f71c0a83d40b44c42",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s21/selected.pt": {
+      "sha256": "99abc224540220fc2b2b15a2ca5b375dd2e34f4594627093d52dcdc0757c575d",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s22/COMPLETE.json": {
+      "sha256": "b5bf99e7e11ccc80a7361dd629391e19e244aee2f4cb43ecc5e2a5b6050141f9",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s22/calibration.npz": {
+      "sha256": "c331a22cda163224f5558aaf95540b07cdfbd18e5084f11691a9bd381d780ea6",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s22/curves.csv": {
+      "sha256": "5b992bbcdb83e84c9aa69b49ba6e3854e497fd03d3ace8d5683c9e39c2b0b798",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s22/selected.pt": {
+      "sha256": "7738d75c60d697822e1f221ac2c04caf44db9c039b71ab103138d5a7faff8456",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s23/COMPLETE.json": {
+      "sha256": "196d7778cf6984ac08f3f6a5d3ccca263cf87045630c026e2cefbdb476c7ed43",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s23/calibration.npz": {
+      "sha256": "56da30cd9e63d75f298f5f9ecd93df472f4b9fbc6ab7641389ae420a954a8c15",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s23/curves.csv": {
+      "sha256": "dee84e8ea0ff2375a78bd4f0347aa7e8e28d4465b378243881a7cbaa4845e930",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/pair_0.15_s23/selected.pt": {
+      "sha256": "ab06afca2b245d46420f5414c23bc02916928243fcdaf0e04fc11de8cdf9b62a",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s21/COMPLETE.json": {
+      "sha256": "46fa41e4ce56a671b8bdcf5ddb843dc5adf780149bdfe4958dd7cbb9c19edee0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s21/calibration.npz": {
+      "sha256": "a69c300d82eaa299248aa0c0251ad0e07664d8d681820a05af1399908f605ab1",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s21/curves.csv": {
+      "sha256": "eaa69916112bcc51415516644b539751a02b7390b2301e063e592d6cc2874bf0",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s22/COMPLETE.json": {
+      "sha256": "e80bc5a0760b68c67110708da59db3ecd2c2c1bbea9595dc79c29d3463b7dccc",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s22/calibration.npz": {
+      "sha256": "e7b810fda86d89a8ac2c8513b22bfdb03de0b55efbfbe2c39d65c79d1f27c645",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s22/curves.csv": {
+      "sha256": "bb97551734645dae93431bb544658f43b290622e514f487a71edc86e5da261ca",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s23/COMPLETE.json": {
+      "sha256": "d09a8de6947ca8ca0ed2f20b69a7f4ae95f14c07362a4e4cd8e8c91ad67df83c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s23/calibration.npz": {
+      "sha256": "7218219d36326a33afb50b05b30eb0a4db71dd4d84db94ca2b5860eb988d80c3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_0.5_s23/curves.csv": {
+      "sha256": "38504c76734d618b9aef83cc89f6c40660e21118ccc3cb774d0dfb4c183cb194",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s21/COMPLETE.json": {
+      "sha256": "8cb08e17f455707cb7c24d21c5cfb32f0dc55ae9eaf229db3906df1e946c2766",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s21/calibration.npz": {
+      "sha256": "12d197534f6fd7dd76c7f0bc6c2254e60853aac1f743d18c524de9ba3cf1f62d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s21/curves.csv": {
+      "sha256": "76f0ce4b110cc7f27bc2e73bb8ca6c42528f1ad4e17478cb194bcd78965921a2",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s21/selected.pt": {
+      "sha256": "a8ab7013ef1fbd068c7c7429f32563a02bdae434888b2574557dfaf30d30ddcf",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s22/COMPLETE.json": {
+      "sha256": "0ff087a305a4b08916be5dbedb58146fa29004c750bc97687eae2d872a58980b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s22/calibration.npz": {
+      "sha256": "5ca75ca325a3ed60c04179e42f9f70ec4a36dee0dbbd0c346bd0a456f04ed0e8",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s22/curves.csv": {
+      "sha256": "0ab377f00372700d1ecac43428361a83d5b37e4646d84f570eb708a8e99ca702",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s22/selected.pt": {
+      "sha256": "b1c5143bb211110075ce9e6227f77e3965ddf44dee7f9e6378886b5d98198885",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s23/COMPLETE.json": {
+      "sha256": "0699cbbd3e01ad3aedcce1b3c8a5b99f6cbd24201c0d51ca76b9198d6f97fcaa",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s23/calibration.npz": {
+      "sha256": "e4280e1d57c23c59b4de09fec251d969e3b087813227133bbe0e9e3fa5db3ea7",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s23/curves.csv": {
+      "sha256": "b525860fce6c1e833439339ee145b46265372f65c8d924d3a13895950cf49fd7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/cvar_2_s23/selected.pt": {
+      "sha256": "39357500092a31c79c244a83328b162c67cb185420047b9853ef5680a3acaef3",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s21/COMPLETE.json": {
+      "sha256": "1f17e403501c944c71ed55fc242b26138699e3a9d2f5e4c1f4f19f5362b4f7d4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s21/calibration.npz": {
+      "sha256": "4377aff1090d027e1e66d9ffa6b9361a00158a900581a833f25024b5be0fe824",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s21/curves.csv": {
+      "sha256": "accdd6e5ef2a114e0d02751afa5ce07ae7fb19d3b4d4d136fc2c1a6c817c8e55",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s22/COMPLETE.json": {
+      "sha256": "1be9307da003442f728d472cf742a1ee7d2e9feb6ac16a442549840082693dea",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s22/calibration.npz": {
+      "sha256": "ac5755f420690de8e638bd838be685245c8e911f69cc911877ac4a6af176226f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s22/curves.csv": {
+      "sha256": "2ce6a8259f18b5986069deacf8c4144fb9df82c98b1a6ae6f0cc8016423214a8",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s23/COMPLETE.json": {
+      "sha256": "842b3fd511f214373205d3a863d1aabd5f81c35a2e4fcbb71b33c1dc4a80c2c6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s23/calibration.npz": {
+      "sha256": "a29de9a75342a4bfce46e084f6c7b89e3d44954903f21751a666003976ff4735",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_10_s23/curves.csv": {
+      "sha256": "dadd73657beba1c04ca843337f3404d6be2427a9e8813caa6398662020e56d50",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s21/COMPLETE.json": {
+      "sha256": "dec4cd94d1e4900a4ef03c9d4ec77e0ca7cabbd8c0f3365854823d6594c26a52",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s21/calibration.npz": {
+      "sha256": "4377aff1090d027e1e66d9ffa6b9361a00158a900581a833f25024b5be0fe824",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s21/curves.csv": {
+      "sha256": "4f6e52090d1e6d20afbff98eb93a9f83924ad0cf3462f053845855b97909a989",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s22/COMPLETE.json": {
+      "sha256": "e6a760c7c6fe787bbd9989a09e21f44b7bace76ac6c997e263d8832a86cf9917",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s22/calibration.npz": {
+      "sha256": "ac5755f420690de8e638bd838be685245c8e911f69cc911877ac4a6af176226f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s22/curves.csv": {
+      "sha256": "81beec69c5a5b58f7d7d2bd7d3a426c38f8bcbf70ca094fdf71505a80e42baa5",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s23/COMPLETE.json": {
+      "sha256": "3883797fbfe61263de9ff943ba45233fe5ec0797854fc31af2b769f62771f1d8",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s23/calibration.npz": {
+      "sha256": "a29de9a75342a4bfce46e084f6c7b89e3d44954903f21751a666003976ff4735",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/constrained_100_s23/curves.csv": {
+      "sha256": "368e3a8fe776e69eac3cf2e9cefc6d8ca813ea8afd6dc59158fa1bdc56ecb11d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s21/COMPLETE.json": {
+      "sha256": "7e239b887468a5fe4b29b0a834d71f6ed53c936a7694c2d9603ef4b867177d92",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s21/calibration.npz": {
+      "sha256": "4377aff1090d027e1e66d9ffa6b9361a00158a900581a833f25024b5be0fe824",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s21/curves.csv": {
+      "sha256": "fd725e7f3966aae5d6f9d0bf2f6bde6e6bbff55230a65357c5c102ae74e3fc47",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s22/COMPLETE.json": {
+      "sha256": "492760c864c78d8599665d63ab2615afd7fb74360bbd32df73be259c43fd569b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s22/calibration.npz": {
+      "sha256": "ac5755f420690de8e638bd838be685245c8e911f69cc911877ac4a6af176226f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s22/curves.csv": {
+      "sha256": "0d4b9a50a34ae4cc24abd3ebff628ed7312c0164326f3e089c04a3f11acc4b63",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s23/COMPLETE.json": {
+      "sha256": "cffda4c936af20b0ca83e7516d7ab4755c05803ac211c657003d8a3e37b823e1",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s23/calibration.npz": {
+      "sha256": "a29de9a75342a4bfce46e084f6c7b89e3d44954903f21751a666003976ff4735",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/capacity_100_s23/curves.csv": {
+      "sha256": "fe764f8c6a170f640551a67aff4e853e50a8bf6293e8e3bf2673a087fc6bb447",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s21/COMPLETE.json": {
+      "sha256": "11624c8015d1c703b00cc0e1f0dee60e32003600830edabb9180cfd8ccb039c0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s21/calibration.npz": {
+      "sha256": "6ced5c31d95d280e65e81e6d3b1e2cb5c880c77fd25e379da865739eb48436ea",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s21/curves.csv": {
+      "sha256": "d38697a7ea9e61e640920fd625be0f2e84f5c2c78bfc3bed8640d73e856cda4e",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s22/COMPLETE.json": {
+      "sha256": "21819d7b6f5ad2d42202522465abf41eb2856fd1112efe9a4db2d3726622052e",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s22/calibration.npz": {
+      "sha256": "abe6ed00947340b4c89731c91d4390f657eb7b499de6b033c1a7f465ffaf201e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s22/curves.csv": {
+      "sha256": "3c6e551b7dd0fbe9f9bed9ce496f0d2bd6024dd7bcbc5168be1246d99aba3da9",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s23/COMPLETE.json": {
+      "sha256": "2480cbece351379ce42ba29ddddb6776f056e492d0670e97dca39a8e270c7090",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s23/calibration.npz": {
+      "sha256": "56f24d31a6ecc6a25e0633810be66d7d4be79618ee6d8fc374837709db665155",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_normalized_100_s23/curves.csv": {
+      "sha256": "47fc85dbebfd7e1fc16fe8edd66154ea444feeb558bd35b17c30cd3ec354d0cc",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s21/COMPLETE.json": {
+      "sha256": "5c3e89bc2adc16e43424fb2fdbfc40cdfa073ccc38249886b951ed0df8732fc4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s21/calibration.npz": {
+      "sha256": "6ced5c31d95d280e65e81e6d3b1e2cb5c880c77fd25e379da865739eb48436ea",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s21/curves.csv": {
+      "sha256": "206349b950c8f4d6da1f9224d5eb07e30bc60a8d91767865d8a5bd3fdf2ce54f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s22/COMPLETE.json": {
+      "sha256": "6bfbf5eb6738bed8151450f4f12e5fc84b4ebee81020209e8f79b76c89e2311b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s22/calibration.npz": {
+      "sha256": "abe6ed00947340b4c89731c91d4390f657eb7b499de6b033c1a7f465ffaf201e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s22/curves.csv": {
+      "sha256": "07c3249f72b5704cd331e191a104889077cae824cc3d900e292fa8bbb1a04f46",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s23/COMPLETE.json": {
+      "sha256": "0e671d1272557163aa445f82e777701cce4c5dcb2174d6ae2575cb1e7e8d6928",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s23/calibration.npz": {
+      "sha256": "56f24d31a6ecc6a25e0633810be66d7d4be79618ee6d8fc374837709db665155",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_a/gated_absolute_100_s23/curves.csv": {
+      "sha256": "531e37c33f161d10fdca344dd06420f4a2b18a6b088e1f243cba6a691d35a869",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/input_provenance.json": {
+      "sha256": "bc1be686f7b22d498a3c3cb0b22196ee0e62d595654d9eccb71aa2aa23db58e5",
+      "role": "Frozen development partition/units provenance",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s21/COMPLETE.json": {
+      "sha256": "a64dce4b3f7e63604ce24fb97b378816a2c302c075f89fa58633d7a3c55c68ef",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s21/calibration.npz": {
+      "sha256": "a4f8164a192d1d07d841a120071ffdd919acaa6a4c5bd06a6d880a3cc04fdf0f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s21/curves.csv": {
+      "sha256": "fade4d945440dfee8bb0043d4a48a5e4c121c80411398684ac910f82b24bc47d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s22/COMPLETE.json": {
+      "sha256": "23f409bc7bddb0581b0de17ad712784cddda5de8c160750dbe07d2c99bd74eab",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s22/calibration.npz": {
+      "sha256": "46d485866ca07cbe5f0cb5936aa6f7dad01c75217be112e97bce55c421e7169f",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s22/curves.csv": {
+      "sha256": "0d93a21682bd79e86a8234004c98f27fce8003cff8d009e13bca1436945463cc",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s23/COMPLETE.json": {
+      "sha256": "de92e31ed942377a14ebf1ca01a6d4eadeec07705b184477d345a44210b7e5d9",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s23/calibration.npz": {
+      "sha256": "7c028f44ce6c907ae752806ec20f73da6cbb3027b76733b430647486d5b3b16a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/mean_0_s23/curves.csv": {
+      "sha256": "a571e975d005056b57b663bb1b278a3714d7893f61a59c0d5126ab85548bb39f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s21/COMPLETE.json": {
+      "sha256": "1ff64a695956b0dd76f9daa470cf13edb36064f04ce71d10cb887dece5401fdb",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s21/calibration.npz": {
+      "sha256": "4b3adf4cc009109cbd876e99b030d112a08098457c6f3f9febfbf69c82f42969",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s21/curves.csv": {
+      "sha256": "8109cb7bd20673b65b5e8b2f0ba33971ef233b42bcec987252d966c2d545949a",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s21/selected.pt": {
+      "sha256": "be6e966258d18e0e5f6e95c9f193a55133a14da8e8360914e97b615b2f7cd3a8",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s22/COMPLETE.json": {
+      "sha256": "0a1b4a23f171de9d234fd477f9604efa927f42ae549d16ff115a224cd8474c85",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s22/calibration.npz": {
+      "sha256": "0c272ff148bdd9fe02c299f6ef6977761ee94e231020b601d50f93b4d65cff6d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s22/curves.csv": {
+      "sha256": "620150fc8e25f25a067cab895bc38d157fe07577008ba976b278b0f27b5241fe",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s22/selected.pt": {
+      "sha256": "0220a6446f32c0883ab614a9fdbdfe220cd7dc43a95f418cad475b27ce0df743",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s23/COMPLETE.json": {
+      "sha256": "4be9f1a64e58466132475b6805f515ea10b3f4d031fd24a6ec550f13fb6a5f0c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s23/calibration.npz": {
+      "sha256": "120b171c821a061c150839f8f46e5a9057ffd6735167fda7a5e97e23fbd696e3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s23/curves.csv": {
+      "sha256": "cc8849e2ba7ac3aca65d392d96759a4dd10a34b3b4b101cb8f8dd73657c0f93d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/continued_mean_0_s23/selected.pt": {
+      "sha256": "4615fefc8e1a3a79c23a63ea02389c18aa2f9cbbc07f3756a11aa383f3e4d29e",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s21/COMPLETE.json": {
+      "sha256": "4cbd434966b913adf5047d2c1d81d1ae9f7c6a858a3ecb6458fcbc6befa40237",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s21/calibration.npz": {
+      "sha256": "c1201b161ff5be2a28e899f2d8befa6514f362cb2a8bd42f961781e3ed56e7bd",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s21/curves.csv": {
+      "sha256": "08bcabb4054f17ffc42e2731f19a0197f98b597cdbada25411a0fb95f698f629",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s22/COMPLETE.json": {
+      "sha256": "fb2f343901ac2bc02eb295dbc27dbbad453065a17faabb001d2f8855b3bffcf6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s22/calibration.npz": {
+      "sha256": "d9cbac212b23350c9d5dbfcd0420959565adf6b8916828b47d7d73c74d456064",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s22/curves.csv": {
+      "sha256": "fc8d14d948b3564d92095dc7605e7c62743ed82ef1daa0840b37c08f05f936d5",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s23/COMPLETE.json": {
+      "sha256": "bc6f9a59d7d36abf99092ef845b3251effd15b22305f01daf2893f42b8efad53",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s23/calibration.npz": {
+      "sha256": "a74994c1303405d1f5dfa31e16996c4911db4743e8a94083c1f2defe0ef1f710",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.03_s23/curves.csv": {
+      "sha256": "d1af70b36b59f567465610dc16ef8cf47826f1725c28ba69ff097e71084a9481",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s21/COMPLETE.json": {
+      "sha256": "8a815c634aa9ff5090fc50fac49659a66ca3467fdc0798fd98209e1bb9f4138c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s21/calibration.npz": {
+      "sha256": "96ee8b624dba8dfa01d5afd2c23c584ed05421ad3e6b4f4e9fdd145fbd9f4eaa",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s21/curves.csv": {
+      "sha256": "f8f2445b550e4dbef1b4714184419b225aaadac6b96c3db3da430062dcd0762d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s21/selected.pt": {
+      "sha256": "96ec74a7d983764b031ebbc2fc45ea2d004ef62af71abf4e41a84e329dc0af9a",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s22/COMPLETE.json": {
+      "sha256": "ef8fa66cf2f117a414471669a5481000a59cf45b06b02294f6f12411a20113ad",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s22/calibration.npz": {
+      "sha256": "6b114816dc9077648e87ee27db765b34b9c4e03876c37fca51381f99538cd0a2",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s22/curves.csv": {
+      "sha256": "efd6607f52c1757fbbe9e639ab38b68e5933b784c94aa9b285db65bffd8538cc",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s22/selected.pt": {
+      "sha256": "ab642044d74517ebc1621eda5fd3ae1f215836bf282fabe290379f379eb51bba",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s23/COMPLETE.json": {
+      "sha256": "d6299b1b7d2b5601653ddd66ba50cdb80037014f7517e1415e01ebe8bea0e2ac",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s23/calibration.npz": {
+      "sha256": "2a6c9898d027cd6986e478c388ccd3324a395001bbc4ec3edbfea6be2d003271",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s23/curves.csv": {
+      "sha256": "e549cf92cea62192f27da7f056b27b5a1387aa26660021057aaa2081d634b851",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/pair_0.15_s23/selected.pt": {
+      "sha256": "1c0d809a8015a389d765b36c33dc3af25c2e74758047365a20c28e37c36f1b8e",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s21/COMPLETE.json": {
+      "sha256": "26a3f1bcba385e8019c0abfd617874a09fdb6a0bddcdce9f0bd28b37329ada07",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s21/calibration.npz": {
+      "sha256": "0c32218820b698394b65db91c0534d33c3e911ad8d7b4af23ff04e4ef9cafadd",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s21/curves.csv": {
+      "sha256": "a5501353b8f7e4bc302f1fa4b03081210f88bd7c746ed778f6b8eb400bceae9f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s22/COMPLETE.json": {
+      "sha256": "f7c4f656e36f7b5d7eb7e6b05342d7fb37d31afeb5f206b17f3d837306ad6122",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s22/calibration.npz": {
+      "sha256": "c611cdb8f7daed740cda6054ce02eaa8de74cd0515c0eabdf6ba881317751081",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s22/curves.csv": {
+      "sha256": "3115095a7a72be1454fa33ae7f929f24999528400bddae53f218d36362a77caf",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s23/COMPLETE.json": {
+      "sha256": "b63d637258751d5aea08134f5c97dcec83faa17ef6b60134df45d6a91490d1fb",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s23/calibration.npz": {
+      "sha256": "23ab06246e74b3b7f7d3ec2bd090f6cb48c79e378a9e9334f7e36d236bba31d3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_0.5_s23/curves.csv": {
+      "sha256": "9d9f4b6e018f7a7343315d803b856b7ece2aa6553b2b30cf1a1090b3c4ff7aea",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s21/COMPLETE.json": {
+      "sha256": "357f10544c2e9107062b1ee35e020ae738450974af60d99bbda0f669e6cd5fe1",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s21/calibration.npz": {
+      "sha256": "8b451b7b6c16be5c61cf1e2ba853c165231ec83ee2089500dd6b459f00960bde",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s21/curves.csv": {
+      "sha256": "5a26b9f8c5d4ecfe6ff6bf598e20c7b924f0ea7ba939e83c20938d3ff5fcedd1",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s21/selected.pt": {
+      "sha256": "bfc1130a3ee1ba982733a273b2323fbafbc38a2ac580959a11d3d5663316d86a",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s22/COMPLETE.json": {
+      "sha256": "fdf98ec9fe9f5b9baabbfc34501daa7e81e97aa04d6c3ccec450244a37b53b71",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s22/calibration.npz": {
+      "sha256": "4431fdb93e995340ec130410e93df9a667e65a2f35538e3998cbd1e9e701b257",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s22/curves.csv": {
+      "sha256": "f55ef67458e9987d82edff969e2f78631c6c0fefcf74bcb6c69cdc7a953a5c53",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s22/selected.pt": {
+      "sha256": "8fa60b502ff28cca39eac9e91b5fad8a0a8e4b1380c7d3d410bb0facfca0cb77",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s23/COMPLETE.json": {
+      "sha256": "878b8b686a3f1b90c546716c1af8f70fc9bf76f57482501188fc5d8c02f5cc83",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s23/calibration.npz": {
+      "sha256": "ddd0dd47e1f98e217ae60a20bfcc7741230a48a2be98c915c6d094d51a384731",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s23/curves.csv": {
+      "sha256": "9007cad91edf1e7912324af89d58bf6b338236491855449496b8b0b215875be4",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/cvar_2_s23/selected.pt": {
+      "sha256": "54a3b41def9583937cb29f3ad8a785889c98ff0e6eddc5392d384a7d944e3b9d",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s21/COMPLETE.json": {
+      "sha256": "af892ef360e77d2a71299b75d3065f6d8cadef79c2cc9c939afa5a40c656ce1e",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s21/calibration.npz": {
+      "sha256": "4b3adf4cc009109cbd876e99b030d112a08098457c6f3f9febfbf69c82f42969",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s21/curves.csv": {
+      "sha256": "674bcda2162315f3e0eca71eaece0fc636bee5b72ed98731fafca80f732965c2",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s22/COMPLETE.json": {
+      "sha256": "18420f67eb9581cf97d75bef7f895b1faa680c837d27244345bfaa501fbd1ca1",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s22/calibration.npz": {
+      "sha256": "0c272ff148bdd9fe02c299f6ef6977761ee94e231020b601d50f93b4d65cff6d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s22/curves.csv": {
+      "sha256": "6d84555c255941adbf47b8a57de9c8c429049977b9bfe8079213b1ed24a5134b",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s23/COMPLETE.json": {
+      "sha256": "490a210aafc92b2366b1711c08e526ba334208ae475e2a400247380836d5817e",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s23/calibration.npz": {
+      "sha256": "120b171c821a061c150839f8f46e5a9057ffd6735167fda7a5e97e23fbd696e3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_10_s23/curves.csv": {
+      "sha256": "f81d7e97f3fea2900ec2073e48ddb7131d97b4e5a56d1407c5de91fded2678b5",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s21/COMPLETE.json": {
+      "sha256": "96f7c75574b0a8b6b4ab1aedb08fb13396e55935e7c26ab720809b390e66c1a1",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s21/calibration.npz": {
+      "sha256": "4b3adf4cc009109cbd876e99b030d112a08098457c6f3f9febfbf69c82f42969",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s21/curves.csv": {
+      "sha256": "7bed40ae8111fda2f636452572c83106c3ff7e5c7bc075c86d929bd8855f8dce",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s22/COMPLETE.json": {
+      "sha256": "3a7dad79e42f43b254752a4426fa100178f46af0cfd1f4137cc549e16d76d56d",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s22/calibration.npz": {
+      "sha256": "0c272ff148bdd9fe02c299f6ef6977761ee94e231020b601d50f93b4d65cff6d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s22/curves.csv": {
+      "sha256": "390581754e6d57a34251c612619af20161c20b8587cef2f5d27fe6e1e679f0e8",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s23/COMPLETE.json": {
+      "sha256": "4c64c2bea6f8fc3fb4f3cd4443c58a74289a12fd1beb2bc2149d458a1180578c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s23/calibration.npz": {
+      "sha256": "120b171c821a061c150839f8f46e5a9057ffd6735167fda7a5e97e23fbd696e3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/constrained_100_s23/curves.csv": {
+      "sha256": "2ebc0a5ef0e67ad3af2ec21b0e2e314efc621b8275c3126dca28485a7f0f851d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s21/COMPLETE.json": {
+      "sha256": "9703a0bd1e8caa44a4f6b6e1a411be8abf589949eed7097e4b175106b52bffd0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s21/calibration.npz": {
+      "sha256": "4b3adf4cc009109cbd876e99b030d112a08098457c6f3f9febfbf69c82f42969",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s21/curves.csv": {
+      "sha256": "e03e903e37748ee2f410506a00e67945364a9f88d9009762e803b86624df3476",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s22/COMPLETE.json": {
+      "sha256": "54f8fb0e85f615755218b49f14e6f8472eba8683d3463595a95eb3348de47812",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s22/calibration.npz": {
+      "sha256": "0c272ff148bdd9fe02c299f6ef6977761ee94e231020b601d50f93b4d65cff6d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s22/curves.csv": {
+      "sha256": "dc3a432030f3838858b0c61df054c2f5cf725a56f3dbd93dd9a3c671d9277a94",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s23/COMPLETE.json": {
+      "sha256": "cfe6ddc39ff2cf5a9a058d979dc517a16cb34f9ee71795168712f57587ca69af",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s23/calibration.npz": {
+      "sha256": "120b171c821a061c150839f8f46e5a9057ffd6735167fda7a5e97e23fbd696e3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/capacity_100_s23/curves.csv": {
+      "sha256": "300f1160ad616ef89cd14eb2b6fa41f22726906df2c30ea01f7bc09f6980332d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s21/COMPLETE.json": {
+      "sha256": "441e6f4d7ba168a773e9e640475af2987d0ac261d78ac847f4f7ee52bbcd90aa",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s21/calibration.npz": {
+      "sha256": "28e159ab9b0fc323f797ff75219d3fcd8cd45d4b047f5d6d2357326bb26c65cc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s21/curves.csv": {
+      "sha256": "1b78dd1645411fa82f95660518af423f8be3aebe4da79b51938a7b8136d065a3",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s22/COMPLETE.json": {
+      "sha256": "2fa87115dc54431aec050cce6342b4f9c17e9a4c4f22da3193085338fe68de0e",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s22/calibration.npz": {
+      "sha256": "08d66acbd56bf90ec163f69b7a47f5e031154924a7d83ca2cef9bb6c5e8aa272",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s22/curves.csv": {
+      "sha256": "78e2cb5d45b1c8861a7773143de30d348c611cbe0be21b2e37eb23d51e21be0c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s23/COMPLETE.json": {
+      "sha256": "1bef693fbd949d608cf22951096010c8763dc8ff0fb225fc4910fd514167ec4f",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s23/calibration.npz": {
+      "sha256": "ea73cf38ed23068106e9caa96494847f98cdac7501479912a98885485de6da6a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_normalized_100_s23/curves.csv": {
+      "sha256": "1ebef38bbd6f3872043348cf21f7c5cdc59c4ec7ace93d405dac364cf1f2bd68",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s21/COMPLETE.json": {
+      "sha256": "43ab9c6191541c415549e0c8bef092aa33078c2ba37057cf139097a6e20420b2",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s21/calibration.npz": {
+      "sha256": "28e159ab9b0fc323f797ff75219d3fcd8cd45d4b047f5d6d2357326bb26c65cc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s21/curves.csv": {
+      "sha256": "9dd79e988ae1e97384bd440a5c047bbe06cee6aab9c59a39970cd8521f3c508d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s22/COMPLETE.json": {
+      "sha256": "10876e52f7294c0c2cc180c1851833c33de849c1e2b5e8f84d2080dd751b2405",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s22/calibration.npz": {
+      "sha256": "09f5497ae7b8720e9b6520735b104845e9439b7e123a31026612fdb35fc18764",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s22/curves.csv": {
+      "sha256": "6cc61c6240f6c7f66e20ce5deee534daa8bc1504e81e655d19b69332dc82eb48",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s23/COMPLETE.json": {
+      "sha256": "cf6c060cb5d0322674d4203acb0a4d4fcd0e233ecc976ec2e2e96546188ff27c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s23/calibration.npz": {
+      "sha256": "cb408fa4fdbff68404fa4a1c0e56a9a1929b687166891b8bcdd00222b37961bc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Facebook_pod_b/gated_absolute_100_s23/curves.csv": {
+      "sha256": "caa8af2f8cddbae7bbc68870f67d705ebb5c2c9cbd48e62eed194a0af911ca95",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/input_provenance.json": {
+      "sha256": "f4be9966befdadb1a30d3b251f76869d8be5ad403564c9e31066d6246830eb59",
+      "role": "Frozen development partition/units provenance",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s21/COMPLETE.json": {
+      "sha256": "b2b5e26bf89ff492d2379b50dcbd0ce58d9cfcc61f886b631e284d43847f68e9",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s21/calibration.npz": {
+      "sha256": "ebb8a9c1ef89d5271b189b0ac5bcbd8094c2e77056695b8ec2eb0da9621a4744",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s21/curves.csv": {
+      "sha256": "51f4138ecd9998f4fda0d00e2dcd36947627169f323c64453a42fb545234b76e",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s22/COMPLETE.json": {
+      "sha256": "f58e2e518159f15c0c99854a084e9e084ba1cbc5e48085b79bae42b78816aa18",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s22/calibration.npz": {
+      "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s22/curves.csv": {
+      "sha256": "713e7cfee41ffc3c0e42c117e32bdf9bcc8d39495a9135f12371b856da53789a",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s23/COMPLETE.json": {
+      "sha256": "4124087acf91d7961d33dfcdeecb0739a91d0bb486c8f97cea9fbf7f654826bb",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s23/calibration.npz": {
+      "sha256": "f35cb498d26d044dea8fccd481e0a5bbeae664b60aa91cebeddbf2966fca6f4b",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/mean_0_s23/curves.csv": {
+      "sha256": "c9541f3f88de07df77cb02330ca55135d33f40c0d94d7869a6ebad1c0d1e3f3d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s21/COMPLETE.json": {
+      "sha256": "b13a48d8fe5b0cd1ff5cef9ed7dd186c44d5377ba34643999c7b60a0773d6255",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s21/calibration.npz": {
+      "sha256": "b789e118d452918338a7cfeddffaa93fce4b7b95dd18f600899488b229239aa3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s21/curves.csv": {
+      "sha256": "018cbad4b93365b8d8735b50fe7b734dd9421ca69cdf9abc493fa9fb3b51fa53",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s21/selected.pt": {
+      "sha256": "d5024375f2c0e682563e3bdf6f90b94036f92336d6bc07a00b4c53264dcfe4af",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s22/COMPLETE.json": {
+      "sha256": "b959935e110d7794cf5b9eb7fd54468a2707fccd8d0c7175634d2bf5e7ab82a4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s22/calibration.npz": {
+      "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s22/curves.csv": {
+      "sha256": "bd747a055f1c30b42b2a02916c525438aa5d6431698e0c8366e2ecf30606cd40",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s22/selected.pt": {
+      "sha256": "06dd22d1492ad1fe43956adf70a7cdf5a855ab86dd7c0398548d7633f161941b",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s23/COMPLETE.json": {
+      "sha256": "ec6106751f90e3e1503aa8d8e6c4dcf8aeae9a2b04c21df4e5e3097d0b9daa51",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s23/calibration.npz": {
+      "sha256": "88dcefd6c1787f164ff0b3a18ebba58aa119fb6bf76e98531f93bae4b492b67a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s23/curves.csv": {
+      "sha256": "56ce3bf322e13db4a1078a46c61f1c69982762d97e93d69ac2a89b0b17040ef0",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/continued_mean_0_s23/selected.pt": {
+      "sha256": "409988a97fdb75443365b893360ea6a741bdff5c45f72f113338edc08b870384",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s21/COMPLETE.json": {
+      "sha256": "d61770223208f83bf078cd73e202d9879da33b9b81e6a62c772244177304b94f",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s21/calibration.npz": {
+      "sha256": "f89bfd49a3a1377903cf0ef644aa01127a7aeb59546d5ea8e86fb9a37c6639f9",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s21/curves.csv": {
+      "sha256": "3b5814cdea7b04182da6dca2b70acdbfee4e641ae599d27dd5a597d528b6f2f1",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s22/COMPLETE.json": {
+      "sha256": "d1cf3dde38ffaf55d430e0431b79c3e12989fdbd9c4e425c0435e8d6e05f4d0a",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s22/calibration.npz": {
+      "sha256": "2b0e4c36c484d9bf71f8d196565b1a62fedbe006c8a4cd2fc6e56dc5bb13e1e4",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s22/curves.csv": {
+      "sha256": "84dd6a655fb258cf3e02624f0fddbc92e1fa0fe18b5e948a882fc17514a38813",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s23/COMPLETE.json": {
+      "sha256": "eb0b8121a3b25bd8d194a663d0007fc89134eb6f1a4862ac8a25111bcc9a19c6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s23/calibration.npz": {
+      "sha256": "b839777f5163cde9b6ec5aa979cabfe3ea44eeb1c1495c3e59c6c6ed448553f0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.03_s23/curves.csv": {
+      "sha256": "d8921b950c38582c122fc418cbe8808a558c9e3300c335af72cc62c537f69866",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s21/COMPLETE.json": {
+      "sha256": "0d24f3f91795364e837e1ea3cc8619005d0c5e137722d498915d7439affbaeab",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s21/calibration.npz": {
+      "sha256": "81d59cc1c1cf4898b702474f78759814996737a8474562b885fe3d8c539a27e1",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s21/curves.csv": {
+      "sha256": "73a9ad04505f6d30396611f5ba4ffdea2d2ad0dcc1f978a4dbe3c2754991997c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s21/selected.pt": {
+      "sha256": "1b94f2cd9423bcc3a4a2c4d3066344de2cacb93afd5a6e7caa01838903a91d4d",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s22/COMPLETE.json": {
+      "sha256": "55724fa48a180c058b6c1947e02686ba082f06d29dfa2073e7342b9a7a451bd8",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s22/calibration.npz": {
+      "sha256": "7a46b74ab886ec48f7d6c73cbe7c178d52888efc27daffed637cc9cdfe23ba26",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s22/curves.csv": {
+      "sha256": "a110ac350260b03775addf2234861977bb624b7e1a195c5db707b5f333a6b961",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s22/selected.pt": {
+      "sha256": "6e018f79010af53475d10dfba355c718881de27b4d064e02ba6cd6eaaf7f187d",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s23/COMPLETE.json": {
+      "sha256": "103d4fbd8c37c8fc0969deae79198f8142e41ffeaeaa93cf175531a5c76f7312",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s23/calibration.npz": {
+      "sha256": "51f84e338644d8ee0ab3e55989e24e0ddc35c3a4656fc3055321fe181b580258",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s23/curves.csv": {
+      "sha256": "f207718eb1643bd7f78ec7dbc6a00506cc77c8aafb89fa4ac3e0c6c4162dd6ec",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/pair_0.15_s23/selected.pt": {
+      "sha256": "91ed49c16eefcb287e46206b186a1676c3bb8f13a98effebcdb25992788ea229",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s21/COMPLETE.json": {
+      "sha256": "291e569155fc9c9c9901e8cdb3d30d21df57c9899b3d79f516763df2d1270f61",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s21/calibration.npz": {
+      "sha256": "3b16fc1c1e4f53144b7206764f36e7804163ba85d37d558d7ea5c80848673735",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s21/curves.csv": {
+      "sha256": "abf76d14c9d4a2a52c01194108398ec3b84886657727c981f3334b77dfeecc84",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s22/COMPLETE.json": {
+      "sha256": "4946baa3537f2ce90f563db61c717915ac62dc4d7f82c8ae147e53f0514ceac3",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s22/calibration.npz": {
+      "sha256": "7f5c68e7b0d239fbf33f7de43632a65f1385538c46d262b492b6b6ad2595a12d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s22/curves.csv": {
+      "sha256": "8d7e0c91a51966c7d3eec645bfe3f80625396715cfa036b7f3ede1ec44ee4c32",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s23/COMPLETE.json": {
+      "sha256": "c16413ffc916be28d93f6425839e78fbf69cd16e2db78f7e9ba5611db676cd8c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s23/calibration.npz": {
+      "sha256": "3012be0e68a4ab9610835c1c5ed481f70315adb0be05946c83f1ac50f1a9f6e6",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_0.5_s23/curves.csv": {
+      "sha256": "792f7117277ce43630ebf881d87b2000c81c8a892b1d7e73566372fbab7b4538",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s21/COMPLETE.json": {
+      "sha256": "66f79ccf1d131a643e900075ed1f79cf4345a2fb4f67a6f8e6b3efd0cea81776",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s21/calibration.npz": {
+      "sha256": "6f6d99681e59bfddc898eea91e0741021aed0de69c79550743e79705ebddaa85",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s21/curves.csv": {
+      "sha256": "46fe12ec9c0e09a397452191c605fb24e3db9161889bea34900238f80cfba63a",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s21/selected.pt": {
+      "sha256": "30f935bdce664a9f96fefe8538f00eb4eaa2ce0884e65c0336a23f576f110364",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s22/COMPLETE.json": {
+      "sha256": "c4ddcfcaf010c5ccef45f493327aeaba6cb3ec1d11e9ddc309c5c5d96b909b6b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s22/calibration.npz": {
+      "sha256": "ce5cab1d8a57cf6ab452219f02d4679832c8e989275dbc721e8a70d2c14317be",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s22/curves.csv": {
+      "sha256": "1f3007d9aed9e5fd241d9c3ea03b9ca75ce7474085cc1c6c9c132fcc5f3beea1",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s22/selected.pt": {
+      "sha256": "f65773a45e0e5d7277cd49f41aab7ac62c5017452b05e25f7a353a80030c5edf",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s23/COMPLETE.json": {
+      "sha256": "57e516e29c04b51f17867f7ccf27f6a098df86366197ffa01ae4f953807e862c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s23/calibration.npz": {
+      "sha256": "c89550a30c6f7978c8038fd7ff19c76742eaac1ae9136ffa566b3d880d009c1a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s23/curves.csv": {
+      "sha256": "a27fd9b57e788a1c373e462b657785ed3dc76e7729d91c1027c618a4015f69c7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/cvar_2_s23/selected.pt": {
+      "sha256": "3291f9d40fbab719ea8ccf6fd86c79ce75e348fda1ac5881736806436449695f",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s21/COMPLETE.json": {
+      "sha256": "8b505714abe0716e0983aad0f58510ee6f35134c67285e5614ec20f088e5ba19",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s21/calibration.npz": {
+      "sha256": "b789e118d452918338a7cfeddffaa93fce4b7b95dd18f600899488b229239aa3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s21/curves.csv": {
+      "sha256": "db354ab651209088f7462e7e83e58a0eee0465a2f0235f6676e7938e59f26911",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s22/COMPLETE.json": {
+      "sha256": "a8318746ed27cb14fdf71415fd03a0f245e31c7112106f13b086966a3bb25265",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s22/calibration.npz": {
+      "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s22/curves.csv": {
+      "sha256": "d7d08fdcdb0ce7f57ad537099556503c40cfaf4fbf8d47bf12bb9d16bf060a38",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s23/COMPLETE.json": {
+      "sha256": "854561b17f3042f0763aa61a74c0148ac06553bd5c10c43086592831bd8cc703",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s23/calibration.npz": {
+      "sha256": "88dcefd6c1787f164ff0b3a18ebba58aa119fb6bf76e98531f93bae4b492b67a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_10_s23/curves.csv": {
+      "sha256": "b3c89b68c2f2bf6e7b79fbb6464c12ff5935ab4cdc4a1362dbc4ea322b7a119f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s21/COMPLETE.json": {
+      "sha256": "a4d52884b7a128f613c66671991d2a6ec4e39cd2c44be07fa076436be0db3fd4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s21/calibration.npz": {
+      "sha256": "b789e118d452918338a7cfeddffaa93fce4b7b95dd18f600899488b229239aa3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s21/curves.csv": {
+      "sha256": "c07fd3e10af660133c6ae67b2a8f01649481b59fe435b49d1ba555ca9783a476",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s22/COMPLETE.json": {
+      "sha256": "a14053b270905b81b07a25867c64c0b741869fb2f69e43dc37993eb6a0462747",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s22/calibration.npz": {
+      "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s22/curves.csv": {
+      "sha256": "25a4d11a5a927758be48d0c611393f15d5c89023c2954c673d787d84e1fe361f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s23/COMPLETE.json": {
+      "sha256": "37fbe8ad9823d14c3178789cc9e94ad70b051883263d1d70fa5b05d75287d75d",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s23/calibration.npz": {
+      "sha256": "88dcefd6c1787f164ff0b3a18ebba58aa119fb6bf76e98531f93bae4b492b67a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/constrained_100_s23/curves.csv": {
+      "sha256": "070f119ad650c583b0ec7e7012627368b913314ef1d33be90ad5a281e32d6e9e",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s21/COMPLETE.json": {
+      "sha256": "d97f56d398295882c6c5f60d21792daab061a6ee925ac7fcc8ce31f966187f82",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s21/calibration.npz": {
+      "sha256": "b789e118d452918338a7cfeddffaa93fce4b7b95dd18f600899488b229239aa3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s21/curves.csv": {
+      "sha256": "b1b1b965eb5f90f2f87dae2da97675eb3d41b5823a062eb1a58c404e5d7766bc",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s22/COMPLETE.json": {
+      "sha256": "92cf6d46447fcbdbe2a45d4ae3a0c15f4b9756cee0b1292167bd6ece9783b2a6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s22/calibration.npz": {
+      "sha256": "6ddf2adc6a60104bed8bc9456c569faa591fef00f357fa23ad6c5abc500ba224",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s22/curves.csv": {
+      "sha256": "ffa0a6c9fba112ddb46e0a3dcd8f01306f87d7573b1e2dd79de013c700339fbd",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s23/COMPLETE.json": {
+      "sha256": "46ce2953961f5a4b25cbf3ab756888f96d8e6fcf7ec3b9e9d4c989ea85eef8b5",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s23/calibration.npz": {
+      "sha256": "88dcefd6c1787f164ff0b3a18ebba58aa119fb6bf76e98531f93bae4b492b67a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/capacity_100_s23/curves.csv": {
+      "sha256": "f7842714880f20020a84255a75498c955b90d5b9e608502309ab6ca163ad0614",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s21/COMPLETE.json": {
+      "sha256": "3e4de6b31f62355063748429bbbb33e4bd40526a12c0850abf706d9fbc86dcbe",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s21/calibration.npz": {
+      "sha256": "f2072f5fc4882c4bdfc2e7b83ee2407dc2cd15023eccdc6e544afa32fb5f3eae",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s21/curves.csv": {
+      "sha256": "82c6ef92ba65e830141d52abdcd34b20f9ffeaf9f3552cca5badc2a99e3ce0e1",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s22/COMPLETE.json": {
+      "sha256": "78083e302dd6ab832ad7b3350cae771b7030372fe7ea2721a13a749ae39e3fb0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s22/calibration.npz": {
+      "sha256": "d54575cefe13c7e0cd581e30ddafb4c682e4f8f58e2236df61c0cf0719f596c3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s22/curves.csv": {
+      "sha256": "4e5402a74128fee19e93a35565b3ffa7edcd6ff2655a883edf36d60806ba80cc",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s23/COMPLETE.json": {
+      "sha256": "114f670280ed5809c880ae517d153dff22c3123cea1bf4cc6f3618c373c0942c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s23/calibration.npz": {
+      "sha256": "201c61839c012e3dd79bde94115a7b91f97efe3e8917d56ed87be87057ab768d",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_normalized_100_s23/curves.csv": {
+      "sha256": "d677c64b546836f9ffb044560dfd15d021369aaeaa4dc8eadb83fceaf274fc62",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s21/COMPLETE.json": {
+      "sha256": "2d0e5cddff1e654cb61c7749952ac4bcc29b4b8c21a0b7a60f9b7a078a359e04",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s21/calibration.npz": {
+      "sha256": "bfad4f231956246c698d0f5ed705ff4f187233b1016d2306a362691a3844b6ac",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s21/curves.csv": {
+      "sha256": "a2f992437650444e09fa4590cd5bfacd38d415c354565aa4377536b067dba447",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s22/COMPLETE.json": {
+      "sha256": "4b4464efe88c5dc14f16b4a46531a8ddfc2600de8731671d47d9f77824decffd",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s22/calibration.npz": {
+      "sha256": "2c91077fcce9b9f2a06622de09e7fe59cc0a5645be414d973337849cd40e1533",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s22/curves.csv": {
+      "sha256": "d60228365a49073a37150f8477a81e971262b0d5920a9019c951782a6cb661f7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s23/COMPLETE.json": {
+      "sha256": "1819c21e12e9cc698be9751398445a99ca320d3a17ae4ebac94287654c098ec0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s23/calibration.npz": {
+      "sha256": "1b9972de1049438139c12c78e39ffb210bb8b79ce78aafee29b1839cff620663",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/pFabric/gated_absolute_100_s23/curves.csv": {
+      "sha256": "6e14fdfdcd24f1cd0924fcea2caf60d83a9577ce4156b8799cc550446186d564",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/input_provenance.json": {
+      "sha256": "19e459603c550de8f891414bfde1788216f8956178717db85aacf7b068898b14",
+      "role": "Frozen development partition/units provenance",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s21/COMPLETE.json": {
+      "sha256": "4d34490f535e6597a7d4e98fa18988ce52a207c8fc3bc38c2147664d2f51f21b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s21/calibration.npz": {
+      "sha256": "a21132eee10a0ba4b07032e8ef6b66e7c61997276ae4e9fea136b3cac1c56cd0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s21/curves.csv": {
+      "sha256": "ffc14de4b0f15d362dcc74d26213bee158e78e99faf87d8b20ad0f681ea4d5e0",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s22/COMPLETE.json": {
+      "sha256": "7ef76e1114463eea5ac614950012aeae509f7a4b3cf6cecdd4fc9ef68494af4b",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s22/calibration.npz": {
+      "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s22/curves.csv": {
+      "sha256": "87f705eb246e9df310219762d4199a6c0d115207b7e271f20aea777f692b2961",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s23/COMPLETE.json": {
+      "sha256": "667af1faca5af8029338d2d65df0813e1db0934e080d340b9d237eb75e80d9c3",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s23/calibration.npz": {
+      "sha256": "bb02d397608d3b757fb7c941f5805439a61196229e9bb4628aa9cd6564cc5bcb",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/mean_0_s23/curves.csv": {
+      "sha256": "201a8ffafcf2c903ea926d5659844065db2f0ced7296a64e12a8c6275398f083",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s21/COMPLETE.json": {
+      "sha256": "f05036f857d10525c420d569c49cca68716058717fa10941ac0d6e6c2539b4be",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s21/calibration.npz": {
+      "sha256": "99d0145f3b23094df988b1fcb318356cf0c013b1a8383f727384f24ee519bfec",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s21/curves.csv": {
+      "sha256": "17a7932f5cca8a55f81e2ff9e2f233d71074f73ef57f01ba9e706215f8f10ede",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s21/selected.pt": {
+      "sha256": "01d75ef7e227fc151b4f0c1c6007825847f5093ca67e990568107246b33a775c",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s22/COMPLETE.json": {
+      "sha256": "ed2ac804a2fee36aa074d21d64f6b16f7caaedf0864c7df51e1c6f570671d68f",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s22/calibration.npz": {
+      "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s22/curves.csv": {
+      "sha256": "4a33e0dcbeaf96803db0fb3f55295d4c82110f3674073a1ab89188b5ccf87288",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s22/selected.pt": {
+      "sha256": "eac36db235c30bf287ad949c51840b0cce76e9e19b6f22cd18590aa0f7348f24",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s23/COMPLETE.json": {
+      "sha256": "d1c48db0152ac5669db141aa233ad0eefa1b4cfe5a632a69a1d9ddea2f858348",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s23/calibration.npz": {
+      "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s23/curves.csv": {
+      "sha256": "8f980c9dd874220cb17ac5e49a59fe562f9e1e1b268de4224a86684470614675",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/continued_mean_0_s23/selected.pt": {
+      "sha256": "60e64031e34f6299a3acfda606a3a75c7704c0bbf686b3b80137b19251adcbba",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s21/COMPLETE.json": {
+      "sha256": "ba3dd7d0e3fb0dab2f91efa4eb27784b419bdb4c2005708e8592c69239237320",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s21/calibration.npz": {
+      "sha256": "05898fea5cef7716038b83ce31c6a7d0bff7dec71384a39464d1a69a62fad7df",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s21/curves.csv": {
+      "sha256": "bf5cc5ee2daf54f17489b9c21240c34f3a6d5cdd561cb361f2d5f36b103a780c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s22/COMPLETE.json": {
+      "sha256": "dd0e36cad8f0a0d7dfc3a889f61c3e5cbf4396c97b7b87fccc452ee77378fa2d",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s22/calibration.npz": {
+      "sha256": "5511344adb34f2d0cdc78213e1e30e64236a59e5cffa1a9a78a8df2d52978606",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s22/curves.csv": {
+      "sha256": "996cefc28b3655c20491d860ac53bedef222914f17a5a1c8707f10f8c3fba7c0",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s23/COMPLETE.json": {
+      "sha256": "da2f175de5f11c1e0f7bf07129627717a3f678b83e37a35fb7446c843cd1c602",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s23/calibration.npz": {
+      "sha256": "47010641e7ace563f10231b0f9744c17d9b13cb55b7f51d7f481bccc2a7497c5",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.03_s23/curves.csv": {
+      "sha256": "3363981e4e73f2a579a41bfbe69f280174ff160bfb9c9407658ed89f97a6bc68",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s21/COMPLETE.json": {
+      "sha256": "4e3fb0ff8e18e30265736a5f543a561ed9b13338c43ac251cac937fd0b305f10",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s21/calibration.npz": {
+      "sha256": "01c17b524bbb291f35705519bc0ff35aec5a147d3df17456675f2aec766da75c",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s21/curves.csv": {
+      "sha256": "e56bfad0a0c46b709125c05f97c36d77bae1e6f6880afb5998fb2fc7eefc81ad",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s21/selected.pt": {
+      "sha256": "0c2111f23174f8c71b6e52738d9259c4fc7d94ce51c445e7e5ffdc4b0d9473c4",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s22/COMPLETE.json": {
+      "sha256": "ce63551e16b677833bb82d7f086def45baf7a053d7377a2d365a45910a7a74e6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s22/calibration.npz": {
+      "sha256": "ead640a2e5353daeeaf1d9052d0e66330fe6419558da474f262cb007d69c1499",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s22/curves.csv": {
+      "sha256": "0d87114e1d6102025f8cb1789bb716824708befca89f8efb9cdde6df11ee07d3",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s22/selected.pt": {
+      "sha256": "b35a82537f05bb8c5a35b5578651cff497a087ce2d780d2d5baf4e62a924abc4",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s23/COMPLETE.json": {
+      "sha256": "38aedaffc6ba35c003e0e79e2b1295266e312cfc6500e0821b3d6d0c81f4de09",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s23/calibration.npz": {
+      "sha256": "074976b6b05d8059611cd55e8cc2887e0c3d33079530ac3536706d68ab2f59bc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s23/curves.csv": {
+      "sha256": "c4cbace9699f3c286b8078f547a57616e868e32cec379060de267b39d72e67b7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/pair_0.15_s23/selected.pt": {
+      "sha256": "b42692c89507e7fe4d7f973d3aa7d75e457a7d1847b1c1db76815025a8f45890",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s21/COMPLETE.json": {
+      "sha256": "915b9556b66369dd32a3a0842778123e33db9f59cafddbfe918a0480e944e223",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s21/calibration.npz": {
+      "sha256": "5b2c6f2473af745bec6f6b1ae656ec393ad17630265447eca0e7d498d00b1811",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s21/curves.csv": {
+      "sha256": "c098c3edc5101c9f888b519998abd64a5ff6fa2b572621d95810fd5d754117a4",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s22/COMPLETE.json": {
+      "sha256": "3074fb89b43712091c045769a275be0822865f714a9bfc59e61d80e594d05eea",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s22/calibration.npz": {
+      "sha256": "d649795c985b601bc97e26c56c00a13c87879ddfa4435143cb2db276094800ae",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s22/curves.csv": {
+      "sha256": "ff29ffa7b34160224a87b61336011c8532b09098ae8323c2e3ead78cf2b53117",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s23/COMPLETE.json": {
+      "sha256": "cb9ae6934614c988f5682339770bdd45e61b507fd162abb76bf29e160f9caa06",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s23/calibration.npz": {
+      "sha256": "aafa1b46f11952b5230c4a421e77543fd9178aa5d73f00cd84fa09cb274cb6bc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_0.5_s23/curves.csv": {
+      "sha256": "b9d45e933370a4b194fc21dff566788423993d197ee324025079eb627533d264",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s21/COMPLETE.json": {
+      "sha256": "c23476f68b363020831eb2de257666eb47aa4766c4c4c392ed7b4552d46925d3",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s21/calibration.npz": {
+      "sha256": "b4d8b3d495e252da48751922488cede5825ef652739842377c15e8fce253b8d5",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s21/curves.csv": {
+      "sha256": "da7c3be927dc9cd8f721377de9a3d22afcc3b9cb7416d7d13a56f9054668e8c0",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s21/selected.pt": {
+      "sha256": "06c207e970a258f932678aff505148120cdb1eba1f14c8b3f2290edfb62a4771",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s22/COMPLETE.json": {
+      "sha256": "68a9faf582f3dbe066becb7b5eefdbcf6608fb74bfe9de97782fa7f10f9bacf5",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s22/calibration.npz": {
+      "sha256": "fcd259859310a61c593039091501b6d5984df942a19815df296403af6ff1843b",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s22/curves.csv": {
+      "sha256": "2549d584985cc2690695e16fa9693ce220c503c9e50668c32bde547d8e4b7d0d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s22/selected.pt": {
+      "sha256": "48a0ff4ac751ff2ef6c182ceeeee739bfc076809ff507566e8cb59b6790caee6",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s23/COMPLETE.json": {
+      "sha256": "904ae8eaa036a60c065971922df366cfc9df7b92c517833996760cf7cb7bcc19",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s23/calibration.npz": {
+      "sha256": "13277ae7194a1db1a8be5a266fed92c779c5ac772dc21d1bc7f02846b3689b21",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s23/curves.csv": {
+      "sha256": "1a9fcfb00c9e7f0cb7b8c9c68e7751f887e8383409fa282cbd1e6b5256db5e73",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/cvar_2_s23/selected.pt": {
+      "sha256": "8375d9d722eee6ddd55179a432c29f6d5b995615623381d836e44cd96775dbe2",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s21/COMPLETE.json": {
+      "sha256": "b703355a15465274ce9976a4be1f3ddca379569e4043cc5d59e0124be610c327",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s21/calibration.npz": {
+      "sha256": "6594978291653b543b3fa3d583d795e8f7bfb3153d2046c09648269d4c9f3a94",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s21/curves.csv": {
+      "sha256": "b0f1d486a653e913a7642e9ef4990c2218612b88745b472ccb9cad33669eb75a",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s22/COMPLETE.json": {
+      "sha256": "ce9173162cba47de5ee632a5ce7177169f3b5189987ace5748b1379dec8d4357",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s22/calibration.npz": {
+      "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s22/curves.csv": {
+      "sha256": "522f78afaaa8452653677b5a10ca7f4ffc60f15f4474a2b4ce22d0ce41ad4465",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s23/COMPLETE.json": {
+      "sha256": "2ec9232843e8e7da28671ab511b960c0247d761085f6ff2069184d67bf4dc8bc",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s23/calibration.npz": {
+      "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_10_s23/curves.csv": {
+      "sha256": "476f069cbf5fe4e6e8aaae9857f5ec9e18edc4f0fc8d2bde561736b10389bd23",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s21/COMPLETE.json": {
+      "sha256": "1c586367043f11733c5ed6d472beae93d19785fc25bcb1c5f861c8196f3c5c8a",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s21/calibration.npz": {
+      "sha256": "99d0145f3b23094df988b1fcb318356cf0c013b1a8383f727384f24ee519bfec",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s21/curves.csv": {
+      "sha256": "dc1b3fe261f7e07be02bbb2565d6e6b63390255b1b472eba749dc0911114fadb",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s22/COMPLETE.json": {
+      "sha256": "54a6e9f10dc2d4402958858d30cc372c29b3e3b377ffc1e68ba7019d9602761f",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s22/calibration.npz": {
+      "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s22/curves.csv": {
+      "sha256": "8ef546696ae8a1226c49adbcd56d9e8396b998eb685e001a84e664bba5129149",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s23/COMPLETE.json": {
+      "sha256": "8fc1ccda242f140a3094f82b2c45801914e23637ea3728b86348b6bf233c4045",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s23/calibration.npz": {
+      "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/constrained_100_s23/curves.csv": {
+      "sha256": "f53b655dab5ffe25a4bf59ba62a381acdf1a2e19560ab920e9cd40fde08ae2bd",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s21/COMPLETE.json": {
+      "sha256": "671cce63462b03510e9488605e257114633aee4bdee74cd79c29a03a89d482c3",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s21/calibration.npz": {
+      "sha256": "99d0145f3b23094df988b1fcb318356cf0c013b1a8383f727384f24ee519bfec",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s21/curves.csv": {
+      "sha256": "2a942459883a999c6d71893d2e6acaa8414f7d50f20520688194f7beaefe8735",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s22/COMPLETE.json": {
+      "sha256": "b5cbf3694fd3d092d499be59b1e5ffd67f143cf12a5324fc032f00c89c5f85a4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s22/calibration.npz": {
+      "sha256": "a3ad612d190912c76315c4208bbe87f6624039e7d93700cd1dc0e2bad213653e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s22/curves.csv": {
+      "sha256": "8dae05a2276c29538b89b0a256d37bb097afa2c130ae27269fab82edbe1b12ac",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s23/COMPLETE.json": {
+      "sha256": "e51e3ec17a232f0db1556d710424cd4475f76021d3bf2eb4b18bff27082d3570",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s23/calibration.npz": {
+      "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/capacity_100_s23/curves.csv": {
+      "sha256": "2110497fe2387d12413923986eca2e68e9a461fe98d6ab08970444cb94649432",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s21/COMPLETE.json": {
+      "sha256": "2427c47bc9472a0d0ee88b0af08d5d7b2303d215ea20b892bf28948b357e4a36",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s21/calibration.npz": {
+      "sha256": "12c02ac3cdff7034e6d5c2265d41dfacbf89638f1034d877c74b251ba5aa50b9",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s21/curves.csv": {
+      "sha256": "56c2d63b541b22da87e47b051f6d8035398c2170f31909066839df5b38469071",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s22/COMPLETE.json": {
+      "sha256": "ce6c5d27ee9ca715e9d3e6658dff0c40f8f2947368fec7510b6a00f1a191ac52",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s22/calibration.npz": {
+      "sha256": "abb9f9f416d695b00c712ec519417f4f4fac0932600323b2515eb23f5a0bdbe6",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s22/curves.csv": {
+      "sha256": "fdd702a919bff6d61d966fa63f8da5e7b8afcf7633b9ecbe15116fa1fb3518f2",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s23/COMPLETE.json": {
+      "sha256": "c17f00649035ea22e7f96aa397adf44f2d23094b4d6721aacb8827dd32b6b886",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s23/calibration.npz": {
+      "sha256": "cea34c5dfd3d2251f7ef5606078389e329f9109b450ab45be8cc589a69d16421",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_normalized_100_s23/curves.csv": {
+      "sha256": "9ca361d993b52370859f43265e6f0a127e7fb0ff9859ab00d1e63ba6086e3a02",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s21/COMPLETE.json": {
+      "sha256": "c3d29f86c39ce89f5e5b4530cc5559a8d79d661185dbad11b57da69902d1a7e1",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s21/calibration.npz": {
+      "sha256": "398bd223ddafa5ceeb19f0838c498406387e852cd01f20c175283601155cdcb6",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s21/curves.csv": {
+      "sha256": "09f9a53069862e6b0c0f27ca23211579779162e1340d687dfddda6407aec60d1",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s22/COMPLETE.json": {
+      "sha256": "e6a60660986405ded2c2ba669bf62564ec5ebe2c12692c2e7da22bd433a43694",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s22/calibration.npz": {
+      "sha256": "c44997a2a7b8e1f99155c4a1f6af392c9fe78f7526bdd34a60b0a0ed8c6ea6ac",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s22/curves.csv": {
+      "sha256": "838bdca161306e482632401c17977a20d814904b80d22579b0c06e203d8777e9",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s23/COMPLETE.json": {
+      "sha256": "ee9168fb2c545675de8fb15b776029d2385d2b5d230fab9e246b6b09f9c6f5bf",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s23/calibration.npz": {
+      "sha256": "cea34c5dfd3d2251f7ef5606078389e329f9109b450ab45be8cc589a69d16421",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/GEANT/gated_absolute_100_s23/curves.csv": {
+      "sha256": "e1f370d5659c31944655f9639860d8dffa75e7d58ff0ea374480d5c5279213f7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/input_provenance.json": {
+      "sha256": "78b9d316d449d49dc777d3f25f9da5a43d03e102e5bfc300134bb883f522ee10",
+      "role": "Frozen development partition/units provenance",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s21/COMPLETE.json": {
+      "sha256": "07f8427f1c0444a88676de3ca67c3ae7fe23741599357f7392c4d84698941468",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s21/calibration.npz": {
+      "sha256": "5c368140420cebcea155d1c5f626b3a0eebde4829d24ec50601605eac405a0f3",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s21/curves.csv": {
+      "sha256": "3e705f4b58c50bdbac222f9acbbf28ea229f8462a9e0dda2f09e4290dad25a1b",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s22/COMPLETE.json": {
+      "sha256": "3ffb971d5ce24e6945d0fea7b1680eba2548f7e5dd1c0230cf64d01672f6ea06",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s22/calibration.npz": {
+      "sha256": "65f05e163dcd5c0b74d22ef442fcc95d4d966954bbfc614749bf91e1884e9031",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s22/curves.csv": {
+      "sha256": "5e26e8917199401cf7ccab5197548e01abbda26e4196633022d60988540de963",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s23/COMPLETE.json": {
+      "sha256": "500d774d46e720012745c9a43c36347de99e8d6f58c104308b4a15cdd03f8655",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s23/calibration.npz": {
+      "sha256": "be7cc66e554e0acfa33b913bc9142209df0eb3325e25f641e2c323ed4bd2fa49",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/mean_0_s23/curves.csv": {
+      "sha256": "2ad41f40d872437bde0fb7fa16fad44b32e3b9c7b83a63b30bd684dad37bd344",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s21/COMPLETE.json": {
+      "sha256": "751098ba9698d3fad583a0fc4722303c69aa60337dd7b7cc9b75aac25a938d50",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s21/calibration.npz": {
+      "sha256": "76104e963994ab10b867fc9360e1990895bf9580221eedb865e1ba9929648760",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s21/curves.csv": {
+      "sha256": "0672f46787a881314a96abf9e9447e1808a7f65f65a68e073fcd4600d54a24b4",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s21/selected.pt": {
+      "sha256": "4e943cc13c081a3d3d1b90cdfca625e07372ee1e4de2d15b4e5769e4d087efb0",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s22/COMPLETE.json": {
+      "sha256": "66755c4fc5ca0882820c265b782e61746c5e554c9f0a4ea49b708c11ee2a09a0",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s22/calibration.npz": {
+      "sha256": "9c354df35df2975b5a2916d534969671df94984025036ade4c58621bc204a0d0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s22/curves.csv": {
+      "sha256": "8ce879dae5f570e9a7a70c02d92ae19f3f48385702b5d8bfb9b858ec46a63dea",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s22/selected.pt": {
+      "sha256": "ad1197f1c6f83756e54ab4d240ffb3e81d8c40f92ca0fc8b8ce0dc84d5a66f50",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s23/COMPLETE.json": {
+      "sha256": "fd861e76a14ffff08c31d3713ddcbf5b13a7cce7ae11a923793a3adcc5914ace",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s23/calibration.npz": {
+      "sha256": "98144d14ade1644f66a7dd676d1c018b80043e77b2e73f09d9f65a5c8c8e7b4a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s23/curves.csv": {
+      "sha256": "165172fb3c3ce28ce0368af0b185b405a1e2371569d165b73d76a86e7fb3f13c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/continued_mean_0_s23/selected.pt": {
+      "sha256": "75966e353e5eb0a4ae1161374aba5c0268a8c94898f48d0a9fefa9761e4e5fd7",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s21/COMPLETE.json": {
+      "sha256": "2582d8969dd632b0c91aaa6c9aa1dac5b9e0b40fc6d0f7612ceafebcb4dae5dc",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s21/calibration.npz": {
+      "sha256": "690cd98e7ddae7cf64c5aa481c5e517de0643307c172059aa8b2dfb0090de247",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s21/curves.csv": {
+      "sha256": "961966eb8fa22617f9dabf207fd5cd083cfb23666b5bcaef8f4d239468a6d539",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s22/COMPLETE.json": {
+      "sha256": "75959b0400564ed8b7d4bbce642d0fa7a8ec9869794fbed9710bc700e8ce2b62",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s22/calibration.npz": {
+      "sha256": "71d590a75f786cd5c5b4e052e830237a9229dd73e65edf70c59080e556a6212e",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s22/curves.csv": {
+      "sha256": "001b132745fe326679ec30d229c2b31b31ce248eae2493a1b9becea5ed6379f3",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s23/COMPLETE.json": {
+      "sha256": "b06faa7a3ad8ec5211fe2ca0850152df5b6f0df56f02bae812e29a4c03715959",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s23/calibration.npz": {
+      "sha256": "bd20ed26832e8bb4f8961a388bc184251e52c11f85c710baec28bd25e1385ac0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.03_s23/curves.csv": {
+      "sha256": "2c3d6985c86b91ace5ab1cfa7bd82a2a3ae99cdc91c3868fc3fbdfc3125eb557",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s21/COMPLETE.json": {
+      "sha256": "fc23d380093fdfc20714cca1184da55cc70d666c64f767d3ff96b2755d0d7e79",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s21/calibration.npz": {
+      "sha256": "892ad8c5300bfeaa62cc8f6cf652d2fdd9e1d4d359928ddf2712ec316ef4a182",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s21/curves.csv": {
+      "sha256": "9d9b1406464a755596cc1b1f87264be21f70abc9d6c3ba84e409665ac8caa115",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s21/selected.pt": {
+      "sha256": "3e4bbfb8a8d848366c6a9d8c362ca359cd79cbe243b12f54c54ee43a9646404d",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s22/COMPLETE.json": {
+      "sha256": "cbaa009a8a291d408d34d966a3ed9f62015044468e468ae9be09423cd4f8be43",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s22/calibration.npz": {
+      "sha256": "dd5da30477e838ae44e05ff5af738fad0f1233a22605e5634a2f0753cfe664ea",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s22/curves.csv": {
+      "sha256": "e91b6e6f297369c3833978c79c4c50d8af15bd611642d91a154eeee435ebd22d",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s22/selected.pt": {
+      "sha256": "768f11007ca54b48a021c0205ca3230dcb0ed5f2d3f2946dd31ced96780e8854",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s23/COMPLETE.json": {
+      "sha256": "cbfab84c40eb2bfe2390e3e5830f3ad6480dcb553810ae5fdd01c3d1fc8634ad",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s23/calibration.npz": {
+      "sha256": "1f7e7b94949fe4e66fe5256db612325d9191378a5334991a5e58bc6ba7d4ee62",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s23/curves.csv": {
+      "sha256": "0cfba3615c2dc473e16aa87c71edb1ed54f509f809c6bed5968e5b940c2813c6",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/pair_0.15_s23/selected.pt": {
+      "sha256": "191ed8f3434c5c6f058f9d506c4cb797c4dad6aedc40e2ff634aa17b00be9f96",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s21/COMPLETE.json": {
+      "sha256": "ccdbec71b7e8fd775b44257ad759812aa6a1ca150ac9085a65037bcc220c2287",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s21/calibration.npz": {
+      "sha256": "2c94f11738cd3ee824e8d00c7d63f85d44c8016c22e86222cfb53a5a9a9b0c39",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s21/curves.csv": {
+      "sha256": "a130ce8edff13152401cc9bfc375b9774229d5b14420be3599b7cec803e37464",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s22/COMPLETE.json": {
+      "sha256": "4846e59e40e5771aada05203863b6d459179e692323e03b367b5357cd2791b15",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s22/calibration.npz": {
+      "sha256": "8098ed47abb3bacdfd579cb1a6af5e36673da7ba10fcbc92a700ad390db37510",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s22/curves.csv": {
+      "sha256": "25c7fef97be035f547c5d2046e3871434bcae6c53ee1b5794a3da61ad4d39307",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s23/COMPLETE.json": {
+      "sha256": "1419d54be8dd4cea07cbacccf3a6a326c0d8518cd6631031bf7dfa64e9e329c8",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s23/calibration.npz": {
+      "sha256": "bdabaf5f961b023a8d2368490eb4f21890c2264bd3652748df9c189a1d48c815",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_0.5_s23/curves.csv": {
+      "sha256": "43c639b553266fe51a1b6cdcd9b6a24373201543b8b42e42c9fce127f2c319cb",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s21/COMPLETE.json": {
+      "sha256": "67dba003acb2976d0b57c7748eb40cbd5f840df919af7759b7dbea490f7064ec",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s21/calibration.npz": {
+      "sha256": "00a669d575193b835fccbb58f44fadac3b26df4bbd821376af83861fd0e07870",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s21/curves.csv": {
+      "sha256": "c19bc55af3bd8bda6722bed200c875660e1e7526906e0e46fde7dc5e5098ca2b",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s21/selected.pt": {
+      "sha256": "0893d03af1b7730db754c2f52e61652caeae61898e3ae6148339942744b70670",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s22/COMPLETE.json": {
+      "sha256": "291dc88a45d6f65ed7aecba0c91ee678fb94faf50081050234eb2bd63b358ad6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s22/calibration.npz": {
+      "sha256": "c7e3beb34f0b08aee424930b93fa7c74dec69913bad9470b06fb3d25ef57d437",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s22/curves.csv": {
+      "sha256": "be77b43358b5bf0788637861b59e048bf74ce2e0a5b53c26835d1e7cc3b80485",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s22/selected.pt": {
+      "sha256": "08da6febdd5eaeffc6f3472ec9eb52a398c85af7c5fcbf9c47a1783084d3c782",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s23/COMPLETE.json": {
+      "sha256": "83282ae515aeb48ffd8831fde9e58d7d6b29c8b82e4427480491934835c7a3c2",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s23/calibration.npz": {
+      "sha256": "46a8fcf06b665403aa3fb6eab0a0eaf69fdaff8ed1f5696366c510cb5f090267",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s23/curves.csv": {
+      "sha256": "5d263fa94ae7704ad9cfd45027e3ec0767b70164e6f0c1c593cfdb98ffb57a0f",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/cvar_2_s23/selected.pt": {
+      "sha256": "183ae6edb8e2c277cc34dc57d510056be4ce1e786b207e0c485aa5bed530b45f",
+      "role": "Own frozen checkpoint; CPU weights_only parameter count",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s21/COMPLETE.json": {
+      "sha256": "442efc84b4a3b656f083514a17cd73e1ebaf08f07531a58375611014417967f9",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s21/calibration.npz": {
+      "sha256": "76104e963994ab10b867fc9360e1990895bf9580221eedb865e1ba9929648760",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s21/curves.csv": {
+      "sha256": "e052b7a32146ca7a13e5756a91cd32839e56c7ffe7c2ee3bed2de7ca62de400e",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s22/COMPLETE.json": {
+      "sha256": "6728f12242ac916c1b0acac26624635be7b86e3777b639c26daed8d01cdbefad",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s22/calibration.npz": {
+      "sha256": "9c354df35df2975b5a2916d534969671df94984025036ade4c58621bc204a0d0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s22/curves.csv": {
+      "sha256": "6ac3d4b7dafdf98d9537825659a31ebf9e8fe66570c11cbd11649a7dc9381663",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s23/COMPLETE.json": {
+      "sha256": "ca3a952f2da46cef99fcae9acff9337ded8064b5b7d9118cd9c30997fce38499",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s23/calibration.npz": {
+      "sha256": "98144d14ade1644f66a7dd676d1c018b80043e77b2e73f09d9f65a5c8c8e7b4a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_10_s23/curves.csv": {
+      "sha256": "22abf5fd19f3df2601d8dba518daca0aab90f74c94c629e5ad6b51bc08287d91",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s21/COMPLETE.json": {
+      "sha256": "7b2aa4c2f904afd454e766089eb5ceae803d912169115fdd99c8d1535a8cfc06",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s21/calibration.npz": {
+      "sha256": "76104e963994ab10b867fc9360e1990895bf9580221eedb865e1ba9929648760",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s21/curves.csv": {
+      "sha256": "5fde4d3efd2d13536ebd7a63bd746863fb6f4ef8bcd2b940e9f012588b1f485b",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s22/COMPLETE.json": {
+      "sha256": "e1267ab05d07180c435df94a32d415bf4d6fea92d0f4762312b3fc27b3120d6a",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s22/calibration.npz": {
+      "sha256": "3b16a26f63fbca4d82da904b0d032761e035f3cff9949cd91fbe2fcffe9678fa",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s22/curves.csv": {
+      "sha256": "9b3bb350e4169df4418dc868ca5274ee19d5a3bd601c4fe1cbcdffaca79d4376",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s23/COMPLETE.json": {
+      "sha256": "c348e4141e48934ac720a3e5512b065003be95b7fd7d8d1a55093bc21588fd3a",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s23/calibration.npz": {
+      "sha256": "98144d14ade1644f66a7dd676d1c018b80043e77b2e73f09d9f65a5c8c8e7b4a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/constrained_100_s23/curves.csv": {
+      "sha256": "4a88aaa801832a26f91c02ae5dd52e2c7136427280c496d38f3f8e9c823e3ebd",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s21/COMPLETE.json": {
+      "sha256": "00e169dcedd46cb599bf56bbe3854b56d614d9e4000a052166d06f1748b56d5c",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s21/calibration.npz": {
+      "sha256": "27042a476f83455e279b988c6eee94cd30f7f766a6bb13e5867e935f169c8f56",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s21/curves.csv": {
+      "sha256": "f09e86ed071264f19a822e3ac5e117c41248f192df7ff7f8b98712c2ec0afb9c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s22/COMPLETE.json": {
+      "sha256": "e22517db0ee7283cc89aab32dcde7ec07e91d8b94c1170bcc933a81de7c12b10",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s22/calibration.npz": {
+      "sha256": "9c354df35df2975b5a2916d534969671df94984025036ade4c58621bc204a0d0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s22/curves.csv": {
+      "sha256": "0b32f363a05f202258f586e699c0eb1e22574f999c55a5e483fa9ec30b2d1f3c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s23/COMPLETE.json": {
+      "sha256": "86deb73ce00deeac7f2268257f91f176f134755fe307b19d7da92264974c5124",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s23/calibration.npz": {
+      "sha256": "98144d14ade1644f66a7dd676d1c018b80043e77b2e73f09d9f65a5c8c8e7b4a",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/capacity_100_s23/curves.csv": {
+      "sha256": "9b614ff964b9ed08e09811b1c36b8b2152bae5a7a4607928b361159ba171b358",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s21/COMPLETE.json": {
+      "sha256": "ff42872a78a27fc67a9555b951ae6c74ac6a677c18053273a81383efc110cda6",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s21/calibration.npz": {
+      "sha256": "59048af21c08df7b387a46cc3a968cf8c6ed1dd42d5a89507b41807df32efda0",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s21/curves.csv": {
+      "sha256": "249abb414902b952431acd9b83c505f7c740da1cc85f0b436c1db690fd3ca2fb",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s22/COMPLETE.json": {
+      "sha256": "61c44680ef35583940d16ea843ee25575b89d6c71f67ed3036d9d5ac9138de92",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s22/calibration.npz": {
+      "sha256": "4c2431035032ddd0b4f9759a396bf11a5b782c0ac0b9cb852e9a3023d8070cd4",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s22/curves.csv": {
+      "sha256": "20740771480e89c33c5dd0b4c0c50c36f33b37278a13bfc7b660ee74352b35b7",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s23/COMPLETE.json": {
+      "sha256": "6782943a6f3bb022a4ccdf88849729f7b6c4049d4fc5423c8389849b1cb5bab2",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s23/calibration.npz": {
+      "sha256": "ae3cfb89d394b3608581da287434de6ae73c2e7ec6fd83e9f7ac8be08da605aa",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_normalized_100_s23/curves.csv": {
+      "sha256": "36c4fe017d32893bbf2a12b298ede89bcb6290bcd4a379663b0077e2740b82cd",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s21/COMPLETE.json": {
+      "sha256": "b1090ecfb4a691cd9a2cf4dc8ab46be7446539e6210476acf58f085fb734ede9",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s21/calibration.npz": {
+      "sha256": "99abba79016361229a808527099e103f8ff55c74bb05ad6c90df300c15908289",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s21/curves.csv": {
+      "sha256": "10cd042b73a71090730a779db9216b309f228ecc9b9f3814114094d8eaeddc12",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s22/COMPLETE.json": {
+      "sha256": "185d577963acfa8a3434dfcab02dab470e5664016d127d2a173a459a1c87957e",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s22/calibration.npz": {
+      "sha256": "e1c439439a0c9951fa80915ca4abfd073f10ed4486f140610d324d7fedb4a79b",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s22/curves.csv": {
+      "sha256": "48e401913f1798aab329d8196c91a93dd955b74cf42866e1f72483605aacf28c",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s23/COMPLETE.json": {
+      "sha256": "4b805cc95f14dd42db6de33e8ea5016cbd00a8cbf7ec0705acff60f5f13938d4",
+      "role": "Original per-run CAL metrics and fit-loop runtime",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s23/calibration.npz": {
+      "sha256": "5fb876c6e249d5119f7b5a7d38bad123626edf87bdbd6cef5f273c11c76e7a1b",
+      "role": "Raw frozen CAL edge utilizations, optima and exact target identities",
+      "frozen_manifest_matched": true
+    },
+    "research_extension/results/development_v2_20261215_cuda/Abilene/gated_absolute_100_s23/curves.csv": {
+      "sha256": "56cf3cb53f094497529bae8f7acedbf9c87d4130209b46866e1e5df3635a4527",
+      "role": "Actual executed epoch sequence",
+      "frozen_manifest_matched": true
+    }
+  },
+  "generated_hashes": {
+    "generated/appendix_all_arms.csv": "98032d812f8798be83c6858e8ae697d8165248f97c2b6c8eeaeb92ad8a6bd01f",
+    "generated/appendix_all_arms.tex": "575cf4a98213d1748ddf44da13df16ac681b621675648bef3e51872a430777bd",
+    "generated/appendix_all_arms_longtable.tex": "dd537e6be203796db35b12b599381fd4d0dda7c8cda4945cb8605e8f9fc733db",
+    "generated/asset_notes.txt": "0c266b279af3a6b9b26b6d740ee112a01154d45dd28aaa0f894cd98e6479f061",
+    "generated/ensemble_results.csv": "65b1c951b22b5a3dd11ddf1329c0b917dcd1ac3b5113d4cbe12443b6004c1e4e",
+    "generated/ensemble_results.tex": "ab0bccf4ed7cc288ea8f7e6f5691ead9f00db28be475af40bfe17b142d1e8100",
+    "generated/headroom.csv": "14eed19617e3e54bcc7905199b0e32f4432a1b0657bb573122fd92c9f299df43",
+    "generated/headroom.tex": "e41a2e3241e21dc8852f501cf10c84b9e011118117336395e11349e479bfef54",
+    "generated/main_results.csv": "fa87e6f1955966f8653d1c1f72e09c9d12621486571564eddf703d03c9f354ad",
+    "generated/main_results.tex": "72d1fd5aeceb2f9af581422b2583e05ec9dd2e3d43fe3fe9b170756e3bb1552a",
+    "generated/numeric_assets.json": "ca68cf6a7d296d3eea9261684344e3453a261030493436d428f5a7ffe15f8967",
+    "generated/per_seed_calibration.csv": "63c26ed75e30dee02d63b7d6c03f0b66889dc7633d2574f05202bffc960bbbc4",
+    "generated/references.tex": "7d8f7a410ab415267acf6c9ac02891f4f488b6ab1db44640c1d55d6c33b21fd1",
+    "generated/training_cost.csv": "d35cbe1817168a7f67149c2b084d6f1b128a18e1d38fe56f20b88061c7dd7d48",
+    "generated/training_cost.tex": "1136335616e50db8b864b40c21327c80cd62725c7ff7da6ec3a6d0d2850aef9f",
+    "figures/best_scenario.pdf": "3201aaccbba1e7407020efeae0eafa57ca8b94437deed55f96801cacd506af9b",
+    "figures/meta_mean_tail_tradeoff.pdf": "4be756c17ddc1f74b0d530b08f5166ae64dcbea433087fec85c3dfb089eb3ba8",
+    "figures/meta_mean_tail_tradeoff.png": "eb2994e299fc0f85b3271830fab889d16eb825a7380e1d702cd1ee1a666ce7c7"
+  },
+  "human_verification_status": "Machine numerical/source checks completed; accountable human manuscript verification remains pending"
+}

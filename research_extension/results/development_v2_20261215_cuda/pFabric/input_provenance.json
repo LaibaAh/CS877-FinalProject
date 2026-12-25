@@ -1,0 +1,31 @@
+{
+  "dataset": "pFabric",
+  "history": 12,
+  "topology_nodes": 9,
+  "topology_edges": 72,
+  "paths": 216,
+  "raw_train_snapshots": 7500,
+  "partition_boundaries": {
+    "train": [
+      0,
+      6375
+    ],
+    "tune": [
+      6375,
+      6937
+    ],
+    "calibration": [
+      6937,
+      7500
+    ]
+  },
+  "scaling": "log1p(demand / training-prefix commodity mean); demands/capacities scaled together",
+  "capacity_numeric_unit": 10278.500402359485,
+  "test_loaded": false,
+  "hashes": {
+    "figret-main\\Data\\pFabric\\pFabric.json": "4ae0c06ffd95358372d0b82a2cd4a4c8c16934f173ea5119e43e6c46f3f515bb",
+    "figret-main\\Data\\pFabric\\tunnels.txt": "b8b4065ec867b9207ffdfb91c27b445e3fa6d3d75eb8245e1028a7c4fe9cf325",
+    "figret-main\\Data\\pFabric\\train\\1.hist": "72854d9dc6526ac50cb61783ffcf0910d33e0ecdaf44484aa8499df7a6698585",
+    "figret-main\\Data\\pFabric\\train\\1.opt": "90ce669dbe1a434c808cd5325e1d85d444a2d724027cb402e79e27f3b1eb243a"
+  }
+}

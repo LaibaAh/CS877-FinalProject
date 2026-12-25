@@ -1,0 +1,3105 @@
+{
+  "main_results": [
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374724480166,
+      "mean_sd": 0.00046790842140476553,
+      "cvar90_mean": 1.3753780477476802,
+      "cvar90_sd": 0.001021571544591647,
+      "absolute_cvar90_mean": 6.459094031103727,
+      "absolute_cvar90_sd": 0.00981427749386626,
+      "capacity_requirement_q99_mean": 7.553861697514852,
+      "capacity_requirement_q99_sd": 0.04627625415172664
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.125403529895048,
+      "mean_sd": 0.00026299111715121187,
+      "cvar90_mean": 1.3612500849095648,
+      "cvar90_sd": 0.002233472977807876,
+      "absolute_cvar90_mean": 6.3340859055447,
+      "absolute_cvar90_sd": 0.001635992233954227,
+      "capacity_requirement_q99_mean": 7.4020365079243975,
+      "capacity_requirement_q99_sd": 0.018986179246648312
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1754082298136261,
+      "mean_sd": 0.0014708622886816015,
+      "cvar90_mean": 1.2799744101863082,
+      "cvar90_sd": 0.0006934840349829865,
+      "absolute_cvar90_mean": 6.478786763031412,
+      "absolute_cvar90_sd": 0.009450344797572533,
+      "capacity_requirement_q99_mean": 7.447134176890056,
+      "capacity_requirement_q99_sd": 0.03564223452842433
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0842559465097141,
+      "mean_sd": 0.0005771191954229216,
+      "cvar90_mean": 1.2614945026012423,
+      "cvar90_sd": 0.0033723661527464196,
+      "absolute_cvar90_mean": 4.043478594934011,
+      "absolute_cvar90_sd": 0.011470561658469547,
+      "capacity_requirement_q99_mean": 4.394051869710286,
+      "capacity_requirement_q99_sd": 0.007547647789214765
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0875919930811486,
+      "mean_sd": 0.0005846369810294235,
+      "cvar90_mean": 1.262213433067761,
+      "cvar90_sd": 0.006980235075672731,
+      "absolute_cvar90_mean": 4.0511434832559665,
+      "absolute_cvar90_sd": 0.03289512759893825,
+      "capacity_requirement_q99_mean": 4.389294624328613,
+      "capacity_requirement_q99_sd": 0.010880887210452366
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1079636041466425,
+      "mean_sd": 0.0012356684904727406,
+      "cvar90_mean": 1.2085940714200227,
+      "cvar90_sd": 0.0015920641222053734,
+      "absolute_cvar90_mean": 4.093383515450858,
+      "absolute_cvar90_sd": 0.01097535485462087,
+      "capacity_requirement_q99_mean": 4.396517515182495,
+      "capacity_requirement_q99_sd": 0.0033332151978811013
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594037199493,
+      "mean_sd": 0.0015630161221866353,
+      "cvar90_mean": 1.9505074810040082,
+      "cvar90_sd": 0.008416784734576258,
+      "absolute_cvar90_mean": 4.574587026077981,
+      "absolute_cvar90_sd": 0.004428163325128503,
+      "capacity_requirement_q99_mean": 5.220857620239258,
+      "capacity_requirement_q99_sd": 0.0668953137420558
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6176935313303262,
+      "mean_sd": 0.004115889391205785,
+      "cvar90_mean": 1.9267730289132687,
+      "cvar90_sd": 0.0036376001702849233,
+      "absolute_cvar90_mean": 4.5586260139617645,
+      "absolute_cvar90_sd": 0.004617921897124924,
+      "capacity_requirement_q99_mean": 5.141534328460693,
+      "capacity_requirement_q99_sd": 0.02673689770515036
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6205081353869042,
+      "mean_sd": 0.002398963008869309,
+      "cvar90_mean": 1.9330026724452338,
+      "cvar90_sd": 0.008614724328172016,
+      "absolute_cvar90_mean": 4.591102900104096,
+      "absolute_cvar90_sd": 0.005289310840993979,
+      "capacity_requirement_q99_mean": 5.1684004465738935,
+      "capacity_requirement_q99_sd": 0.08763157921255163
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0200434280806185,
+      "mean_sd": 0.015524509638081942,
+      "cvar90_mean": 1.1231978010992274,
+      "cvar90_sd": 0.08789271973707767,
+      "absolute_cvar90_mean": 2.9111379405063413,
+      "absolute_cvar90_sd": 0.0057272133330511016,
+      "capacity_requirement_q99_mean": 3.0659803565343235,
+      "capacity_requirement_q99_sd": 0.0038782481107664754
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0256715177734639,
+      "mean_sd": 0.020797862100629623,
+      "cvar90_mean": 1.1548149029109303,
+      "cvar90_sd": 0.10011277662781722,
+      "absolute_cvar90_mean": 2.908204069041242,
+      "absolute_cvar90_sd": 0.0003427946391977319,
+      "capacity_requirement_q99_mean": 3.064484254519146,
+      "capacity_requirement_q99_sd": 0.0007573384348083884
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0335621741861345,
+      "mean_sd": 0.020767652320544634,
+      "cvar90_mean": 1.2059753068172434,
+      "cvar90_sd": 0.10107355604499421,
+      "absolute_cvar90_mean": 2.9086755354931593,
+      "absolute_cvar90_sd": 0.0004979740116478307,
+      "capacity_requirement_q99_mean": 3.0645483636856086,
+      "capacity_requirement_q99_sd": 0.0007092772232170401
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0697177766650219,
+      "mean_sd": 0.003767312605858829,
+      "cvar90_mean": 1.1979355671315395,
+      "cvar90_sd": 0.006407480956805425,
+      "absolute_cvar90_mean": 0.09147827741069035,
+      "absolute_cvar90_sd": 0.00017819841011719977,
+      "capacity_requirement_q99_mean": 0.21277097781499224,
+      "capacity_requirement_q99_sd": 0.00047983147618111836
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0752444481580945,
+      "mean_sd": 0.0018810064214103222,
+      "cvar90_mean": 1.2012290775391208,
+      "cvar90_sd": 0.005830310551056452,
+      "absolute_cvar90_mean": 0.09226974616356969,
+      "absolute_cvar90_sd": 7.987918326616764e-06,
+      "capacity_requirement_q99_mean": 0.21403087735176082,
+      "capacity_requirement_q99_sd": 0.0015147948753675283
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0718117029593572,
+      "mean_sd": 0.0019430038864984601,
+      "cvar90_mean": 1.19233777623235,
+      "cvar90_sd": 0.003974097063590984,
+      "absolute_cvar90_mean": 0.09165855395751256,
+      "absolute_cvar90_sd": 0.00032042750342243723,
+      "capacity_requirement_q99_mean": 0.21247789402802786,
+      "capacity_requirement_q99_sd": 0.0014931726662957352
+    }
+  ],
+  "all_arms": [
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1109752518861822,
+      "mean_sd": 0.00031258924022543476,
+      "cvar90_mean": 1.3738940791461378,
+      "cvar90_sd": 0.00114900168506945,
+      "absolute_cvar90_mean": 6.459560604580086,
+      "absolute_cvar90_sd": 0.007290571638765083,
+      "capacity_requirement_q99_mean": 7.55717666943868,
+      "capacity_requirement_q99_sd": 0.05621363478089911
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374724480166,
+      "mean_sd": 0.00046790842140476553,
+      "cvar90_mean": 1.3753780477476802,
+      "cvar90_sd": 0.001021571544591647,
+      "absolute_cvar90_mean": 6.459094031103727,
+      "absolute_cvar90_sd": 0.00981427749386626,
+      "capacity_requirement_q99_mean": 7.553861697514852,
+      "capacity_requirement_q99_sd": 0.04627625415172664
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "pair_0.03",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1130413078885628,
+      "mean_sd": 0.0005542865840027474,
+      "cvar90_mean": 1.3749938554200476,
+      "cvar90_sd": 0.00045836517540349475,
+      "absolute_cvar90_mean": 6.4171322778146775,
+      "absolute_cvar90_sd": 0.006498440405207272,
+      "capacity_requirement_q99_mean": 7.4586106936136884,
+      "capacity_requirement_q99_sd": 0.017669925579181442
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.125403529895048,
+      "mean_sd": 0.00026299111715121187,
+      "cvar90_mean": 1.3612500849095648,
+      "cvar90_sd": 0.002233472977807876,
+      "absolute_cvar90_mean": 6.3340859055447,
+      "absolute_cvar90_sd": 0.001635992233954227,
+      "capacity_requirement_q99_mean": 7.4020365079243975,
+      "capacity_requirement_q99_sd": 0.018986179246648312
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "cvar_0.5",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1322869312069261,
+      "mean_sd": 0.0005641998735495547,
+      "cvar90_mean": 1.3038246140204086,
+      "cvar90_sd": 0.002948225865952242,
+      "absolute_cvar90_mean": 6.416897702491146,
+      "absolute_cvar90_sd": 0.006541210754900021,
+      "capacity_requirement_q99_mean": 7.625217040379842,
+      "capacity_requirement_q99_sd": 0.020743364774646514
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1754082298136261,
+      "mean_sd": 0.0014708622886816015,
+      "cvar90_mean": 1.2799744101863082,
+      "cvar90_sd": 0.0006934840349829865,
+      "absolute_cvar90_mean": 6.478786763031412,
+      "absolute_cvar90_sd": 0.009450344797572533,
+      "capacity_requirement_q99_mean": 7.447134176890056,
+      "capacity_requirement_q99_sd": 0.03564223452842433
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "constrained_10",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374724480166,
+      "mean_sd": 0.00046790842140476553,
+      "cvar90_mean": 1.3753780477476802,
+      "cvar90_sd": 0.001021571544591647,
+      "absolute_cvar90_mean": 6.459094031103727,
+      "absolute_cvar90_sd": 0.00981427749386626,
+      "capacity_requirement_q99_mean": 7.553861697514852,
+      "capacity_requirement_q99_sd": 0.04627625415172664
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "constrained_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374724480166,
+      "mean_sd": 0.00046790842140476553,
+      "cvar90_mean": 1.3753780477476802,
+      "cvar90_sd": 0.001021571544591647,
+      "absolute_cvar90_mean": 6.459094031103727,
+      "absolute_cvar90_sd": 0.00981427749386626,
+      "capacity_requirement_q99_mean": 7.553861697514852,
+      "capacity_requirement_q99_sd": 0.04627625415172664
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "capacity_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374724480166,
+      "mean_sd": 0.00046790842140476553,
+      "cvar90_mean": 1.3753780477476802,
+      "cvar90_sd": 0.001021571544591647,
+      "absolute_cvar90_mean": 6.459094031103727,
+      "absolute_cvar90_sd": 0.00981427749386626,
+      "capacity_requirement_q99_mean": 7.553861697514852,
+      "capacity_requirement_q99_sd": 0.04627625415172664
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "gated_normalized_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374864828388,
+      "mean_sd": 0.00046790795528121686,
+      "cvar90_mean": 1.3753780567886054,
+      "cvar90_sd": 0.001021591498466023,
+      "absolute_cvar90_mean": 6.459094129182755,
+      "absolute_cvar90_sd": 0.009814273320811258,
+      "capacity_requirement_q99_mean": 7.553861776987712,
+      "capacity_requirement_q99_sd": 0.046276342984042845
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "gated_absolute_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1108374864828388,
+      "mean_sd": 0.00046790795528121686,
+      "cvar90_mean": 1.3753780567886054,
+      "cvar90_sd": 0.001021591498466023,
+      "absolute_cvar90_mean": 6.459094129182755,
+      "absolute_cvar90_sd": 0.009814273320811258,
+      "capacity_requirement_q99_mean": 7.553861776987712,
+      "capacity_requirement_q99_sd": 0.046276342984042845
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0867511096346318,
+      "mean_sd": 0.0007051295387747792,
+      "cvar90_mean": 1.2703032075244967,
+      "cvar90_sd": 0.0030273441059087158,
+      "absolute_cvar90_mean": 4.066552968726184,
+      "absolute_cvar90_sd": 0.012888222500241095,
+      "capacity_requirement_q99_mean": 4.441322644551595,
+      "capacity_requirement_q99_sd": 0.01384942684811392
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0842559465097141,
+      "mean_sd": 0.0005771191954229216,
+      "cvar90_mean": 1.2614945026012423,
+      "cvar90_sd": 0.0033723661527464196,
+      "absolute_cvar90_mean": 4.043478594934011,
+      "absolute_cvar90_sd": 0.011470561658469547,
+      "capacity_requirement_q99_mean": 4.394051869710286,
+      "capacity_requirement_q99_sd": 0.007547647789214765
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "pair_0.03",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0844603986002295,
+      "mean_sd": 0.0005002834525546635,
+      "cvar90_mean": 1.2573444925016046,
+      "cvar90_sd": 0.005839580458260304,
+      "absolute_cvar90_mean": 4.039249265114612,
+      "absolute_cvar90_sd": 0.022056530069101285,
+      "capacity_requirement_q99_mean": 4.39470648765564,
+      "capacity_requirement_q99_sd": 0.008624182737582607
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0875919930811486,
+      "mean_sd": 0.0005846369810294235,
+      "cvar90_mean": 1.262213433067761,
+      "cvar90_sd": 0.006980235075672731,
+      "absolute_cvar90_mean": 4.0511434832559665,
+      "absolute_cvar90_sd": 0.03289512759893825,
+      "capacity_requirement_q99_mean": 4.389294624328613,
+      "capacity_requirement_q99_sd": 0.010880887210452366
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "cvar_0.5",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0918771346933533,
+      "mean_sd": 0.0014863972854983754,
+      "cvar90_mean": 1.2187516594268037,
+      "cvar90_sd": 0.005883376521769328,
+      "absolute_cvar90_mean": 4.055888803093201,
+      "absolute_cvar90_sd": 0.022663898456319373,
+      "capacity_requirement_q99_mean": 4.37899382909139,
+      "capacity_requirement_q99_sd": 0.008931011123650728
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.1079636041466425,
+      "mean_sd": 0.0012356684904727406,
+      "cvar90_mean": 1.2085940714200227,
+      "cvar90_sd": 0.0015920641222053734,
+      "absolute_cvar90_mean": 4.093383515450858,
+      "absolute_cvar90_sd": 0.01097535485462087,
+      "capacity_requirement_q99_mean": 4.396517515182495,
+      "capacity_requirement_q99_sd": 0.0033332151978811013
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "constrained_10",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0842559465097141,
+      "mean_sd": 0.0005771191954229216,
+      "cvar90_mean": 1.2614945026012423,
+      "cvar90_sd": 0.0033723661527464196,
+      "absolute_cvar90_mean": 4.043478594934011,
+      "absolute_cvar90_sd": 0.011470561658469547,
+      "capacity_requirement_q99_mean": 4.394051869710286,
+      "capacity_requirement_q99_sd": 0.007547647789214765
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "constrained_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0842559465097141,
+      "mean_sd": 0.0005771191954229216,
+      "cvar90_mean": 1.2614945026012423,
+      "cvar90_sd": 0.0033723661527464196,
+      "absolute_cvar90_mean": 4.043478594934011,
+      "absolute_cvar90_sd": 0.011470561658469547,
+      "capacity_requirement_q99_mean": 4.394051869710286,
+      "capacity_requirement_q99_sd": 0.007547647789214765
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "capacity_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0842559465097141,
+      "mean_sd": 0.0005771191954229216,
+      "cvar90_mean": 1.2614945026012423,
+      "cvar90_sd": 0.0033723661527464196,
+      "absolute_cvar90_mean": 4.043478594934011,
+      "absolute_cvar90_sd": 0.011470561658469547,
+      "capacity_requirement_q99_mean": 4.394051869710286,
+      "capacity_requirement_q99_sd": 0.007547647789214765
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "gated_normalized_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.0840735185071457,
+      "mean_sd": 0.000501265043566365,
+      "cvar90_mean": 1.2571541902842078,
+      "cvar90_sd": 0.004273464607231671,
+      "absolute_cvar90_mean": 4.0389481048041675,
+      "absolute_cvar90_sd": 0.010553063803619984,
+      "capacity_requirement_q99_mean": 4.3874679406483965,
+      "capacity_requirement_q99_sd": 0.010384861712679496
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "gated_absolute_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.084255956679166,
+      "mean_sd": 0.0005771179113541881,
+      "cvar90_mean": 1.2614945111522924,
+      "cvar90_sd": 0.0033723688036267586,
+      "absolute_cvar90_mean": 4.043478650031347,
+      "absolute_cvar90_sd": 0.01147059130671737,
+      "capacity_requirement_q99_mean": 4.3940519491831465,
+      "capacity_requirement_q99_sd": 0.0075477000862143205
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6137844105507646,
+      "mean_sd": 0.0008646155721731604,
+      "cvar90_mean": 1.9511076268107888,
+      "cvar90_sd": 0.007467215926169462,
+      "absolute_cvar90_mean": 4.5756989578297835,
+      "absolute_cvar90_sd": 0.012289595637599557,
+      "capacity_requirement_q99_mean": 5.168975671132405,
+      "capacity_requirement_q99_sd": 0.00798009957206151
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594037199493,
+      "mean_sd": 0.0015630161221866353,
+      "cvar90_mean": 1.9505074810040082,
+      "cvar90_sd": 0.008416784734576258,
+      "absolute_cvar90_mean": 4.574587026077981,
+      "absolute_cvar90_sd": 0.004428163325128503,
+      "capacity_requirement_q99_mean": 5.220857620239258,
+      "capacity_requirement_q99_sd": 0.0668953137420558
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "pair_0.03",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6171648195034294,
+      "mean_sd": 0.004473914940597604,
+      "cvar90_mean": 1.9444912923754718,
+      "cvar90_sd": 0.0029673860106018144,
+      "absolute_cvar90_mean": 4.568260527782129,
+      "absolute_cvar90_sd": 0.008363447351204836,
+      "capacity_requirement_q99_mean": 5.223337491353353,
+      "capacity_requirement_q99_sd": 0.042032965190696124
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6176935313303262,
+      "mean_sd": 0.004115889391205785,
+      "cvar90_mean": 1.9267730289132687,
+      "cvar90_sd": 0.0036376001702849233,
+      "absolute_cvar90_mean": 4.5586260139617645,
+      "absolute_cvar90_sd": 0.004617921897124924,
+      "capacity_requirement_q99_mean": 5.141534328460693,
+      "capacity_requirement_q99_sd": 0.02673689770515036
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "cvar_0.5",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6184302129400343,
+      "mean_sd": 0.0019179887494979657,
+      "cvar90_mean": 1.9320312965774387,
+      "cvar90_sd": 0.008897757362368816,
+      "absolute_cvar90_mean": 4.579037071211874,
+      "absolute_cvar90_sd": 0.004380193637501926,
+      "capacity_requirement_q99_mean": 5.134478330612183,
+      "capacity_requirement_q99_sd": 0.012020570322757248
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6205081353869042,
+      "mean_sd": 0.002398963008869309,
+      "cvar90_mean": 1.9330026724452338,
+      "cvar90_sd": 0.008614724328172016,
+      "absolute_cvar90_mean": 4.591102900104096,
+      "absolute_cvar90_sd": 0.005289310840993979,
+      "capacity_requirement_q99_mean": 5.1684004465738935,
+      "capacity_requirement_q99_sd": 0.08763157921255163
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "constrained_10",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594037199493,
+      "mean_sd": 0.0015630161221866353,
+      "cvar90_mean": 1.9505074810040082,
+      "cvar90_sd": 0.008416784734576258,
+      "absolute_cvar90_mean": 4.574587026077981,
+      "absolute_cvar90_sd": 0.004428163325128503,
+      "capacity_requirement_q99_mean": 5.220857620239258,
+      "capacity_requirement_q99_sd": 0.0668953137420558
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "constrained_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594037199493,
+      "mean_sd": 0.0015630161221866353,
+      "cvar90_mean": 1.9505074810040082,
+      "cvar90_sd": 0.008416784734576258,
+      "absolute_cvar90_mean": 4.574587026077981,
+      "absolute_cvar90_sd": 0.004428163325128503,
+      "capacity_requirement_q99_mean": 5.220857620239258,
+      "capacity_requirement_q99_sd": 0.0668953137420558
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "capacity_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594037199493,
+      "mean_sd": 0.0015630161221866353,
+      "cvar90_mean": 1.9505074810040082,
+      "cvar90_sd": 0.008416784734576258,
+      "absolute_cvar90_mean": 4.574587026077981,
+      "absolute_cvar90_sd": 0.004428163325128503,
+      "capacity_requirement_q99_mean": 5.220857620239258,
+      "capacity_requirement_q99_sd": 0.0668953137420558
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "gated_normalized_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6136944423867339,
+      "mean_sd": 0.0015065728871441978,
+      "cvar90_mean": 1.9364851954666857,
+      "cvar90_sd": 0.0068417541356819355,
+      "absolute_cvar90_mean": 4.569125002972371,
+      "absolute_cvar90_sd": 0.0018131905928302804,
+      "capacity_requirement_q99_mean": 5.182403723398845,
+      "capacity_requirement_q99_sd": 0.054887142508578374
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "gated_absolute_100",
+      "seeds": 3,
+      "observations_per_seed": 551,
+      "mean_mean": 1.6143594200731386,
+      "mean_sd": 0.0015630172837269622,
+      "cvar90_mean": 1.9505075100612206,
+      "cvar90_sd": 0.008416778575751363,
+      "absolute_cvar90_mean": 4.574587054924755,
+      "absolute_cvar90_sd": 0.0044281510255876275,
+      "capacity_requirement_q99_mean": 5.220857699712117,
+      "capacity_requirement_q99_sd": 0.06689528131665301
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "mean_0",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0297139733542613,
+      "mean_sd": 0.016229124141156275,
+      "cvar90_mean": 1.1775246133016974,
+      "cvar90_sd": 0.0801675886597216,
+      "absolute_cvar90_mean": 2.911630609621504,
+      "absolute_cvar90_sd": 0.0053422909508311104,
+      "capacity_requirement_q99_mean": 3.066331667900087,
+      "capacity_requirement_q99_sd": 0.0035941816076547973
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0200434280806185,
+      "mean_sd": 0.015524509638081942,
+      "cvar90_mean": 1.1231978010992274,
+      "cvar90_sd": 0.08789271973707767,
+      "absolute_cvar90_mean": 2.9111379405063413,
+      "absolute_cvar90_sd": 0.0057272133330511016,
+      "capacity_requirement_q99_mean": 3.0659803565343235,
+      "capacity_requirement_q99_sd": 0.0038782481107664754
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "pair_0.03",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.027824369087326,
+      "mean_sd": 0.027443206238836993,
+      "cvar90_mean": 1.1676330860463444,
+      "cvar90_sd": 0.1300436283511572,
+      "absolute_cvar90_mean": 2.90831016316826,
+      "absolute_cvar90_sd": 0.0006898786782400876,
+      "capacity_requirement_q99_mean": 3.064458440144858,
+      "capacity_requirement_q99_sd": 0.001010761699333302
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0256715177734639,
+      "mean_sd": 0.020797862100629623,
+      "cvar90_mean": 1.1548149029109303,
+      "cvar90_sd": 0.10011277662781722,
+      "absolute_cvar90_mean": 2.908204069041242,
+      "absolute_cvar90_sd": 0.0003427946391977319,
+      "capacity_requirement_q99_mean": 3.064484254519146,
+      "capacity_requirement_q99_sd": 0.0007573384348083884
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "cvar_0.5",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.02663082949812,
+      "mean_sd": 0.013984902625100555,
+      "cvar90_mean": 1.1816029261429897,
+      "cvar90_sd": 0.05492306523615927,
+      "absolute_cvar90_mean": 2.9082764693516006,
+      "absolute_cvar90_sd": 0.0003997315893315845,
+      "capacity_requirement_q99_mean": 3.0649112327893584,
+      "capacity_requirement_q99_sd": 0.00066151791719401
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0335621741861345,
+      "mean_sd": 0.020767652320544634,
+      "cvar90_mean": 1.2059753068172434,
+      "cvar90_sd": 0.10107355604499421,
+      "absolute_cvar90_mean": 2.9086755354931593,
+      "absolute_cvar90_sd": 0.0004979740116478307,
+      "capacity_requirement_q99_mean": 3.0645483636856086,
+      "capacity_requirement_q99_sd": 0.0007092772232170401
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "constrained_10",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.019879529462052,
+      "mean_sd": 0.015775854727676276,
+      "cvar90_mean": 1.1187943929755462,
+      "cvar90_sd": 0.09427407199235685,
+      "absolute_cvar90_mean": 2.9119504795866518,
+      "absolute_cvar90_sd": 0.005170299695215983,
+      "capacity_requirement_q99_mean": 3.0668187991778066,
+      "capacity_requirement_q99_sd": 0.0034085315639392284
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "constrained_100",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0200434280806185,
+      "mean_sd": 0.015524509638081942,
+      "cvar90_mean": 1.1231978010992274,
+      "cvar90_sd": 0.08789271973707767,
+      "absolute_cvar90_mean": 2.9111379405063413,
+      "absolute_cvar90_sd": 0.0057272133330511016,
+      "capacity_requirement_q99_mean": 3.0659803565343235,
+      "capacity_requirement_q99_sd": 0.0038782481107664754
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "capacity_100",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0200434280806185,
+      "mean_sd": 0.015524509638081942,
+      "cvar90_mean": 1.1231978010992274,
+      "cvar90_sd": 0.08789271973707767,
+      "absolute_cvar90_mean": 2.9111379405063413,
+      "absolute_cvar90_sd": 0.0057272133330511016,
+      "capacity_requirement_q99_mean": 3.0659803565343235,
+      "capacity_requirement_q99_sd": 0.0038782481107664754
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "gated_normalized_100",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.01782382556062,
+      "mean_sd": 0.016308329088323442,
+      "cvar90_mean": 1.1133642371747492,
+      "cvar90_sd": 0.09512698231971961,
+      "absolute_cvar90_mean": 2.9098888741331606,
+      "absolute_cvar90_sd": 0.003283795797771589,
+      "capacity_requirement_q99_mean": 3.0650272766749076,
+      "capacity_requirement_q99_sd": 0.0017480160748768905
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "gated_absolute_100",
+      "seeds": 3,
+      "observations_per_seed": 594,
+      "mean_mean": 1.0200434305172312,
+      "mean_sd": 0.015524510500005622,
+      "cvar90_mean": 1.1231978117717236,
+      "cvar90_sd": 0.08789272586775942,
+      "absolute_cvar90_mean": 2.9111379332815357,
+      "absolute_cvar90_sd": 0.005727232105166374,
+      "capacity_requirement_q99_mean": 3.0659803509712233,
+      "capacity_requirement_q99_sd": 0.0038782384757017224
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "mean_0",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.071894544640868,
+      "mean_sd": 0.0035174441457561227,
+      "cvar90_mean": 1.1965099598954856,
+      "cvar90_sd": 0.005330970162656575,
+      "absolute_cvar90_mean": 0.09210295408066423,
+      "absolute_cvar90_sd": 0.00020810731905565735,
+      "capacity_requirement_q99_mean": 0.2137973320484161,
+      "capacity_requirement_q99_sd": 0.0009573470364516931
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "continued_mean_0",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0697177766650219,
+      "mean_sd": 0.003767312605858829,
+      "cvar90_mean": 1.1979355671315395,
+      "cvar90_sd": 0.006407480956805425,
+      "absolute_cvar90_mean": 0.09147827741069035,
+      "absolute_cvar90_sd": 0.00017819841011719977,
+      "capacity_requirement_q99_mean": 0.21277097781499224,
+      "capacity_requirement_q99_sd": 0.00047983147618111836
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "pair_0.03",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0723868504226128,
+      "mean_sd": 0.003339071484148112,
+      "cvar90_mean": 1.1924940333014984,
+      "cvar90_sd": 0.004912394388772069,
+      "absolute_cvar90_mean": 0.09173522224725765,
+      "absolute_cvar90_sd": 0.00012943251471296866,
+      "capacity_requirement_q99_mean": 0.2116713970899581,
+      "capacity_requirement_q99_sd": 0.0005167650522940684
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "pair_0.15",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0752444481580945,
+      "mean_sd": 0.0018810064214103222,
+      "cvar90_mean": 1.2012290775391208,
+      "cvar90_sd": 0.005830310551056452,
+      "absolute_cvar90_mean": 0.09226974616356969,
+      "absolute_cvar90_sd": 7.987918326616764e-06,
+      "capacity_requirement_q99_mean": 0.21403087735176082,
+      "capacity_requirement_q99_sd": 0.0015147948753675283
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "cvar_0.5",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.075173955682376,
+      "mean_sd": 0.004828808484621495,
+      "cvar90_mean": 1.2003995569854513,
+      "cvar90_sd": 0.010895428493715095,
+      "absolute_cvar90_mean": 0.09199615122730859,
+      "absolute_cvar90_sd": 0.0003003732091064941,
+      "capacity_requirement_q99_mean": 0.21280572116374966,
+      "capacity_requirement_q99_sd": 0.0008437670114374563
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "cvar_2",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0718117029593572,
+      "mean_sd": 0.0019430038864984601,
+      "cvar90_mean": 1.19233777623235,
+      "cvar90_sd": 0.003974097063590984,
+      "absolute_cvar90_mean": 0.09165855395751256,
+      "absolute_cvar90_sd": 0.00032042750342243723,
+      "capacity_requirement_q99_mean": 0.21247789402802786,
+      "capacity_requirement_q99_sd": 0.0014931726662957352
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "constrained_10",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0697177766650219,
+      "mean_sd": 0.003767312605858829,
+      "cvar90_mean": 1.1979355671315395,
+      "cvar90_sd": 0.006407480956805425,
+      "absolute_cvar90_mean": 0.09147827741069035,
+      "absolute_cvar90_sd": 0.00017819841011719977,
+      "capacity_requirement_q99_mean": 0.21277097781499224,
+      "capacity_requirement_q99_sd": 0.00047983147618111836
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "constrained_100",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0707702841961881,
+      "mean_sd": 0.0045891168717737225,
+      "cvar90_mean": 1.2002180415997539,
+      "cvar90_sd": 0.008086498749492943,
+      "absolute_cvar90_mean": 0.09160652308574098,
+      "absolute_cvar90_sd": 0.0003825180834603627,
+      "capacity_requirement_q99_mean": 0.21290549675623574,
+      "capacity_requirement_q99_sd": 0.0006381586953083515
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "capacity_100",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0689736836262203,
+      "mean_sd": 0.0029969136729272186,
+      "cvar90_mean": 1.1963931609172918,
+      "cvar90_sd": 0.004682621093497388,
+      "absolute_cvar90_mean": 0.0913495226211747,
+      "absolute_cvar90_sd": 0.00039145786126538665,
+      "capacity_requirement_q99_mean": 0.21191466132799783,
+      "capacity_requirement_q99_sd": 0.0019624179779699127
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "gated_normalized_100",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0695229568916262,
+      "mean_sd": 0.003853879274628465,
+      "cvar90_mean": 1.195625240011036,
+      "cvar90_sd": 0.007543243849411881,
+      "absolute_cvar90_mean": 0.09153235908466983,
+      "absolute_cvar90_sd": 0.0001445212209113635,
+      "capacity_requirement_q99_mean": 0.2127904285987218,
+      "capacity_requirement_q99_sd": 0.0005040850186046781
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "gated_absolute_100",
+      "seeds": 3,
+      "observations_per_seed": 4797,
+      "mean_mean": 1.0695947573896494,
+      "mean_sd": 0.0036196441531842743,
+      "cvar90_mean": 1.1976996313969728,
+      "cvar90_sd": 0.006099582338964195,
+      "absolute_cvar90_mean": 0.09130540397270585,
+      "absolute_cvar90_sd": 0.0004666357272198998,
+      "capacity_requirement_q99_mean": 0.21200910905996953,
+      "capacity_requirement_q99_sd": 0.0017988597621384761
+    }
+  ],
+  "training_cost": [
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "continued_mean_0",
+      "parameters": 72740,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "21;25;30",
+      "teacher_seconds_mean": 3.6705192333344407,
+      "teacher_seconds_sd": 0.5318244888997911,
+      "extra_seconds_mean": 3.5241568999990704,
+      "extra_seconds_sd": 0.09679352267164681,
+      "cumulative_seconds_mean": 7.194676133333512,
+      "cumulative_seconds_sd": 0.5625828299533352
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "pair_0.15",
+      "parameters": 72740,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "15;15;22",
+      "teacher_seconds_mean": 3.6705192333344407,
+      "teacher_seconds_sd": 0.5318244888997911,
+      "extra_seconds_mean": 4.242257799996878,
+      "extra_seconds_sd": 0.18573960467189468,
+      "cumulative_seconds_mean": 7.912777033331319,
+      "cumulative_seconds_sd": 0.7109115020393456
+    },
+    {
+      "dataset": "Facebook_pod_a",
+      "arm": "cvar_2",
+      "parameters": 72740,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "10;29;29",
+      "teacher_seconds_mean": 3.6705192333344407,
+      "teacher_seconds_sd": 0.5318244888997911,
+      "extra_seconds_mean": 3.8774460999993607,
+      "extra_seconds_sd": 0.21388236639348232,
+      "cumulative_seconds_mean": 7.547965333333802,
+      "cumulative_seconds_sd": 0.6097885259884446
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "continued_mean_0",
+      "parameters": 157352,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "25;8;8",
+      "teacher_seconds_mean": 3.664725233330197,
+      "teacher_seconds_sd": 0.3792779088687691,
+      "extra_seconds_mean": 3.5879713000006936,
+      "extra_seconds_sd": 0.31574833562831683,
+      "cumulative_seconds_mean": 7.252696533330891,
+      "cumulative_seconds_sd": 0.6929648991812619
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "pair_0.15",
+      "parameters": 157352,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "5;26;21",
+      "teacher_seconds_mean": 3.664725233330197,
+      "teacher_seconds_sd": 0.3792779088687691,
+      "extra_seconds_mean": 4.373338800001268,
+      "extra_seconds_sd": 0.2223109546313802,
+      "cumulative_seconds_mean": 8.038064033331466,
+      "cumulative_seconds_sd": 0.5472606754907959
+    },
+    {
+      "dataset": "Facebook_pod_b",
+      "arm": "cvar_2",
+      "parameters": 157352,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "23;15;27",
+      "teacher_seconds_mean": 3.664725233330197,
+      "teacher_seconds_sd": 0.3792779088687691,
+      "extra_seconds_mean": 4.065515199998724,
+      "extra_seconds_sd": 0.307086699016449,
+      "cumulative_seconds_mean": 7.7302404333289205,
+      "cumulative_seconds_sd": 0.5629678013710957
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "continued_mean_0",
+      "parameters": 188120,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "2;0;4",
+      "teacher_seconds_mean": 3.9938108666659295,
+      "teacher_seconds_sd": 0.15769912498625244,
+      "extra_seconds_mean": 3.863227999997131,
+      "extra_seconds_sd": 0.17279542845213589,
+      "cumulative_seconds_mean": 7.857038866663061,
+      "cumulative_seconds_sd": 0.294777711186734
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "pair_0.15",
+      "parameters": 188120,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "2;3;1",
+      "teacher_seconds_mean": 3.9938108666659295,
+      "teacher_seconds_sd": 0.15769912498625244,
+      "extra_seconds_mean": 4.408364033331357,
+      "extra_seconds_sd": 0.13336603519222587,
+      "cumulative_seconds_mean": 8.402174899997286,
+      "cumulative_seconds_sd": 0.2897525238599925
+    },
+    {
+      "dataset": "pFabric",
+      "arm": "cvar_2",
+      "parameters": 188120,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "3;3;5",
+      "teacher_seconds_mean": 3.9938108666659295,
+      "teacher_seconds_sd": 0.15769912498625244,
+      "extra_seconds_mean": 4.3333586999991285,
+      "extra_seconds_sd": 0.27722931781359106,
+      "cumulative_seconds_mean": 8.327169566665058,
+      "cumulative_seconds_sd": 0.32803956368416465
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "continued_mean_0",
+      "parameters": 938090,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "30;0;29",
+      "teacher_seconds_mean": 4.259207666664831,
+      "teacher_seconds_sd": 0.0564984925977926,
+      "extra_seconds_mean": 4.355278566668858,
+      "extra_seconds_sd": 0.21379822369585663,
+      "cumulative_seconds_mean": 8.614486233333688,
+      "cumulative_seconds_sd": 0.22920461370092277
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "pair_0.15",
+      "parameters": 938090,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "16;20;30",
+      "teacher_seconds_mean": 4.259207666664831,
+      "teacher_seconds_sd": 0.0564984925977926,
+      "extra_seconds_mean": 4.743211399996653,
+      "extra_seconds_sd": 0.0826719617080545,
+      "cumulative_seconds_mean": 9.002419066661483,
+      "cumulative_seconds_sd": 0.13049345860667194
+    },
+    {
+      "dataset": "GEANT",
+      "arm": "cvar_2",
+      "parameters": 938090,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "29;10;23",
+      "teacher_seconds_mean": 4.259207666664831,
+      "teacher_seconds_sd": 0.0564984925977926,
+      "extra_seconds_mean": 4.713410866667497,
+      "extra_seconds_sd": 0.12856809172404265,
+      "cumulative_seconds_mean": 8.972618533332328,
+      "cumulative_seconds_sd": 0.13780388903332177
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "continued_mean_0",
+      "parameters": 302984,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "12;14;25",
+      "teacher_seconds_mean": 17.005378066666406,
+      "teacher_seconds_sd": 1.8154193022220577,
+      "extra_seconds_mean": 17.245925499997004,
+      "extra_seconds_sd": 1.2980761019018008,
+      "cumulative_seconds_mean": 34.25130356666341,
+      "cumulative_seconds_sd": 3.0982700594794097
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "pair_0.15",
+      "parameters": 302984,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "1;6;14",
+      "teacher_seconds_mean": 17.005378066666406,
+      "teacher_seconds_sd": 1.8154193022220577,
+      "extra_seconds_mean": 18.862558000000718,
+      "extra_seconds_sd": 1.1037146398022477,
+      "cumulative_seconds_mean": 35.86793606666712,
+      "cumulative_seconds_sd": 2.8970911058221755
+    },
+    {
+      "dataset": "Abilene",
+      "arm": "cvar_2",
+      "parameters": 302984,
+      "teacher_epochs": 30,
+      "extra_epochs": 30,
+      "total_executed_epochs": 60,
+      "selected_epochs": "22;7;5",
+      "teacher_seconds_mean": 17.005378066666406,
+      "teacher_seconds_sd": 1.8154193022220577,
+      "extra_seconds_mean": 19.27507930000138,
+      "extra_seconds_sd": 1.434684634606386,
+      "cumulative_seconds_mean": 36.28045736666778,
+      "cumulative_seconds_sd": 3.238710156039908
+    }
+  ],
+  "parameter_audit": {
+    "Facebook_pod_a/continued_mean_0/s21": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/continued_mean_0/s22": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/continued_mean_0/s23": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/pair_0.15/s21": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/pair_0.15/s22": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/pair_0.15/s23": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/cvar_2/s21": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/cvar_2/s22": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_a/cvar_2/s23": {
+      "count": 72740,
+      "input_dim": 144,
+      "output_dim": 36,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          144
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          36,
+          128
+        ],
+        "net.8.bias": [
+          36
+        ]
+      }
+    },
+    "Facebook_pod_b/continued_mean_0/s21": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/continued_mean_0/s22": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/continued_mean_0/s23": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/pair_0.15/s21": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/pair_0.15/s22": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/pair_0.15/s23": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/cvar_2/s21": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/cvar_2/s22": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "Facebook_pod_b/cvar_2/s23": {
+      "count": 157352,
+      "input_dim": 672,
+      "output_dim": 168,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          672
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          168,
+          128
+        ],
+        "net.8.bias": [
+          168
+        ]
+      }
+    },
+    "pFabric/continued_mean_0/s21": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/continued_mean_0/s22": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/continued_mean_0/s23": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/pair_0.15/s21": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/pair_0.15/s22": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/pair_0.15/s23": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/cvar_2/s21": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/cvar_2/s22": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "pFabric/cvar_2/s23": {
+      "count": 188120,
+      "input_dim": 864,
+      "output_dim": 216,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          864
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          216,
+          128
+        ],
+        "net.8.bias": [
+          216
+        ]
+      }
+    },
+    "GEANT/continued_mean_0/s21": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/continued_mean_0/s22": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/continued_mean_0/s23": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/pair_0.15/s21": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/pair_0.15/s22": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/pair_0.15/s23": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/cvar_2/s21": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/cvar_2/s22": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "GEANT/cvar_2/s23": {
+      "count": 938090,
+      "input_dim": 5544,
+      "output_dim": 1386,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          5544
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          1386,
+          128
+        ],
+        "net.8.bias": [
+          1386
+        ]
+      }
+    },
+    "Abilene/continued_mean_0/s21": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/continued_mean_0/s22": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/continued_mean_0/s23": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/pair_0.15/s21": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/pair_0.15/s22": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/pair_0.15/s23": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/cvar_2/s21": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/cvar_2/s22": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    },
+    "Abilene/cvar_2/s23": {
+      "count": 302984,
+      "input_dim": 1584,
+      "output_dim": 392,
+      "tensor_shapes": {
+        "net.0.weight": [
+          128,
+          1584
+        ],
+        "net.0.bias": [
+          128
+        ],
+        "net.2.weight": [
+          128,
+          128
+        ],
+        "net.2.bias": [
+          128
+        ],
+        "net.4.weight": [
+          128,
+          128
+        ],
+        "net.4.bias": [
+          128
+        ],
+        "net.6.weight": [
+          128,
+          128
+        ],
+        "net.6.bias": [
+          128
+        ],
+        "net.8.weight": [
+          392,
+          128
+        ],
+        "net.8.bias": [
+          392
+        ]
+      }
+    }
+  }
+}

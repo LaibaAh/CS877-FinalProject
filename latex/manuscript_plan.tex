@@ -1,0 +1,21 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\begin{document}
+\noindent\textbf{CS877 Deliverable 3: manuscript plan}\hfill Laiba Ahmed, 582605
+\paragraph{Working title}
+Mean-preserving tail control in learned traffic engineering: a reproducibility and feasibility study.
+\paragraph{Target and fit}
+\emph{International Journal of Network Management} (Wiley), SJR2025 Q2 in Computer Networks and Communications. Its network-performance-management and optimization scope fits the reproducibility and feasibility analysis. The official HEC2023--24 list records category X. This plan does not assert current Q1 status or journal readiness.
+\paragraph{Draft abstract}
+Tail-aware traffic engineering can reduce rare congestion while degrading average performance. We examine whether a conditional value-at-risk extension of FIGRET can avoid this trade-off. An implementation audit identifies unequal congestion-gradient normalization in the historical comparison. A matched development study then evaluates 165 neural fits across five workloads and three initialization seeds, alongside fixed and rolling optimization controls. No tested extension establishes joint tail superiority, mean non-worsening and the practical capacity benefit considered here. The strongest Abilene expert mixture improves mean and both tail point estimates, but its normalized-tail uncertainty includes zero and its capacity requirement worsens. Independent oracle and physical-cut checks distinguish routing opportunity from unavoidable bottlenecks, while an IID synthetic-traffic diagnostic separates hindsight headroom from predictive information. These findings support a reproducible feasibility analysis rather than a successful new routing algorithm, and motivate checking information, comparator strength and physical headroom before extending a tail-loss search.
+\paragraph{Evidence-linked contributions}
+\begin{enumerate}
+\item Reconcile loss comparability and report matched three-seed outcomes across all five workloads (main Table1; complete appendix table).
+\item Expose hyperparameter sensitivity and mean--tail trade-offs without retaining only favorable settings (main Figure2).
+\item Quantify limited expert complementarity with conditional uncertainty and an adverse practical result (main Table2 and Figure1).
+\item Separate physical capacity limits, hindsight opportunity and predictive information as explanations for failed joint improvement (main headroom table; strategy appendix).
+\end{enumerate}
+\noindent\small\textbf{Repository:} https://github.com/LaibaAh/CS877-FinalProject. Course manuscript; recent methods lack matched numerical benchmarks. The Turnitin report and journal submission remain outstanding.
+\end{document}

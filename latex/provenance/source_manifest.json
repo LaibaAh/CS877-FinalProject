@@ -1,0 +1,204 @@
+{
+  "document_id": "CS877_582605_LaibaAhmed",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "path": "project_audit/AUDIT_REPORT.md",
+      "title": "Audit of historical gradients and controlled replication",
+      "support_locator": "Loss-confound finding and controlled-results table",
+      "sha256": "599d51030497142988d060909a8a73e712e7c3e61bbd31dbd4bacb9b89f0a59b",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E002",
+      "path": "research_extension/results/development_v2_20261215_cuda/config.json",
+      "title": "Frozen neural design",
+      "support_locator": "Five workloads,seed21-23,30epochs,batch512,runtime; numerical sources detailed in asset_sources.json",
+      "sha256": "e36d505f2c44d7e53c33cf5562811cc8bc84e695ba94df517e663287409b6714",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E003",
+      "path": "research_extension/results/best_scenario_exploratory_inference_20261215/initial_pool/block288_rounds5000.json",
+      "title": "Exploratory sixteen-control inference",
+      "support_locator": "All64 effects and interval fields; no training/selection correction",
+      "sha256": "49500bb90e59936567b8e7cfc0e973efd3caafdf4229d7881e950eeb5301e5bb",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E004",
+      "path": "research_extension/results/headroom_ledger_v3_20261215/ledger.json",
+      "title": "Finite-trace capacity headroom ledger",
+      "support_locator": "Calibration records and exact comparator scope; GEANT/BRAIN independent checks additionally listed below",
+      "sha256": "56c77b33da2084b238a7c807d9abdc22df7267e6af1d8549ecb187aca6cd5ce4",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E005",
+      "path": "project_audit/recomputed_controlled_metrics.csv",
+      "title": "Earlier controlled three-seed results",
+      "support_locator": "MetaDB/WEB pair/CVaR mean,p99;not the current calibration grid",
+      "sha256": "431f0edcb92c967cbc4a750be12e7ef72211d493cfd0ca486c63ca190f1d500b",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E006",
+      "path": "manuscript_deliverable3/provenance/asset_sources.json",
+      "title": "Raw-array numeric and cost provenance",
+      "support_locator": "All165 COMPLETE/raw arrays/checkpoints and code hashes;stage before presentation adapter",
+      "sha256": "51b636c18390862d76789a7522512929f7e8ca8962aff07e62668271a1fb5836",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E007",
+      "path": "research_extension/reviews/PAIRWISE_PRIOR_ART.md",
+      "title": "Prior-art and mean-optimality qualifications",
+      "support_locator": "Conceptual scope and access limits,not new benchmark outcomes",
+      "sha256": "0c72c69a4fc6116a34d95dc4c3fdb6784b1a5ec5cf6e4612f23f185f381928c6",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E008",
+      "path": "research_extension/reviews/SCENARIO_CALIBRATION_DIAGNOSIS.md",
+      "title": "Conditional-scenario diagnosis",
+      "support_locator": "Raw/additive/log scenario evidence and selected-route limits",
+      "sha256": "5cb41304635cc1f0bf4a241794a25156954530d53a4c7d66affb660a6eec4d38",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E009",
+      "path": "research_extension/results/iid_figret_average_20261215/SUMMARY.md",
+      "title": "IID averaging mechanism check",
+      "support_locator": "Three frozen averaged policies,17completecontrols,finite-sample/q99limits",
+      "sha256": "5f34d5a5a5a58ce9bce3c0e5c4f6dccf50064cc987c738d81faebcd413e85155",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E010",
+      "path": "research_extension/reviews/PERSISTENT_BASELINE_CLOSEOUT.md",
+      "title": "Unresolved fixed controls",
+      "support_locator": "Abilene900.348stimeout;GEANTcoefficientdroppingwarning before solve",
+      "sha256": "0b0abc9c7432a48329ef589e60ba8a31303a3f658db239bc93486c684755a9e6",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E011",
+      "path": "CS877 Project Deliverable 3.pdf",
+      "title": "Course assignment",
+      "support_locator": "Allthreepages;wordlimit,requiredstructure,deliverables",
+      "sha256": "65c9b1aa99d18f23eb958deb179b6e2f8efca4769c9c5fcb6089dae4fc84ba37",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E012",
+      "path": "manuscript_deliverable3/provenance/WileyDesign.zip",
+      "title": "Official Wiley template",
+      "support_locator": "Downloaded official archive,USGclass,2026templateinstructions;policyURLs in journal_instructions.md",
+      "sha256": "afda236027a0d02837e720014f4fee60e58e25c0595927842beb53c1df75fd98",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E013",
+      "path": "manuscript_deliverable3/provenance/citation_sources.json",
+      "title": "Eight bibliographic source records",
+      "support_locator": "Primary metadata,claimlocators,accesslimits;humanverifiedfalse",
+      "sha256": "10489bf19bc2eec00350c602f8eaf10180205cad5519dd7a6c4c6888ddf5c626",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E014",
+      "path": "research_extension/reviews/GEANT_HEADROOM_VERIFICATION.md",
+      "title": "Independent GEANT physical-cut certificate",
+      "support_locator": "594targets,freshLPs,q99cutbound;non-tailgapsretained",
+      "sha256": "11c7b834bdde892f7e0ccc1c2b7d6421f041e4ad2a6616effca866b71fe5f42f",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E015",
+      "path": "research_extension/reviews/BRAIN_HEADROOM.md",
+      "title": "BRAIN two-case capacity bounds",
+      "support_locator": "Modelednotinstalledcapacities,bothcases,fulltopology and cut witnesses",
+      "sha256": "17321c6a57df67010d73aed4a3c0a853be9108a7d37f66e2a0c54218a4f2c499",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E016",
+      "path": "research_extension/results/capacity_aligned_expert_diagnostic_inputrepair_20261215/SUMMARY.md",
+      "title": "Corrected capacity-aligned global experts",
+      "support_locator": "Metaactionhullinfeasibility,pFabricfailedtransfer;inputscope repair not changed budgets",
+      "sha256": "47a2090bf9bf60e089cd158cb449256bbb0870af998ad67cc3ab8c998b6901ae",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E017",
+      "path": "research_extension/results/expert_mixture_diagnostic_20261215/SUMMARY.md",
+      "title": "Abilene mixture design and execution",
+      "support_locator": "14experts,TUNEfit/CALtransfer,LPcertificates;poolexpansioninE003",
+      "sha256": "c866f92d0d2705be95faa0b7fd99a6786fd7a4027b3f07070af8b8e37eac6fe1",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    },
+    {
+      "evidence_id": "E018",
+      "path": "research_extension/verification/best_scenario_practical_load_check.json",
+      "title": "Realized represented-capacity overload check",
+      "support_locator": "NoCALoverloads atrepresentedcapacities;not evidence of loss/latency reduction",
+      "sha256": "a1f005c270b9d26febcab066df16806d20c59e574c73dd01f2ff4f2bf62b8732",
+      "agent_checked": true,
+      "human_verified": false,
+      "verification_status": "Agent checked; human source approval pending",
+      "checked_date": "2026-12-20"
+    }
+  ],
+  "confidentiality_boundary": "All manuscript/raw analysis processing local;onlypublicmetadata/templates/packages fetched;no external manuscript upload"
+}

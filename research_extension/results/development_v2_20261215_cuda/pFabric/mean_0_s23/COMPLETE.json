@@ -1,0 +1,26 @@
+{
+  "family": "mean",
+  "weight": 0,
+  "seed": 23,
+  "selected_epoch": 7,
+  "fallback_to_teacher": false,
+  "runtime_seconds": 4.142441099997086,
+  "train_mean": 1.6129968755343904,
+  "train_absolute_mean": 3.209252698736597,
+  "tune": {
+    "mean": 1.6227207563321624,
+    "cvar90": 1.980993031362188,
+    "p99": 2.133816899273382,
+    "absolute_mean": 3.2232773856683212,
+    "absolute_cvar90": 4.639841131730513,
+    "capacity_requirement_q99": 5.375895113945006
+  },
+  "calibration": {
+    "mean": 1.6136020671035802,
+    "cvar90": 1.9574671839826328,
+    "p99": 2.069179023077549,
+    "absolute_mean": 3.2159403307251835,
+    "absolute_cvar90": 4.58889771459756,
+    "capacity_requirement_q99": 5.178167343139648
+  }
+}

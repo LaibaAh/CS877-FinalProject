@@ -1,0 +1,152 @@
+{
+  "checked_date": "2026-12-20",
+  "agent_checked": true,
+  "human_verified": false,
+  "scope": "Eight references only. Agent source checking is not human verification, independent replication, or proof of novelty. No manuscript prose or old project file changed.",
+  "comparison_rule": "PROM, TUFTTE, De Boeck segment-routing procedure and Mandi risk-regret method were NOT numerically benchmarked here. Compare their concepts and information/decision contracts only; do not attach local numerical differences to those published methods.",
+  "recent_methods_for_conceptual_comparison": ["figret2024", "prom2025", "tuftte2026", "mandi2026"],
+  "entries": [
+    {
+      "key": "figret2024",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Ximeng Liu", "Shizhen Zhao", "Yong Cui", "Xinbing Wang"],
+      "doi": "10.1145/3651890.3672258",
+      "sources": [
+        {"url": "https://www.cuiyong.net/lunwen/2024/FIGRET_Fine-Grained_Robustness-Enhanced_Traffic_Engineering.pdf", "type": "author-hosted primary full text", "opened": true, "coverage": "Title page, abstract, ACM reference strip; methods coverage reused from project prior-art audit. Nineteen-page paper; not a new full proof/replication review."},
+        {"url": "https://doi.org/10.1145/3651890.3672258", "type": "publisher DOI", "opened": false, "coverage": "Open attempted; web tool returned inaccessible. Author PDF supplies the same DOI."}
+      ],
+      "claim_locators": [
+        {"locator": "PDF page 1: title/authors and ACM reference format; printed pages 117--135", "supports": "Four authors, SIGCOMM2024 identity and DOI."},
+        {"locator": "Abstract; fine-grained robustness and learning design sections", "supports": "History-to-route neural policy and unequal protection of source-destination bursts; foundation rather than new CVaR method."}
+      ],
+      "execution_status": "Local FIGRET-based code and controlled adaptations were executed; this citation does not authenticate an exact replication of all published FIGRET experiments.",
+      "relation": "Foundation and conceptual baseline; heterogeneous burst protection already exists. Do not attribute every local implementation choice to the published paper."
+    },
+    {
+      "key": "deboeck2023",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Jérôme De Boeck", "Bernard Fortz", "Stefan Schmid"],
+      "doi": "10.23919/IFIPNetworking57963.2023.10186361",
+      "sources": [
+        {"url": "https://schmiste.github.io/ifip23.pdf", "type": "author-hosted primary full text", "opened": true, "coverage": "Title page, abstract, Section III.B CVaR formulation, Section IV online update procedure, Section V one-waypoint formulation."},
+        {"url": "https://orbi.uliege.be/handle/2268/308218", "type": "author institutional publication record", "opened": true, "coverage": "Title, year, conference and DOI. Full Stefan name cross-checked against paper title page."},
+        {"url": "https://opendl.ifip-tc6.org/db/conf/networking/networking2023/1570880868.pdf", "type": "official conference full text", "opened": true, "coverage": "Primary conference result returned in search retrieval, including title page and 2023 IFIP copyright; author PDF opened directly."}
+      ],
+      "claim_locators": [
+        {"locator": "Section III.B, equation (3); Section V, equation (7)", "supports": "Scenario-probability-weighted CVaR objective and hinge-slack LP for demand uncertainty."},
+        {"locator": "Section IV, SO and SO-n", "supports": "Online updating with recent traffic matrices and an older central matrix."}
+      ],
+      "execution_status": "NOT BENCHMARKED as the published segment-routing algorithm. Local generic fixed/rolling path LPs are different implementations/feasible sets.",
+      "relation": "Precludes claiming novelty for CVaR applied to demand uncertainty in traffic engineering."
+    },
+    {
+      "key": "prom2025",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Yingya Guo", "Zebo Huang", "Mingjie Ding", "Bin Lin", "Huan Luo"],
+      "doi": "10.1016/j.jnca.2025.104223",
+      "sources": [
+        {"url": "https://www.sciencedirect.com/science/article/pii/S1084804525001201", "type": "publisher record/preview", "opened": false, "coverage": "Publisher-hosted indexed record retrieved by web search with complete author list, journal242, article104223, October2025, abstract/introduction and CRediT. Repeated direct opens failed; full methods/paywalled PDF NOT obtained."}
+      ],
+      "claim_locators": [
+        {"locator": "Publisher abstract and introduction preview", "supports": "End-to-end historical-traffic input produces a routing strategy intended for multiple future matrices; centralized/distributed forms described."},
+        {"locator": "Publisher bibliographic header and CRediT authorship statement", "supports": "Five author names, journal, volume, article number, year and DOI."}
+      ],
+      "execution_status": "NOT BENCHMARKED; no PROM training or numerical reproduction.",
+      "relation": "Recent conceptual comparator for persistent learned routing. Do not claim equation-level differences, oracle construction, or superior numerical performance from the accessible preview alone.",
+      "coverage_limit": "Metadata/preview verified by agent; direct publisher page access unavailable. Human source review pending."
+    },
+    {
+      "key": "tuftte2026",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Shiju Zhao", "Jiaqi Zheng", "Guihai Chen"],
+      "doi": "10.1109/TON.2026.3670142",
+      "sources": [
+        {"url": "https://shijuzhao.github.io/index_en.html", "type": "primary author publication list", "opened": true, "coverage": "Publications entry explicitly gives exact journal title, three authors, IEEE Transactions on Networking34,4126--4137,2026 and journal-record link."},
+        {"url": "https://ieeexplore.ieee.org/document/11419644", "type": "publisher journal record", "opened": true, "coverage": "Link resolved from author page; only a three-line page rendered, so no claim that full publisher text was available."},
+        {"url": "https://doi.org/10.1109/TON.2026.3670142", "type": "publisher DOI", "opened": false, "coverage": "Direct open attempted and inaccessible."},
+        {"path": "research_lab/literature/papers/TUFTTE_Zhao2026_fulltext.txt", "type": "existing local journal full-text extraction", "opened": true, "coverage": "Title/authors/header at start, abstract, DOI lines56--57; supports journal DOI independently of repository predecessor citation."}
+      ],
+      "claim_locators": [
+        {"locator": "Author homepage Publications entry; journal PDF first page/abstract", "supports": "Correct 2026 journal identity; risk-driven TE with a differentiable optimization layer guiding prediction."}
+      ],
+      "execution_status": "NOT BENCHMARKED; conceptual comparison only.",
+      "relation": "Recent demand/failure-uncertainty and downstream-risk comparator. Its demand-loss/feasibility formulation must not be equated with local normalized-MLU CVaR.",
+      "metadata_conflict": "Author GitHub TUFTTE README currently cites the2025 IWQoS predecessor Rethinking Failure-Tolerant Traffic Engineering with Demand Prediction, DOI10.1109/IWQoS65803.2025.11143354. That citation is NOT substituted for this2026 journal paper. No unqualified global-convergence claim transfers to the present MLP."
+    },
+    {
+      "key": "mandi2026",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Jayanta Mandi", "Senne Berden", "Victor Bucarey", "Concepcion Dominguez", "Tias Guns"],
+      "doi": "10.48550/arXiv.2611.19575",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2611.19575", "type": "primary preprint metadata", "opened": true, "coverage": "Exact title, five authors, submitted14November2026, version1; no journal/conference acceptance inferred."},
+        {"url": "https://arxiv.org/html/2611.19575v1", "type": "primary preprint full text", "opened": true, "coverage": "Abstract, Section3.1 preliminaries, Section3.2 motivation and CVaR-surrogate framing; no independent proof or experimental replication."}
+      ],
+      "claim_locators": [
+        {"locator": "Section3.2: Motivation: Tail Regret Versus Tail Objective Value", "supports": "Tail regret is conceptually distinct from tail realized objective."},
+        {"locator": "Section3 methodology overview and Sections3.4--3.6 headings", "supports": "Risk-averse decision-focused training is existing work; not a new claim established by local cut-excess naming."}
+      ],
+      "execution_status": "NOT BENCHMARKED; conceptual preprint comparison only.",
+      "relation": "Limits novelty of CVaR-of-regret or regret-ranking proposals. Does not provide numerical evidence about FIGRET."
+    },
+    {
+      "key": "sndlib2010",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Sebastian Orlowski", "Roland Wessäly", "Michał Pióro", "Artur Tomaszewski"],
+      "doi": "10.1002/net.20371",
+      "sources": [
+        {"url": "https://onlinelibrary.wiley.com/doi/10.1002/net.20371", "type": "publisher bibliographic record", "opened": false, "coverage": "Primary publisher indexed record retrieved by search: journal-author order S.Orlowski,R.Wessäly,M.Pióro,A.Tomaszewski; Networks55(3),276--286,2010; first online19October2009. Direct opens unavailable; full2010journal text NOT read in this pass."},
+        {"url": "https://sndlib.put.poznan.pl/OrlowskiPioroTomaszewskiWessaely2010.bib", "type": "official dataset bibliography", "opened": true, "coverage": "DOI, title, journal, year, volume, issue and pages verified; AUTHOR ORDER CONFLICT recorded below."},
+        {"url": "https://www.euro-online.org/enog/inoc2007/Papers/author.120/paper/paper.120.pdf", "type": "primary predecessor conference paper", "opened": true, "coverage": "First-page expanded author names; library concepts and preinstalled versus installable capacity. This2007six-page item is not falsely described as the2010journal full text."},
+        {"url": "https://dblp.org/rec/journals/networks/OrlowskiWPT10.html", "type": "secondary bibliographic corroboration", "opened": false, "coverage": "Indexed journal metadata corroborates Wiley author order and expanded names; direct page/XML opens unavailable."}
+      ],
+      "claim_locators": [
+        {"locator": "2010 publisher abstract; official bibliography fields", "supports": "Library for fixed telecommunication-network design and bibliographic identity."},
+        {"locator": "2007 predecessor: SNDlib data concepts", "supports": "Planning capacities/modules are distinct from measured installed capacities; use current dataset readmes for individual trace details."}
+      ],
+      "metadata_conflict": "Official2010.bib retains conference order Orlowski,Pióro,Tomaszewski,Wessäly. Bibliography uses the published journal order shown by Wiley and corroborated by DBLP: Orlowski,Wessäly,Pióro,Tomaszewski. Human checking pending.",
+      "execution_status": "Data-library citation, not an algorithm benchmark.",
+      "relation": "General source attribution only. Does NOT authenticate BRAIN/Abilene/GEANT contemporary conversion details, actual installed capacities, or economic costs."
+    },
+    {
+      "key": "rockafellar2000",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["R. Tyrrell Rockafellar", "Stanislav Uryasev"],
+      "doi": "10.21314/JOR.2000.038",
+      "sources": [
+        {"url": "https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf", "type": "primary author-hosted preprint", "opened": true, "coverage": "Title/authors, abstract and risk-optimization exposition. PDF is dated5September1999; this date is not substituted for journal publication year2000."},
+        {"url": "https://uryasev.github.io/publications/", "type": "primary author publication list", "opened": true, "coverage": "Item85 explicitly lists The Journal of Risk2(3),2000,21--41."},
+        {"url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.21314%252Fjor.2000.038", "type": "publisher DOI-linked indexed record", "opened": false, "coverage": "Publisher result retrieved by search with title/authors/abstract; no direct full-text access claimed. DOI also corroborated by public metadata records."}
+      ],
+      "claim_locators": [
+        {"locator": "Author PDF: CVaR optimization representation and scenario-based formulation; author publication list item85", "supports": "Classical hinge-threshold CVaR optimization and correct2000journal citation."}
+      ],
+      "metadata_conflict": "Some aggregator metadata incorrectly labels the journal article2016. Use the author's explicit2000publication listing; the accessible manuscript is dated1999. Do not replace empirical fractional-tail CVaR with naive strict exceedance averaging at atoms.",
+      "execution_status": "Mathematical foundation, not a competing TE implementation.",
+      "relation": "Cite for the CVaR representation; it does not establish causal routing performance or capacity gains."
+    },
+    {
+      "key": "scientificskills2026",
+      "agent_checked": true,
+      "human_verified": false,
+      "authors": ["Timothy Kassis", "Vinayak Agarwal", "Yuhuan He", "Darshil Patel", "Aubrey M. Brueckner"],
+      "doi": "10.48550/arXiv.2609.00065",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2609.00065", "type": "primary preprint metadata", "opened": true, "coverage": "Five authors, exact title,2026, version2 revised2September2026; no accepted venue inferred."},
+        {"url": "https://arxiv.org/html/2609.00065v2", "type": "primary preprint full text", "opened": true, "coverage": "Title/authors, abstract, Section2 skill definition and Section6 limitations, including no task-level evaluation."}
+      ],
+      "claim_locators": [
+        {"locator": "Section2: What an agent skill is; Section6: No task-level evaluation", "supports": "Procedural knowledge library may guide agent workflow; its authors do not demonstrate that skill use establishes correct scientific results."}
+      ],
+      "execution_status": "Research-assistance disclosure/context only, not a TE benchmark or an independent human verifier.",
+      "relation": "Cite in the assistance/strategy appendix if appropriate. No claim that this library audited, endorsed or experimentally validated the manuscript."
+    }
+  ]
+}

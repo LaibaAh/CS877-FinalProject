@@ -1,0 +1,34 @@
+{
+  "cut_q99_absolute_mlu": 3.063512040268933,
+  "lowest_complete_baseline": {
+    "method": "v2_capacity_100_s23",
+    "path": "results\\development_v2_20261215_cuda\\GEANT\\capacity_100_s23\\calibration.npz",
+    "sha256": "3953e2ecdde3dcdd223ac1d336ee90b846e0703f998661ab9354bb05dccbdacc",
+    "realizations": 1,
+    "targets": 594,
+    "absolute_mlu_q99_seed_average": 3.063701565265657,
+    "absolute_mlu_mean": 1.609701164944806
+  },
+  "teacher_q99_absolute_mlu": 3.063781168460847,
+  "historical_optimum_q99": 3.063511946201326,
+  "maximum_uniform_capacity_saving_fraction_any_routing_vs_best": 6.186144201281163e-05,
+  "maximum_uniform_capacity_saving_fraction_any_routing_vs_teacher": 8.784184545707063e-05,
+  "cut_bound_tightness_scope": "Singleton and physical-bridge directed cuts only; valid for any routing on fixed represented topology/capacities; may be loose",
+  "fresh_LP_scope": "Fresh independently assembled per-snapshot optimum on the existing candidate paths, not unrestricted routing",
+  "source_count": 594,
+  "bridges": 0,
+  "distinct_directed_cuts": 44,
+  "consistency": {
+    "all594_fresh_LPs_verified": true,
+    "cut_le_fresh_candidate_optimum": true,
+    "fresh_optimum_le_teacher": true,
+    "cut_le_every_complete_causal_policy": true,
+    "fresh_optimum_le_every_complete_causal_policy": true
+  },
+  "fresh_solver_elapsed_seconds": 7.020684999995865,
+  "fresh_candidate_optimum_q99": 3.063512040268933,
+  "maximum_uniform_capacity_saving_fraction_candidate_paths_vs_best": 6.186144201281163e-05,
+  "historical_vs_fresh_max_absolute_difference": 2.617107024427412e-07,
+  "historical_vs_fresh_max_relative_difference": 1.1639956104719983e-07,
+  "cut_vs_fresh_max_relative_gap": 0.07837510275163563
+}
