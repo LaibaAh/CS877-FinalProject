@@ -62,5 +62,3 @@ The editable sources are in `latex/`. `CS877_582605_LaibaAhmed.tex` builds the f
 ## Scope and limits
 
 The repository includes both the training-only inputs needed for a new neural-grid run and the frozen calibration arrays and auxiliary analysis records needed to regenerate the submitted displays. Test directories and sealed final observations are omitted. A fresh fit does not reproduce the selected mixture/bootstrap analysis automatically; that analysis is preserved as frozen input for the paper's reported result. The paper does not claim matched numerical benchmarks against PROM or TUFTTE, deployment benefit, or confirmatory evaluation on sealed final observations.
-
-GitHub repository: [LaibaAh/CS877-FinalProject](https://github.com/LaibaAh/CS877-FinalProject). Create the required d3-final tag before course submission. The Turnitin report must be supplied separately through the course process.
